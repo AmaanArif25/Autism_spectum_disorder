@@ -1,0 +1,51 @@
+"HGNC_Symbol","Kmeans_Cluster","Neighbor_Cluster","Silhouette_Width","Hclust_Cluster","GENENAME","MCODE_Cluster","Node_Status","MCODE_Score","Cluster_Size"
+"RACK1",1,2,1,3,"receptor for activated C kinase 1","Cluster 1","Clustered",23.79487179,63
+"RPL11",1,2,1,3,"ribosomal protein L11","Cluster 1","Clustered",23.79487179,63
+"RPL13",1,2,1,3,"ribosomal protein L13","Cluster 1","Clustered",23.79487179,63
+"RPL17",1,2,1,3,"ribosomal protein L17","Cluster 1","Clustered",23.79487179,63
+"RPL21",1,2,1,3,"ribosomal protein L21","Cluster 1","Clustered",23.79487179,63
+"RPL22",1,2,1,3,"ribosomal protein L22","Cluster 1","Clustered",23.79487179,63
+"RPL28",1,2,1,3,"ribosomal protein L28","Cluster 1","Clustered",23.79487179,63
+"RPL31",1,2,1,3,"ribosomal protein L31","Cluster 1","Clustered",23.79487179,63
+"RPL34",1,2,1,3,"ribosomal protein L34","Cluster 1","Clustered",23.79487179,63
+"RPL36A",1,2,1,3,"ribosomal protein L36a","Cluster 1","Clustered",23.79487179,63
+"RPL36AL",1,2,1,3,"ribosomal protein L36a like","Cluster 1","Clustered",23.79487179,63
+"RPL37A",1,2,1,3,"ribosomal protein L37a","Cluster 1","Clustered",23.79487179,63
+"RPL39",1,2,1,3,"ribosomal protein L39","Cluster 1","Clustered",23.79487179,63
+"RPL4",1,2,1,3,"ribosomal protein L4","Cluster 1","Clustered",23.79487179,63
+"RPL7",1,2,1,3,"ribosomal protein L7","Cluster 1","Clustered",23.79487179,63
+"RPL9",1,2,1,3,"ribosomal protein L9","Cluster 1","Clustered",23.79487179,63
+"RPS17",1,2,1,3,"ribosomal protein S17","Cluster 1","Clustered",23.79487179,63
+"RPS24",1,2,1,3,"ribosomal protein S24","Cluster 1","Clustered",23.79487179,63
+"RPS26",1,2,1,3,"ribosomal protein S26","Cluster 1","Clustered",23.79487179,63
+"RPS27",1,2,1,3,"ribosomal protein S27","Cluster 1","Clustered",23.79487179,63
+"RPS3A",1,2,1,3,"ribosomal protein S3A","Cluster 1","Clustered",23.79487179,63
+"CDC40",2,1,0.9733,2,"cell division cycle 40","Cluster 1","Clustered",24,63
+"CDC5L",2,1,0.9733,2,"cell division cycle 5 like","Cluster 1","Clustered",24,63
+"CRNKL1",2,1,0.9733,2,"crooked neck pre-mRNA splicing factor 1","Cluster 1","Clustered",24,63
+"CWC15",2,1,0.9733,2,"CWC15 spliceosome associated protein","Cluster 1","Clustered",24,63
+"CWC22",2,1,0.9733,2,"CWC22 spliceosome associated protein","Cluster 1","Clustered",24,63
+"CWC27",2,1,0.9733,2,"CWC27 spliceosome associated cyclophilin","Cluster 1","Clustered",24,63
+"PA2G4",2,1,0.9733,2,"proliferation-associated 2G4","Cluster 1","Clustered",24,63
+"PHF5A",2,1,0.9733,2,"PHD finger protein 5A","Cluster 1","Clustered",24,63
+"PLRG1",2,1,0.9733,2,"pleiotropic regulator 1","Cluster 1","Clustered",24,63
+"PPIE",2,1,0.9733,2,"peptidylprolyl isomerase E","Cluster 1","Clustered",24,63
+"PRPF38A",2,1,0.9733,2,"pre-mRNA processing factor 38A","Cluster 1","Clustered",24,63
+"PRPF8",2,1,0.9733,2,"pre-mRNA processing factor 8","Cluster 1","Clustered",24,63
+"RNF113A",2,1,0.9733,2,"ring finger protein 113A","Cluster 1","Clustered",24,63
+"RPL10",2,1,0.9733,2,"ribosomal protein L10","Cluster 1","Clustered",24,63
+"SF3A1",2,1,0.9733,2,"splicing factor 3a subunit 1","Cluster 1","Clustered",24,63
+"SF3A2",2,1,0.9733,2,"splicing factor 3a subunit 2","Cluster 1","Clustered",24,63
+"SF3B1",2,1,0.9733,2,"splicing factor 3b subunit 1","Cluster 1","Clustered",24,63
+"SF3B4",2,1,0.9733,2,"splicing factor 3b subunit 4","Cluster 1","Clustered",24,63
+"SF3B6",2,1,0.9733,2,"splicing factor 3b subunit 6","Cluster 1","Clustered",24,63
+"SNRNP200",2,1,0.9733,2,"small nuclear ribonucleoprotein U5 subunit 200","Cluster 1","Clustered",24,63
+"SNRPA1",2,1,0.9733,2,"small nuclear ribonucleoprotein polypeptide A'","Cluster 1","Clustered",24,63
+"SNRPB",2,1,0.9733,2,"small nuclear ribonucleoprotein polypeptides B and B1","Cluster 1","Clustered",24,63
+"SNW1",2,1,0.9733,2,"SNW domain containing 1","Cluster 1","Clustered",24,63
+"SRRM1",2,1,0.9733,2,"serine and arginine repetitive matrix 1","Cluster 1","Clustered",24,63
+"SRRM2",2,1,0.9733,2,"serine/arginine repetitive matrix 2","Cluster 1","Clustered",24,63
+"ZMAT2",2,1,0.9733,2,"zinc finger matrin-type 2","Cluster 1","Clustered",24,63
+"ABCE1",2,1,0.4583,2,"ATP binding cassette subfamily E member 1","Cluster 1","Clustered",23.92615385,63
+"ETF1",2,1,0.4583,2,"eukaryotic translation termination factor 1","Cluster 1","Clustered",23.92615385,63
+"AQR",3,2,0,1,"aquarius intron-binding spliceosomal factor","Cluster 1","Seed",24,63

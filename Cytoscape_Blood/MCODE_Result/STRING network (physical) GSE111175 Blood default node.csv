@@ -1,0 +1,2555 @@
+display name,MCODE::Clusters (8),MCODE::Node Status (8),MCODE::Score (8),name,query term,stringdb::node type,stringdb::species
+MRPS35,Cluster 1,Clustered,27,9606.ENSP00000081029,MRPS35,protein,Homo sapiens
+MRPL57,Cluster 1,Clustered,27,9606.ENSP00000310726,MRPL57,protein,Homo sapiens
+MRPL35,Cluster 1,Clustered,27,9606.ENSP00000338389,MRPL35,protein,Homo sapiens
+MRPL55,Cluster 1,Clustered,27,9606.ENSP00000403614,MRPL55,protein,Homo sapiens
+MRPL39,Cluster 1,Clustered,27,9606.ENSP00000305682,MRPL39,protein,Homo sapiens
+MRPL24,Cluster 1,Clustered,27,9606.ENSP00000354525,MRPL24,protein,Homo sapiens
+MRPL18,Cluster 1,Clustered,27,9606.ENSP00000356001,MRPL18,protein,Homo sapiens
+MRPL20,Cluster 1,Clustered,27,9606.ENSP00000341082,MRPL20,protein,Homo sapiens
+MRPL38,Cluster 1,Clustered,27,9606.ENSP00000308275,MRPL38,protein,Homo sapiens
+MRPL10,Cluster 1,Clustered,27,9606.ENSP00000290208,MRPL10,protein,Homo sapiens
+MRPL30,Cluster 1,Clustered,27,9606.ENSP00000338057,MRPL30,protein,Homo sapiens
+MRPL2,Cluster 1,Clustered,27,9606.ENSP00000373404,MRPL2,protein,Homo sapiens
+MRPL44,Cluster 1,Clustered,27,9606.ENSP00000258383,MRPL44,protein,Homo sapiens
+MRPL32,Cluster 1,Clustered,27,9606.ENSP00000223324,MRPL32,protein,Homo sapiens
+MRPL3,Cluster 1,Clustered,27,9606.ENSP00000264995,MRPL3,protein,Homo sapiens
+MRPL22,Cluster 1,Clustered,27,9606.ENSP00000431040,MRPL22,protein,Homo sapiens
+MRPL43,Cluster 1,Clustered,27,9606.ENSP00000339844,MRPL43,protein,Homo sapiens
+MRPL19,Cluster 1,Clustered,27,9606.ENSP00000377486,MRPL19,protein,Homo sapiens
+MRPL33,Cluster 1,Clustered,27,9606.ENSP00000296102,MRPL33,protein,Homo sapiens
+MRPL47,Cluster 1,Clustered,27,9606.ENSP00000417602,MRPL47,protein,Homo sapiens
+MRPL4,Cluster 1,Clustered,27,9606.ENSP00000306902,MRPL4,protein,Homo sapiens
+MRPL42,Cluster 1,Clustered,27,9606.ENSP00000449884,MRPL42,protein,Homo sapiens
+MRPS18A,Cluster 1,Clustered,27,9606.ENSP00000361206,MRPS18A,protein,Homo sapiens
+MRPS28,Cluster 1,Clustered,27,9606.ENSP00000276585,MRPS28,protein,Homo sapiens
+MRPS18C,Cluster 1,Clustered,27,9606.ENSP00000295491,MRPS18C,protein,Homo sapiens
+MRPS33,Cluster 1,Clustered,27,9606.ENSP00000320567,MRPS33,protein,Homo sapiens
+MRPS16,Cluster 1,Clustered,27,9606.ENSP00000362036,MRPS16,protein,Homo sapiens
+MRPS14,Cluster 1,Seed,27,9606.ENSP00000420714,MRPS14,protein,Homo sapiens
+MRM2,Cluster 1,Clustered,22,9606.ENSP00000242257,MRM2,protein,Homo sapiens
+GFM2,Cluster 1,Clustered,22,9606.ENSP00000427004,GFM2,protein,Homo sapiens
+GTPBP6,Cluster 1,Clustered,22,9606.ENSP00000316598,GTPBP6,protein,Homo sapiens
+GTPBP10,,Unclustered,20,9606.ENSP00000222511,GTPBP10,protein,Homo sapiens
+DDX28,,Unclustered,20,9606.ENSP00000332340,DDX28,protein,Homo sapiens
+UBA52,Cluster 2,Clustered,16,9606.ENSP00000388107,UBA52,protein,Homo sapiens
+RPS27A,Cluster 2,Clustered,16,9606.ENSP00000272317,RPS27A,protein,Homo sapiens
+RPS24,Cluster 2,Clustered,16,9606.ENSP00000414321,RPS24,protein,Homo sapiens
+RPS20,Cluster 2,Clustered,16,9606.ENSP00000429374,RPS20,protein,Homo sapiens
+RPL34,Cluster 2,Clustered,16,9606.ENSP00000378163,RPL34,protein,Homo sapiens
+RPL37A,Cluster 2,Clustered,16,9606.ENSP00000418082,RPL37A,protein,Homo sapiens
+RPL27A,Cluster 2,Clustered,16,9606.ENSP00000346015,RPL27A,protein,Homo sapiens
+RPL31,Cluster 2,Clustered,16,9606.ENSP00000386717,RPL31,protein,Homo sapiens
+RPL28,Cluster 2,Clustered,16,9606.ENSP00000452763,RPL28,protein,Homo sapiens
+RPL6,Cluster 2,Clustered,16,9606.ENSP00000403172,RPL6,protein,Homo sapiens
+RPL29,Cluster 2,Clustered,16,9606.ENSP00000294189,RPL29,protein,Homo sapiens
+SRP14,Cluster 2,Clustered,16,9606.ENSP00000267884,SRP14,protein,Homo sapiens
+RPL26L1,Cluster 2,Clustered,16,9606.ENSP00000428223,RPL26L1,protein,Homo sapiens
+RPLP0,Cluster 2,Clustered,16,9606.ENSP00000449328,RPLP0,protein,Homo sapiens
+SRP19,Cluster 2,Clustered,16,9606.ENSP00000424870,SRP19,protein,Homo sapiens
+SRP54,Cluster 2,Clustered,16,9606.ENSP00000451818,SRP54,protein,Homo sapiens
+SRP9,Cluster 2,Seed,16,9606.ENSP00000305230,SRP9,protein,Homo sapiens
+UQCRC1,Cluster 3,Clustered,14,9606.ENSP00000203407,UQCRC1,protein,Homo sapiens
+NDUFC1,Cluster 3,Clustered,14,9606.ENSP00000441126,NDUFC1,protein,Homo sapiens
+NDUFB3,Cluster 3,Clustered,14,9606.ENSP00000407336,NDUFB3,protein,Homo sapiens
+NDUFB11,Cluster 3,Clustered,14,9606.ENSP00000276062,NDUFB11,protein,Homo sapiens
+NDUFB6,Cluster 3,Clustered,14,9606.ENSP00000369176,NDUFB6,protein,Homo sapiens
+NDUFB1,Cluster 3,Clustered,14,9606.ENSP00000483888,NDUFB1,protein,Homo sapiens
+NDUFA10,Cluster 3,Clustered,14,9606.ENSP00000252711,NDUFA10,protein,Homo sapiens
+NDUFS7,Cluster 3,Clustered,14,9606.ENSP00000233627,NDUFS7,protein,Homo sapiens
+NDUFS8,Cluster 3,Clustered,14,9606.ENSP00000315774,NDUFS8,protein,Homo sapiens
+COX7B,Cluster 3,Clustered,14,9606.ENSP00000497474,COX7B,protein,Homo sapiens
+NDUFA12,Cluster 3,Clustered,14,9606.ENSP00000330737,NDUFA12,protein,Homo sapiens
+COX4I1,Cluster 3,Clustered,14,9606.ENSP00000457513,COX4I1,protein,Homo sapiens
+UQCRB,Cluster 3,Clustered,14,9606.ENSP00000430494,UQCRB,protein,Homo sapiens
+UQCR10,Cluster 3,Clustered,14,9606.ENSP00000332887,UQCR10,protein,Homo sapiens
+UQCRH,Cluster 3,Seed,14,9606.ENSP00000309565,UQCRH,protein,Homo sapiens
+ERCC2,Cluster 2,Clustered,13,9606.ENSP00000375809,ERCC2,protein,Homo sapiens
+PSMA4,Cluster 2,Clustered,13,9606.ENSP00000044462,PSMA4,protein,Homo sapiens
+UBC,Cluster 2,Clustered,13,9606.ENSP00000441543,UBC,protein,Homo sapiens
+PSMC2,Cluster 2,Clustered,13,9606.ENSP00000391211,PSMC2,protein,Homo sapiens
+PSMD6,Cluster 2,Clustered,13,9606.ENSP00000418695,PSMD6,protein,Homo sapiens
+PSMC6,Cluster 2,Clustered,13,9606.ENSP00000484998,PSMC6,protein,Homo sapiens
+PSMC4,Cluster 2,Clustered,13,9606.ENSP00000157812,PSMC4,protein,Homo sapiens
+PSMD12,Cluster 2,Clustered,13,9606.ENSP00000348442,PSMD12,protein,Homo sapiens
+PSMC1,Cluster 2,Clustered,13,9606.ENSP00000261303,PSMC1,protein,Homo sapiens
+PSMD14,Cluster 2,Clustered,13,9606.ENSP00000386541,PSMD14,protein,Homo sapiens
+PSMA6,Cluster 2,Clustered,13,9606.ENSP00000261479,PSMA6,protein,Homo sapiens
+PSMA1,Cluster 2,Clustered,13,9606.ENSP00000414359,PSMA1,protein,Homo sapiens
+PSMA3,Cluster 2,Clustered,13,9606.ENSP00000216455,PSMA3,protein,Homo sapiens
+POLR2L,Cluster 2,Clustered,13,9606.ENSP00000324124,POLR2L,protein,Homo sapiens
+POLR2I,Cluster 2,Clustered,13,9606.ENSP00000221859,POLR2I,protein,Homo sapiens
+H4C8,Cluster 2,Clustered,13,9606.ENSP00000489236,H4C8,protein,Homo sapiens
+MED24,Cluster 2,Clustered,13,9606.ENSP00000440100,MED24,protein,Homo sapiens
+MED29,Cluster 2,Clustered,13,9606.ENSP00000481733,MED29,protein,Homo sapiens
+MED22,Cluster 2,Clustered,13,9606.ENSP00000482438,MED22,protein,Homo sapiens
+TAF9,Cluster 2,Clustered,13,9606.ENSP00000370193,TAF9,protein,Homo sapiens
+TAF12,Cluster 2,Clustered,13,9606.ENSP00000263974,TAF12,protein,Homo sapiens
+GTF2H5,Cluster 2,Clustered,13,9606.ENSP00000476100,GTF2H5,protein,Homo sapiens
+TAF10,Cluster 2,Clustered,13,9606.ENSP00000299424,TAF10,protein,Homo sapiens
+GTF2A2,Cluster 2,Clustered,13,9606.ENSP00000379372,GTF2A2,protein,Homo sapiens
+MED7,Cluster 2,Clustered,13,9606.ENSP00000286317,MED7,protein,Homo sapiens
+GTF2B,Cluster 2,Clustered,13,9606.ENSP00000359531,GTF2B,protein,Homo sapiens
+SEC61G,Cluster 2,Clustered,13,9606.ENSP00000388337,SEC61G,protein,Homo sapiens
+EEF2,Cluster 2,Clustered,13,9606.ENSP00000307940,EEF2,protein,Homo sapiens
+FBL,Cluster 5,Clustered,12,9606.ENSP00000221801,FBL,protein,Homo sapiens
+AATF,Cluster 5,Clustered,12,9606.ENSP00000477848,AATF,protein,Homo sapiens
+FCF1,Cluster 5,Clustered,12,9606.ENSP00000344393,FCF1,protein,Homo sapiens
+NGDN,Cluster 5,Clustered,12,9606.ENSP00000386134,NGDN,protein,Homo sapiens
+IMP4,Cluster 5,Clustered,12,9606.ENSP00000259239,IMP4,protein,Homo sapiens
+UTP18,Cluster 5,Clustered,12,9606.ENSP00000225298,UTP18,protein,Homo sapiens
+UTP11,Cluster 5,Clustered,12,9606.ENSP00000362105,UTP11,protein,Homo sapiens
+WDR36,Cluster 5,Clustered,12,9606.ENSP00000423067,WDR36,protein,Homo sapiens
+NOL6,Cluster 5,Clustered,12,9606.ENSP00000297990,NOL6,protein,Homo sapiens
+SNU13,Cluster 5,Clustered,12,9606.ENSP00000383949,SNU13,protein,Homo sapiens
+NOP58,Cluster 5,Seed,12,9606.ENSP00000264279,NOP58,protein,Homo sapiens
+MAP3K7,Cluster 7,Clustered,12,9606.ENSP00000358335,MAP3K7,protein,Homo sapiens
+SGF29,Cluster 7,Clustered,12,9606.ENSP00000316114,SGF29,protein,Homo sapiens
+POLE3,Cluster 7,Clustered,12,9606.ENSP00000363286,POLE3,protein,Homo sapiens
+TADA2A,Cluster 7,Clustered,12,9606.ENSP00000481091,TADA2A,protein,Homo sapiens
+TADA2B,Cluster 7,Clustered,12,9606.ENSP00000308022,TADA2B,protein,Homo sapiens
+ENY2,Cluster 7,Clustered,12,9606.ENSP00000429986,ENY2,protein,Homo sapiens
+ATXN7L3,Cluster 7,Clustered,12,9606.ENSP00000397259,ATXN7L3,protein,Homo sapiens
+TAF6L,Cluster 7,Clustered,12,9606.ENSP00000294168,TAF6L,protein,Homo sapiens
+TADA1,Cluster 7,Clustered,12,9606.ENSP00000356848,TADA1,protein,Homo sapiens
+SUPT20H,Cluster 7,Seed,12,9606.ENSP00000417510,SUPT20H,protein,Homo sapiens
+PSMB9,,Unclustered,11,9606.ENSP00000363993,PSMB9,protein,Homo sapiens
+RBM22,Cluster 5,Clustered,11,9606.ENSP00000199814,RBM22,protein,Homo sapiens
+CACTIN,Cluster 5,Clustered,11,9606.ENSP00000415078,CACTIN,protein,Homo sapiens
+LSM8,Cluster 5,Clustered,11,9606.ENSP00000249299,LSM8,protein,Homo sapiens
+SDE2,Cluster 5,Clustered,11,9606.ENSP00000272091,SDE2,protein,Homo sapiens
+LSM3,Cluster 5,Clustered,11,9606.ENSP00000302160,LSM3,protein,Homo sapiens
+LSM6,Cluster 5,Clustered,11,9606.ENSP00000296581,LSM6,protein,Homo sapiens
+FAM32A,Cluster 5,Clustered,11,9606.ENSP00000263384,FAM32A,protein,Homo sapiens
+SF3B1,Cluster 5,Clustered,11,9606.ENSP00000335321,SF3B1,protein,Homo sapiens
+DHX8,Cluster 5,Clustered,11,9606.ENSP00000262415,DHX8,protein,Homo sapiens
+BCAS2,Cluster 5,Clustered,11,9606.ENSP00000358554,BCAS2,protein,Homo sapiens
+XAB2,Cluster 5,Clustered,11,9606.ENSP00000351137,XAB2,protein,Homo sapiens
+SYF2,Cluster 5,Clustered,11,9606.ENSP00000236273,SYF2,protein,Homo sapiens
+CDC5L,Cluster 5,Clustered,11,9606.ENSP00000360532,CDC5L,protein,Homo sapiens
+SNRNP70,Cluster 5,Clustered,11,9606.ENSP00000472998,SNRNP70,protein,Homo sapiens
+DHX37,Cluster 5,Clustered,11,9606.ENSP00000311135,DHX37,protein,Homo sapiens
+SNRNP27,Cluster 5,Clustered,11,9606.ENSP00000244227,SNRNP27,protein,Homo sapiens
+PRPF4B,Cluster 5,Clustered,11,9606.ENSP00000337194,PRP4K,protein,Homo sapiens
+SNRPC,Cluster 5,Clustered,11,9606.ENSP00000244520,SNRPC,protein,Homo sapiens
+PPWD1,Cluster 5,Clustered,10,9606.ENSP00000261308,PPWD1,protein,Homo sapiens
+YJU2,Cluster 5,Clustered,10,9606.ENSP00000262962,YJU2,protein,Homo sapiens
+ISY1,Cluster 5,Clustered,10,9606.ENSP00000273541,ISY1,protein,Homo sapiens
+EIF3D,Cluster 9,Clustered,10,9606.ENSP00000216190,EIF3D,protein,Homo sapiens
+EIF2S1,Cluster 9,Clustered,10,9606.ENSP00000256383,EIF2S1,protein,Homo sapiens
+EIF3J,Cluster 9,Clustered,10,9606.ENSP00000261868,EIF3J,protein,Homo sapiens
+EIF3L,Cluster 9,Clustered,10,9606.ENSP00000499067,EIF3L,protein,Homo sapiens
+EIF3G,Cluster 9,Clustered,10,9606.ENSP00000253108,EIF3G,protein,Homo sapiens
+EIF3K,Cluster 9,Clustered,10,9606.ENSP00000248342,EIF3K,protein,Homo sapiens
+EIF3B,Cluster 9,Clustered,10,9606.ENSP00000354125,EIF3B,protein,Homo sapiens
+EIF3M,Cluster 9,Seed,10,9606.ENSP00000436049,EIF3M,protein,Homo sapiens
+ACTB,Cluster 4,Clustered,10,9606.ENSP00000494750,ACTB,protein,Homo sapiens
+TCEA1,Cluster 6,Seed,10,9606.ENSP00000428426,TCEA1,protein,Homo sapiens
+MEAF6,Cluster 4,Clustered,10,9606.ENSP00000362166,MEAF6,protein,Homo sapiens
+ING3,Cluster 4,Clustered,10,9606.ENSP00000320566,ING3,protein,Homo sapiens
+MCRS1,Cluster 4,Clustered,10,9606.ENSP00000349640,MCRS1,protein,Homo sapiens
+ACTL6A,Cluster 4,Clustered,10,9606.ENSP00000397552,ACTL6A,protein,Homo sapiens
+MORF4L1,Cluster 4,Clustered,10,9606.ENSP00000331310,MORF4L1,protein,Homo sapiens
+DMAP1,Cluster 4,Clustered,10,9606.ENSP00000361363,DMAP1,protein,Homo sapiens
+MSL3,Cluster 4,Clustered,10,9606.ENSP00000312244,MSL3,protein,Homo sapiens
+MORF4L2,Cluster 4,Clustered,10,9606.ENSP00000394417,MORF4L2,protein,Homo sapiens
+MRGBP,Cluster 4,Clustered,10,9606.ENSP00000359518,MRGBP,protein,Homo sapiens
+KAT8,Cluster 4,Seed,10,9606.ENSP00000406037,KAT8,protein,Homo sapiens
+ERCC8,Cluster 6,Clustered,9,9606.ENSP00000265038,ERCC8,protein,Homo sapiens
+PSMB8,,Unclustered,9,9606.ENSP00000364016,PSMB8,protein,Homo sapiens
+ELOC,Cluster 6,Clustered,9,9606.ENSP00000478121,ELOC,protein,Homo sapiens
+RBX1,Cluster 6,Clustered,9,9606.ENSP00000216225,RBX1,protein,Homo sapiens
+SF3B6,,Unclustered,9,9606.ENSP00000233468,SF3B6,protein,Homo sapiens
+PAF1,Cluster 6,Clustered,9,9606.ENSP00000221265,PAF1,protein,Homo sapiens
+CTR9,Cluster 6,Clustered,9,9606.ENSP00000355013,CTR9,protein,Homo sapiens
+LEO1,Cluster 6,Clustered,9,9606.ENSP00000299601,LEO1,protein,Homo sapiens
+DCAF15,Cluster 6,Clustered,9,9606.ENSP00000254337,DCAF15,protein,Homo sapiens
+FBXW5,Cluster 6,Clustered,9,9606.ENSP00000313034,FBXW5,protein,Homo sapiens
+DCAF11,Cluster 6,Clustered,9,9606.ENSP00000415556,DCAF11,protein,Homo sapiens
+CDKN1B,Cluster 6,Clustered,9,9606.ENSP00000228872,CDKN1B,protein,Homo sapiens
+DET1,Cluster 6,Clustered,9,9606.ENSP00000456340,DET1,protein,Homo sapiens
+CRBN,Cluster 6,Clustered,9,9606.ENSP00000231948,CRBN,protein,Homo sapiens
+DCAF1,Cluster 6,Clustered,9,9606.ENSP00000393183,DCAF1,protein,Homo sapiens
+CUL4B,Cluster 6,Clustered,9,9606.ENSP00000384109,CUL4B,protein,Homo sapiens
+ELP2,Cluster 6,Clustered,9,9606.ENSP00000414851,ELP2,protein,Homo sapiens
+NELFB,Cluster 6,Clustered,9,9606.ENSP00000339495,NELFB,protein,Homo sapiens
+PEX2,Cluster 6,Clustered,9,9606.ENSP00000349543,PEX2,protein,Homo sapiens
+TCEA2,Cluster 6,Clustered,9,9606.ENSP00000343515,TCEA2,protein,Homo sapiens
+CDK9,Cluster 6,Clustered,9,9606.ENSP00000362361,CDK9,protein,Homo sapiens
+SUPT5H,Cluster 6,Clustered,9,9606.ENSP00000470252,SUPT5H,protein,Homo sapiens
+IK,,Unclustered,9,9606.ENSP00000396301,IK,protein,Homo sapiens
+TUBB,,Unclustered,9,9606.ENSP00000339001,TUBB,protein,Homo sapiens
+LSG1,Cluster 35,Clustered,9,9606.ENSP00000265245,LSG1,protein,Homo sapiens
+LLPH,Cluster 35,Seed,9,9606.ENSP00000266604,LLPH,protein,Homo sapiens
+NMD3,Cluster 35,Clustered,8.836363636,9606.ENSP00000417559,NMD3,protein,Homo sapiens
+EIF6,Cluster 35,Clustered,8.192307692,9606.ENSP00000363559,EIF6,protein,Homo sapiens
+EIF3CL,Cluster 9,Clustered,8,9606.ENSP00000370258,EIF3CL,protein,Homo sapiens
+CHMP7,Cluster 10,Clustered,8,9606.ENSP00000380794,CHMP7,protein,Homo sapiens
+CHMP6,Cluster 10,Clustered,8,9606.ENSP00000317468,CHMP6,protein,Homo sapiens
+NCLN,,Unclustered,8,9606.ENSP00000246117,NCLN,protein,Homo sapiens
+VPS25,Cluster 10,Clustered,8,9606.ENSP00000253794,VPS25,protein,Homo sapiens
+STAM2,Cluster 10,Clustered,8,9606.ENSP00000263904,STAM2,protein,Homo sapiens
+CHMP2B,Cluster 10,Clustered,8,9606.ENSP00000263780,CHMP2B,protein,Homo sapiens
+VPS37C,Cluster 10,Clustered,8,9606.ENSP00000301765,VPS37C,protein,Homo sapiens
+HGS,Cluster 10,Clustered,8,9606.ENSP00000331201,HGS,protein,Homo sapiens
+VPS37B,Cluster 10,Clustered,8,9606.ENSP00000267202,VPS37B,protein,Homo sapiens
+VPS28,Cluster 10,Seed,8,9606.ENSP00000366565,VPS28,protein,Homo sapiens
+AP5M1,Cluster 8,Clustered,8,9606.ENSP00000261558,AP5M1,protein,Homo sapiens
+SYNRG,Cluster 8,Clustered,8,9606.ENSP00000483453,SYNRG,protein,Homo sapiens
+AP3S1,Cluster 8,Clustered,8,9606.ENSP00000325369,AP3S1,protein,Homo sapiens
+AP2A2,Cluster 8,Clustered,8,9606.ENSP00000327694,AP2A2,protein,Homo sapiens
+AP2S1,Cluster 8,Clustered,8,9606.ENSP00000470176,AP2S1,protein,Homo sapiens
+AP1S1,Cluster 8,Clustered,8,9606.ENSP00000336666,AP1S1,protein,Homo sapiens
+AP2B1,Cluster 8,Clustered,8,9606.ENSP00000483185,AP2B1,protein,Homo sapiens
+AP5Z1,Cluster 8,Clustered,8,9606.ENSP00000497815,AP5Z1,protein,Homo sapiens
+AP5S1,Cluster 8,Seed,8,9606.ENSP00000481750,AP5S1,protein,Homo sapiens
+SNRNP200,Cluster 41,Clustered,7.19047619,9606.ENSP00000317123,SNRNP200,protein,Homo sapiens
+SNRPB2,Cluster 41,Clustered,7.19047619,9606.ENSP00000246071,SNRPB2,protein,Homo sapiens
+SNRPF,Cluster 41,Seed,7.19047619,9606.ENSP00000266735,SNRPF,protein,Homo sapiens
+PSMD10,,Unclustered,7,9606.ENSP00000217958,PSMD10,protein,Homo sapiens
+PCGF6,Cluster 11,Clustered,7,9606.ENSP00000358862,PCGF6,protein,Homo sapiens
+INTS1,Cluster 13,Clustered,7,9606.ENSP00000385722,INTS1,protein,Homo sapiens
+INTS5,Cluster 13,Clustered,7,9606.ENSP00000327889,INTS5,protein,Homo sapiens
+INTS11,Cluster 13,Clustered,7,9606.ENSP00000445001,INTS11,protein,Homo sapiens
+NDUFAF3,,Unclustered,7,9606.ENSP00000323076,NDUFAF3,protein,Homo sapiens
+ATP6V1E1,Cluster 12,Clustered,7,9606.ENSP00000253413,ATP6V1E1,protein,Homo sapiens
+TCIRG1,Cluster 12,Clustered,7,9606.ENSP00000265686,TCIRG1,protein,Homo sapiens
+ATP6V0A2,Cluster 12,Clustered,7,9606.ENSP00000332247,ATP6V0A2,protein,Homo sapiens
+ATP6AP1,Cluster 12,Clustered,7,9606.ENSP00000358777,ATP6AP1,protein,Homo sapiens
+RNASEK,Cluster 12,Clustered,7,9606.ENSP00000449500,RNASEK,protein,Homo sapiens
+ATP6V0A1,Cluster 12,Clustered,7,9606.ENSP00000264649,ATP6V0A1,protein,Homo sapiens
+ATP6V0B,Cluster 12,Clustered,7,9606.ENSP00000434729,ATP6V0B,protein,Homo sapiens
+ATP6V0C,Cluster 12,Seed,7,9606.ENSP00000329757,ATP6V0C,protein,Homo sapiens
+MOB4,Cluster 13,Clustered,7,9606.ENSP00000315702,MOB4,protein,Homo sapiens
+STK24,Cluster 13,Clustered,7,9606.ENSP00000365730,STK24,protein,Homo sapiens
+STRN3,Cluster 13,Clustered,7,9606.ENSP00000350071,STRN3,protein,Homo sapiens
+ANAPC5,Cluster 11,Clustered,7,9606.ENSP00000261819,ANAPC5,protein,Homo sapiens
+PHC3,Cluster 11,Clustered,7,9606.ENSP00000420294,PHC3,protein,Homo sapiens
+ANAPC11,Cluster 11,Clustered,7,9606.ENSP00000349957,ANAPC11,protein,Homo sapiens
+ANAPC13,Cluster 11,Clustered,7,9606.ENSP00000421842,ANAPC13,protein,Homo sapiens
+ANAPC15,Cluster 11,Clustered,7,9606.ENSP00000437360,ANAPC15,protein,Homo sapiens
+ANAPC4,Cluster 11,Clustered,7,9606.ENSP00000426654,ANAPC4,protein,Homo sapiens
+ANAPC7,Cluster 11,Seed,7,9606.ENSP00000394394,ANAPC7,protein,Homo sapiens
+PPP2R1B,Cluster 13,Clustered,7,9606.ENSP00000311344,PPP2R1B,protein,Homo sapiens
+PICALM,Cluster 8,Clustered,7,9606.ENSP00000377015,PICALM,protein,Homo sapiens
+SIKE1,Cluster 13,Clustered,7,9606.ENSP00000358541,SIKE1,protein,Homo sapiens
+STK25,Cluster 13,Clustered,7,9606.ENSP00000325748,STK25,protein,Homo sapiens
+PDCD10,Cluster 13,Seed,7,9606.ENSP00000376506,PDCD10,protein,Homo sapiens
+NECAP2,Cluster 8,Clustered,7,9606.ENSP00000391942,NECAP2,protein,Homo sapiens
+NCALD,Cluster 8,Clustered,7,9606.ENSP00000379256,NCALD,protein,Homo sapiens
+NDUFAF4,,Unclustered,6.805555556,9606.ENSP00000358272,NDUFAF4,protein,Homo sapiens
+PSMF1,,Unclustered,6,9606.ENSP00000338039,PSMF1,protein,Homo sapiens
+APPBP2,Cluster 19,Clustered,6,9606.ENSP00000083182,APPBP2,protein,Homo sapiens
+ZER1,Cluster 19,Clustered,6,9606.ENSP00000291900,ZER1,protein,Homo sapiens
+KLHDC3,Cluster 19,Clustered,6,9606.ENSP00000313995,KLHDC3,protein,Homo sapiens
+FEM1A,Cluster 19,Clustered,6,9606.ENSP00000269856,FEM1A,protein,Homo sapiens
+KLHDC10,Cluster 19,Seed,6,9606.ENSP00000334140,KLHDC10,protein,Homo sapiens
+EIF5,,Unclustered,6,9606.ENSP00000216554,EIF5,protein,Homo sapiens
+CKS1B,,Unclustered,6,9606.ENSP00000311083,CKS1B,protein,Homo sapiens
+ARIH1,,Unclustered,6,9606.ENSP00000369217,ARIH1,protein,Homo sapiens
+DCTN6,Cluster 14,Clustered,6,9606.ENSP00000221114,DCTN6,protein,Homo sapiens
+DYNLRB1,Cluster 14,Clustered,6,9606.ENSP00000349679,DYNLRB1,protein,Homo sapiens
+CAPZB,Cluster 14,Clustered,6,9606.ENSP00000401010,CAPZB,protein,Homo sapiens
+DCTN1,Cluster 14,Clustered,6,9606.ENSP00000354791,DCTN1,protein,Homo sapiens
+ACTR1A,Cluster 14,Clustered,6,9606.ENSP00000358921,ACTR1A,protein,Homo sapiens
+ACTR10,Cluster 14,Seed,6,9606.ENSP00000254286,ACTR10,protein,Homo sapiens
+CDC37,Cluster 13,Clustered,6,9606.ENSP00000222005,CDC37,protein,Homo sapiens
+CCT4,Cluster 13,Clustered,6,9606.ENSP00000377958,CCT4,protein,Homo sapiens
+PSMG1,Cluster 13,Clustered,6,9606.ENSP00000329915,PSMG1,protein,Homo sapiens
+CCT6A,Cluster 13,Clustered,6,9606.ENSP00000275603,CCT6A,protein,Homo sapiens
+CCT7,Cluster 13,Clustered,6,9606.ENSP00000258091,CCT7,protein,Homo sapiens
+TCP1,Cluster 13,Clustered,6,9606.ENSP00000317334,TCP1,protein,Homo sapiens
+POMP,,Unclustered,5.785714286,9606.ENSP00000370222,POMP,protein,Homo sapiens
+TRAPPC6A,Cluster 16,Clustered,5,9606.ENSP00000006275,TRAPPC6A,protein,Homo sapiens
+TRAPPC13,Cluster 16,Clustered,5,9606.ENSP00000409231,TRAPPC13,protein,Homo sapiens
+TRAPPC6B,Cluster 16,Clustered,5,9606.ENSP00000330289,TRAPPC6B,protein,Homo sapiens
+TRAPPC9,Cluster 16,Clustered,5,9606.ENSP00000373979,TRAPPC9,protein,Homo sapiens
+TRAPPC12,Cluster 16,Clustered,5,9606.ENSP00000324318,TRAPPC12,protein,Homo sapiens
+TRAPPC3,Cluster 16,Seed,5,9606.ENSP00000480332,TRAPPC3,protein,Homo sapiens
+ERCC1,Cluster 25,Clustered,5,9606.ENSP00000013807,ERCC1,protein,Homo sapiens
+KDM1A,Cluster 25,Clustered,5,9606.ENSP00000383042,KDM1A,protein,Homo sapiens
+SWSAP1,Cluster 25,Clustered,5,9606.ENSP00000310008,SWSAP1,protein,Homo sapiens
+ATM,Cluster 25,Clustered,5,9606.ENSP00000278616,ATM,protein,Homo sapiens
+XRCC6,Cluster 25,Clustered,5,9606.ENSP00000352257,XRCC6,protein,Homo sapiens
+MAX,Cluster 25,Clustered,5,9606.ENSP00000351490,MAX,protein,Homo sapiens
+EIF1AY,,Unclustered,5,9606.ENSP00000354722,EIF1AY,protein,Homo sapiens
+PEF1,Cluster 20,Clustered,5,9606.ENSP00000362807,PEF1,protein,Homo sapiens
+LZTR1,Cluster 20,Clustered,5,9606.ENSP00000496779,LZTR1,protein,Homo sapiens
+ZSWIM8,Cluster 20,Clustered,5,9606.ENSP00000381693,ZSWIM8,protein,Homo sapiens
+KLHL25,Cluster 20,Clustered,5,9606.ENSP00000336800,KLHL25,protein,Homo sapiens
+KLHL21,Cluster 20,Seed,5,9606.ENSP00000366886,KLHL21,protein,Homo sapiens
+UBE2D2,,Unclustered,5,9606.ENSP00000381717,UBE2D2,protein,Homo sapiens
+VHL,Cluster 23,Clustered,5,9606.ENSP00000256474,VHL,protein,Homo sapiens
+L3MBTL2,Cluster 25,Clustered,5,9606.ENSP00000216237,L3MBTL2,protein,Homo sapiens
+TFDP1,Cluster 25,Clustered,5,9606.ENSP00000364519,TFDP1,protein,Homo sapiens
+YAF2,Cluster 25,Clustered,5,9606.ENSP00000328004,YAF2,protein,Homo sapiens
+CBX3,Cluster 25,Clustered,5,9606.ENSP00000336687,CBX3,protein,Homo sapiens
+CPSF4,Cluster 17,Clustered,5,9606.ENSP00000292476,CPSF4,protein,Homo sapiens
+PCF11,Cluster 17,Clustered,5,9606.ENSP00000298281,PCF11,protein,Homo sapiens
+IKBKG,Cluster 25,Clustered,5,9606.ENSP00000483825,IKBKG,protein,Homo sapiens
+INO80B,,Unclustered,5,9606.ENSP00000233331,INO80B,protein,Homo sapiens
+YY1,,Unclustered,5,9606.ENSP00000262238,YY1,protein,Homo sapiens
+ARMC7,,Unclustered,5,9606.ENSP00000245543,ARMC7,protein,Homo sapiens
+LUC7L3,Cluster 17,Clustered,5,9606.ENSP00000376919,LUC7L3,protein,Homo sapiens
+SUGP1,Cluster 17,Clustered,5,9606.ENSP00000247001,SUGP1,protein,Homo sapiens
+PRPF40A,Cluster 17,Clustered,5,9606.ENSP00000386458,PRPF40A,protein,Homo sapiens
+RBM7,Cluster 17,Clustered,5,9606.ENSP00000364639,RBM7,protein,Homo sapiens
+DHX9,Cluster 17,Clustered,5,9606.ENSP00000356520,DHX9,protein,Homo sapiens
+SF1,Cluster 17,Seed,5,9606.ENSP00000366604,SF1,protein,Homo sapiens
+TRAF2,Cluster 25,Clustered,5,9606.ENSP00000247668,TRAF2,protein,Homo sapiens
+TNF,Cluster 25,Clustered,5,9606.ENSP00000398698,TNF,protein,Homo sapiens
+SMARCC2,Cluster 25,Clustered,5,9606.ENSP00000449396,SMARCC2,protein,Homo sapiens
+H2BC12,,Unclustered,5,9606.ENSP00000349430,H2BC12,protein,Homo sapiens
+VBP1,,Unclustered,5,9606.ENSP00000286428,VBP1,protein,Homo sapiens
+PFDN5,,Unclustered,5,9606.ENSP00000447942,PFDN5,protein,Homo sapiens
+MAD2L1,,Unclustered,5,9606.ENSP00000296509,MAD2L1,protein,Homo sapiens
+RB1,Cluster 25,Clustered,5,9606.ENSP00000267163,RB1,protein,Homo sapiens
+BRD9,Cluster 25,Clustered,5,9606.ENSP00000419765,BRD9,protein,Homo sapiens
+SS18,Cluster 25,Clustered,5,9606.ENSP00000414516,SS18,protein,Homo sapiens
+SMARCD2,Cluster 25,Clustered,5,9606.ENSP00000392617,SMARCD2,protein,Homo sapiens
+RPS27L,,Unclustered,5,9606.ENSP00000331019,RPS27L,protein,Homo sapiens
+DPY30,,Unclustered,5,9606.ENSP00000345837,DPY30,protein,Homo sapiens
+CCNC,,Unclustered,5,9606.ENSP00000428982,CCNC,protein,Homo sapiens
+CDK19,,Unclustered,5,9606.ENSP00000357907,CDK19,protein,Homo sapiens
+CNOT3,Cluster 15,Clustered,5,9606.ENSP00000351159,CNOT3,protein,Homo sapiens
+CNOT4,Cluster 15,Clustered,5,9606.ENSP00000445508,CNOT4,protein,Homo sapiens
+CNOT7,Cluster 15,Clustered,5,9606.ENSP00000355279,CNOT7,protein,Homo sapiens
+CNOT6,Cluster 15,Clustered,5,9606.ENSP00000481893,CNOT6,protein,Homo sapiens
+CNOT10,Cluster 15,Clustered,5,9606.ENSP00000399862,CNOT10,protein,Homo sapiens
+CNOT9,Cluster 15,Seed,5,9606.ENSP00000486540,CNOT9,protein,Homo sapiens
+COPS7A,Cluster 23,Clustered,4.761904762,9606.ENSP00000446039,COPS7A,protein,Homo sapiens
+PAPOLA,Cluster 17,Clustered,4.761904762,9606.ENSP00000216277,PAPOLA,protein,Homo sapiens
+WDR33,Cluster 17,Clustered,4.761904762,9606.ENSP00000325377,WDR33,protein,Homo sapiens
+CSTF3,Cluster 17,Clustered,4.761904762,9606.ENSP00000315791,CSTF3,protein,Homo sapiens
+CPSF2,Cluster 17,Clustered,4.761904762,9606.ENSP00000298875,CPSF2,protein,Homo sapiens
+SYMPK,Cluster 17,Clustered,4.761904762,9606.ENSP00000245934,SYMPK,protein,Homo sapiens
+COPS7B,Cluster 23,Clustered,4.285714286,9606.ENSP00000386880,COPS7B,protein,Homo sapiens
+COPS6,Cluster 23,Clustered,4.027777778,9606.ENSP00000304102,COPS6,protein,Homo sapiens
+GPS1,Cluster 23,Clustered,4.027777778,9606.ENSP00000376167,GPS1,protein,Homo sapiens
+PSME3,,Unclustered,4,9606.ENSP00000293362,PSME3,protein,Homo sapiens
+PPP1CA,Cluster 17,Clustered,4,9606.ENSP00000326031,PPP1CA,protein,Homo sapiens
+HIF1A,,Unclustered,4,9606.ENSP00000437955,HIF1A,protein,Homo sapiens
+UBE2V2,,Unclustered,4,9606.ENSP00000428209,UBE2V2,protein,Homo sapiens
+IST1,Cluster 24,Seed,4,9606.ENSP00000438399,IST1,protein,Homo sapiens
+MLEC,Cluster 22,Clustered,4,9606.ENSP00000228506,MLEC,protein,Homo sapiens
+KRTCAP2,Cluster 22,Clustered,4,9606.ENSP00000295682,KRTCAP2,protein,Homo sapiens
+OSTC,Cluster 22,Clustered,4,9606.ENSP00000426167,OSTC,protein,Homo sapiens
+STT3B,Cluster 22,Clustered,4,9606.ENSP00000295770,STT3B,protein,Homo sapiens
+DDOST,Cluster 22,Seed,4,9606.ENSP00000399457,DDOST,protein,Homo sapiens
+TRIM23,,Unclustered,4,9606.ENSP00000231524,TRIM23,protein,Homo sapiens
+VAMP4,Cluster 44,Clustered,4,9606.ENSP00000236192,VAMP4,protein,Homo sapiens
+STX5,Cluster 44,Clustered,4,9606.ENSP00000294179,STX5,protein,Homo sapiens
+VTI1B,Cluster 44,Seed,4,9606.ENSP00000450731,VTI1B,protein,Homo sapiens
+ALYREF,Cluster 17,Clustered,4,9606.ENSP00000421592,ALYREF,protein,Homo sapiens
+DDX49,,Unclustered,4,9606.ENSP00000247003,DDX49,protein,Homo sapiens
+DDX47,,Unclustered,4,9606.ENSP00000350698,DDX47,protein,Homo sapiens
+TANK,Cluster 25,Clustered,4,9606.ENSP00000259075,TANK,protein,Homo sapiens
+SQSTM1,Cluster 25,Clustered,4,9606.ENSP00000374455,SQSTM1,protein,Homo sapiens
+CASP8,Cluster 25,Clustered,4,9606.ENSP00000351273,CASP8,protein,Homo sapiens
+NEDD1,Cluster 21,Seed,4,9606.ENSP00000451211,NEDD1,protein,Homo sapiens
+HDAC6,,Unclustered,4,9606.ENSP00000365804,HDAC6,protein,Homo sapiens
+MTX2,Cluster 18,Clustered,4,9606.ENSP00000249442,MTX2,protein,Homo sapiens
+NUDCD3,Cluster 43,Clustered,4,9606.ENSP00000347626,NUDCD3,protein,Homo sapiens
+DYNC2H1,Cluster 43,Clustered,4,9606.ENSP00000497174,DYNC2H1,protein,Homo sapiens
+DYNLT3,Cluster 43,Seed,4,9606.ENSP00000367841,DYNLT3,protein,Homo sapiens
+H3-3B,Cluster 25,Clustered,4,9606.ENSP00000254810,H3-3B,protein,Homo sapiens
+PDCL3,,Unclustered,4,9606.ENSP00000264254,PDCL3,protein,Homo sapiens
+REV1,,Unclustered,4,9606.ENSP00000258428,REV1,protein,Homo sapiens
+INTS13,,Unclustered,4,9606.ENSP00000261191,INTS13,protein,Homo sapiens
+INTS14,,Unclustered,4,9606.ENSP00000498715,INTS14,protein,Homo sapiens
+SGO1,Cluster 42,Clustered,4,9606.ENSP00000263753,SGO1,protein,Homo sapiens
+PPP2R2B,,Unclustered,4,9606.ENSP00000377936,PPP2R2B,protein,Homo sapiens
+PPP3CB,Cluster 42,Seed,4,9606.ENSP00000378306,PPP3CB,protein,Homo sapiens
+ACSF2,,Unclustered,4,9606.ENSP00000401831,ACSF2,protein,Homo sapiens
+LRRC47,,Unclustered,4,9606.ENSP00000367498,LRRC47,protein,Homo sapiens
+RIOK2,,Unclustered,4,9606.ENSP00000283109,RIOK2,protein,Homo sapiens
+WDR48,,Unclustered,4,9606.ENSP00000307491,WDR48,protein,Homo sapiens
+USP7,,Unclustered,4,9606.ENSP00000343535,USP7,protein,Homo sapiens
+RAD23A,,Unclustered,4,9606.ENSP00000467024,RAD23A,protein,Homo sapiens
+UBE2L6,,Unclustered,4,9606.ENSP00000287156,UBE2L6,protein,Homo sapiens
+TOMM5,Cluster 18,Seed,4,9606.ENSP00000438204,TOMM5,protein,Homo sapiens
+TEX10,,Unclustered,4,9606.ENSP00000364037,TEX10,protein,Homo sapiens
+RNF31,,Unclustered,3.888888889,9606.ENSP00000315112,RNF31,protein,Homo sapiens
+BIRC2,,Unclustered,3.888888889,9606.ENSP00000477613,BIRC2,protein,Homo sapiens
+PPP2R1A,Cluster 42,Clustered,3.866666667,9606.ENSP00000324804,PPP2R1A,protein,Homo sapiens
+HSPA9,Cluster 18,Clustered,3.733333333,9606.ENSP00000297185,HSPA9,protein,Homo sapiens
+PCNA,,Unclustered,3.733333333,9606.ENSP00000368458,PCNA,protein,Homo sapiens
+SSU72,,Unclustered,3.733333333,9606.ENSP00000291386,SSU72,protein,Homo sapiens
+VAMP8,,Unclustered,3.733333333,9606.ENSP00000263864,VAMP8,protein,Homo sapiens
+TUBGCP6,Cluster 21,Clustered,3.733333333,9606.ENSP00000248846,TUBGCP6,protein,Homo sapiens
+MZT1,Cluster 21,Clustered,3.733333333,9606.ENSP00000367049,MZT1,protein,Homo sapiens
+TUBGCP2,Cluster 21,Clustered,3.733333333,9606.ENSP00000446093,TUBGCP2,protein,Homo sapiens
+TUBGCP4,Cluster 21,Clustered,3.733333333,9606.ENSP00000260383,TUBGCP4,protein,Homo sapiens
+APOO,Cluster 18,Clustered,3.733333333,9606.ENSP00000368528,APOO,protein,Homo sapiens
+CHCHD3,Cluster 18,Clustered,3.733333333,9606.ENSP00000389297,CHCHD3,protein,Homo sapiens
+CHCHD6,Cluster 18,Clustered,3.733333333,9606.ENSP00000290913,CHCHD6,protein,Homo sapiens
+VAMP2,,Unclustered,3.733333333,9606.ENSP00000418572,VAMP2,protein,Homo sapiens
+UBA1,,Unclustered,3.733333333,9606.ENSP00000338413,UBA1,protein,Homo sapiens
+USP1,,Unclustered,3.733333333,9606.ENSP00000343526,USP1,protein,Homo sapiens
+MDM4,,Unclustered,3.733333333,9606.ENSP00000356150,MDM4,protein,Homo sapiens
+PPP2R5D,Cluster 42,Clustered,3.733333333,9606.ENSP00000417963,PPP2R5D,protein,Homo sapiens
+PPP2R3B,Cluster 42,Clustered,3.733333333,9606.ENSP00000375080,PPP2R3B,protein,Homo sapiens
+RIOK1,,Unclustered,3.733333333,9606.ENSP00000369162,RIOK1,protein,Homo sapiens
+CHUK,,Unclustered,3.428571429,9606.ENSP00000359424,CHUK,protein,Homo sapiens
+CHMP5,Cluster 24,Clustered,3.428571429,9606.ENSP00000223500,CHMP5,protein,Homo sapiens
+CHMP1A,Cluster 24,Clustered,3.428571429,9606.ENSP00000380998,CHMP1A,protein,Homo sapiens
+MLKL,Cluster 24,Clustered,3.428571429,9606.ENSP00000308351,MLKL,protein,Homo sapiens
+VPS4A,Cluster 24,Clustered,3.428571429,9606.ENSP00000254950,VPS4A,protein,Homo sapiens
+USP8,,Unclustered,3.428571429,9606.ENSP00000379721,USP8,protein,Homo sapiens
+OTUB1,,Unclustered,3.428571429,9606.ENSP00000444357,OTUB1,protein,Homo sapiens
+PSMG2,,Unclustered,3.230769231,9606.ENSP00000325919,PSMG2,protein,Homo sapiens
+ARRB1,Cluster 45,Clustered,3.142857143,9606.ENSP00000409581,ARRB1,protein,Homo sapiens
+PPP2R3A,Cluster 45,Seed,3.142857143,9606.ENSP00000264977,PPP2R3A,protein,Homo sapiens
+HNRNPC,Cluster 40,Seed,3.047619048,9606.ENSP00000451291,HNRNPC,protein,Homo sapiens
+RABIF,,Unclustered,3,9606.ENSP00000356231,RABIF,protein,Homo sapiens
+FYB1,,Unclustered,3,9606.ENSP00000493623,FYB1,protein,Homo sapiens
+MSN,Cluster 27,Clustered,3,9606.ENSP00000353408,MSN,protein,Homo sapiens
+ZNF830,,Unclustered,3,9606.ENSP00000354518,ZNF830,protein,Homo sapiens
+PMPCA,,Unclustered,3,9606.ENSP00000360782,PMPCA,protein,Homo sapiens
+DLD,Cluster 32,Clustered,3,9606.ENSP00000205402,DLD,protein,Homo sapiens
+BCKDHB,Cluster 32,Clustered,3,9606.ENSP00000318351,BCKDHB,protein,Homo sapiens
+BCKDHA,Cluster 32,Clustered,3,9606.ENSP00000269980,BCKDHA,protein,Homo sapiens
+DLST,Cluster 32,Seed,3,9606.ENSP00000335304,DLST,protein,Homo sapiens
+AAAS,Cluster 31,Clustered,3,9606.ENSP00000209873,AAAS,protein,Homo sapiens
+NUP50,Cluster 31,Clustered,3,9606.ENSP00000345895,NUP50,protein,Homo sapiens
+NUP42,Cluster 31,Clustered,3,9606.ENSP00000258742,NUP42,protein,Homo sapiens
+NUP35,Cluster 31,Seed,3,9606.ENSP00000295119,NUP35,protein,Homo sapiens
+BAZ1B,Cluster 40,Clustered,3,9606.ENSP00000342434,BAZ1B,protein,Homo sapiens
+LRR1,,Unclustered,3,9606.ENSP00000298288,LRR1,protein,Homo sapiens
+EXOSC3,Cluster 26,Clustered,3,9606.ENSP00000323046,EXOSC3,protein,Homo sapiens
+ORC6,Cluster 53,Clustered,3,9606.ENSP00000219097,ORC6,protein,Homo sapiens
+DBF4,Cluster 53,Clustered,3,9606.ENSP00000265728,DBF4,protein,Homo sapiens
+ORC5,Cluster 53,Seed,3,9606.ENSP00000297431,ORC5,protein,Homo sapiens
+TMEM189-UBE2V1,,Unclustered,3,9606.ENSP00000344166,PEDS1-UBE2V1,protein,Homo sapiens
+CENPJ,,Unclustered,3,9606.ENSP00000371308,CPAP,protein,Homo sapiens
+POLR2J3,,Unclustered,3,9606.ENSP00000483328,POLR2J3,protein,Homo sapiens
+POLR2J2,,Unclustered,3,9606.ENSP00000330898,POLR2J2,protein,Homo sapiens
+EZR,Cluster 27,Clustered,3,9606.ENSP00000338934,EZR,protein,Homo sapiens
+RPA3,Cluster 34,Clustered,3,9606.ENSP00000223129,RPA3,protein,Homo sapiens
+TOP3A,Cluster 34,Clustered,3,9606.ENSP00000321636,TOP3A,protein,Homo sapiens
+RMI1,Cluster 34,Clustered,3,9606.ENSP00000317039,RMI1,protein,Homo sapiens
+POLR3B,Cluster 52,Clustered,3,9606.ENSP00000228347,POLR3B,protein,Homo sapiens
+POLR3C,Cluster 52,Clustered,3,9606.ENSP00000334564,POLR3C,protein,Homo sapiens
+POLR3H,Cluster 52,Seed,3,9606.ENSP00000347345,POLR3H,protein,Homo sapiens
+FAAP100,Cluster 34,Clustered,3,9606.ENSP00000333283,FAAP100,protein,Homo sapiens
+FANCA,Cluster 34,Clustered,3,9606.ENSP00000373952,FANCA,protein,Homo sapiens
+RNPC3,,Unclustered,3,9606.ENSP00000432886,RNPC3,protein,Homo sapiens
+STX11,,Unclustered,3,9606.ENSP00000356540,STX11,protein,Homo sapiens
+SNAP23,Cluster 51,Clustered,3,9606.ENSP00000249647,SNAP23,protein,Homo sapiens
+STX7,Cluster 51,Seed,3,9606.ENSP00000356918,STX7,protein,Homo sapiens
+PPP1R8,,Unclustered,3,9606.ENSP00000311677,PPP1R8,protein,Homo sapiens
+TUBG2,,Unclustered,3,9606.ENSP00000251412,TUBG2,protein,Homo sapiens
+CTNNB1,Cluster 50,Clustered,3,9606.ENSP00000495360,CTNNB1,protein,Homo sapiens
+FXR2,Cluster 40,Clustered,3,9606.ENSP00000250113,FXR2,protein,Homo sapiens
+HNRNPK,Cluster 40,Clustered,3,9606.ENSP00000365458,HNRNPK,protein,Homo sapiens
+FXR1,Cluster 40,Clustered,3,9606.ENSP00000350170,FXR1,protein,Homo sapiens
+NSD3,,Unclustered,3,9606.ENSP00000313983,NSD3,protein,Homo sapiens
+MBD2,Cluster 30,Seed,3,9606.ENSP00000256429,MBD2,protein,Homo sapiens
+ERMARD,,Unclustered,3,9606.ENSP00000355735,ERMARD,protein,Homo sapiens
+MPHOSPH6,Cluster 26,Clustered,3,9606.ENSP00000258169,MPHOSPH6,protein,Homo sapiens
+SUPV3L1,Cluster 26,Clustered,3,9606.ENSP00000352678,SUPV3L1,protein,Homo sapiens
+DIS3,Cluster 26,Clustered,3,9606.ENSP00000366997,DIS3,protein,Homo sapiens
+ITGB1,Cluster 46,Clustered,3,9606.ENSP00000379350,ITGB1,protein,Homo sapiens
+ADAM10,Cluster 29,Clustered,3,9606.ENSP00000260408,ADAM10,protein,Homo sapiens
+SPG7,Cluster 29,Clustered,3,9606.ENSP00000495795,SPG7,protein,Homo sapiens
+BAX,Cluster 29,Clustered,3,9606.ENSP00000293288,BAX,protein,Homo sapiens
+TSPAN33,Cluster 29,Seed,3,9606.ENSP00000483872,TSPAN33,protein,Homo sapiens
+TRMT112,,Unclustered,3,9606.ENSP00000438349,TRMT112,protein,Homo sapiens
+UBXN1,Cluster 36,Clustered,3,9606.ENSP00000294119,UBXN1,protein,Homo sapiens
+UBE2K,,Unclustered,3,9606.ENSP00000261427,UBE2K,protein,Homo sapiens
+CTNNBIP1,Cluster 50,Clustered,3,9606.ENSP00000366474,CTNNBIP1,protein,Homo sapiens
+CACYBP,Cluster 50,Seed,3,9606.ENSP00000356652,CACYBP,protein,Homo sapiens
+PDGFRB,,Unclustered,3,9606.ENSP00000261799,PDGFRB,protein,Homo sapiens
+TYK2,Cluster 28,Clustered,3,9606.ENSP00000431885,TYK2,protein,Homo sapiens
+EED,,Unclustered,3,9606.ENSP00000338186,EED,protein,Homo sapiens
+BAP1,,Unclustered,3,9606.ENSP00000417132,BAP1,protein,Homo sapiens
+CHTF18,Cluster 49,Clustered,3,9606.ENSP00000262315,CHTF18,protein,Homo sapiens
+RFC3,Cluster 49,Clustered,3,9606.ENSP00000369411,RFC3,protein,Homo sapiens
+RFC4,Cluster 49,Seed,3,9606.ENSP00000376272,RFC4,protein,Homo sapiens
+RRAGB,,Unclustered,3,9606.ENSP00000262850,RRAGB,protein,Homo sapiens
+TAF15,,Unclustered,3,9606.ENSP00000474096,TAF15,protein,Homo sapiens
+SAP30BP,,Unclustered,3,9606.ENSP00000462116,SAP30BP,protein,Homo sapiens
+XRN1,Cluster 48,Clustered,3,9606.ENSP00000264951,XRN1,protein,Homo sapiens
+EDC4,Cluster 48,Clustered,3,9606.ENSP00000351811,EDC4,protein,Homo sapiens
+EDC3,Cluster 48,Seed,3,9606.ENSP00000497737,EDC3,protein,Homo sapiens
+MAPKAP1,Cluster 47,Clustered,3,9606.ENSP00000265960,MAPKAP1,protein,Homo sapiens
+SMG1,Cluster 47,Clustered,3,9606.ENSP00000402515,SMG1,protein,Homo sapiens
+TTI1,Cluster 47,Seed,3,9606.ENSP00000362547,TTI1,protein,Homo sapiens
+CD2AP,,Unclustered,3,9606.ENSP00000352264,CD2AP,protein,Homo sapiens
+JOSD2,,Unclustered,3,9606.ENSP00000468956,JOSD2,protein,Homo sapiens
+ZFAND2B,,Unclustered,3,9606.ENSP00000289528,ZFAND2B,protein,Homo sapiens
+UBL7,,Unclustered,3,9606.ENSP00000457703,UBL7,protein,Homo sapiens
+UBR5,,Unclustered,3,9606.ENSP00000429084,UBR5,protein,Homo sapiens
+GGA3,,Unclustered,3,9606.ENSP00000438085,GGA3,protein,Homo sapiens
+USP21,,Unclustered,3,9606.ENSP00000356981,USP21,protein,Homo sapiens
+TOM1,,Unclustered,3,9606.ENSP00000413697,TOM1,protein,Homo sapiens
+UBQLN1,,Unclustered,3,9606.ENSP00000365576,UBQLN1,protein,Homo sapiens
+UBE2G1,,Unclustered,3,9606.ENSP00000380178,UBE2G1,protein,Homo sapiens
+ITCH,,Unclustered,3,9606.ENSP00000499786,ITCH,protein,Homo sapiens
+UCHL3,,Unclustered,3,9606.ENSP00000366819,UCHL3,protein,Homo sapiens
+RBBP6,,Unclustered,3,9606.ENSP00000317872,RBBP6,protein,Homo sapiens
+STAT5B,Cluster 28,Clustered,3,9606.ENSP00000293328,STAT5B,protein,Homo sapiens
+STAT6,Cluster 28,Clustered,3,9606.ENSP00000300134,STAT6,protein,Homo sapiens
+JAK1,Cluster 28,Seed,3,9606.ENSP00000499900,JAK1,protein,Homo sapiens
+ITGA5,Cluster 46,Clustered,3,9606.ENSP00000293379,ITGA5,protein,Homo sapiens
+ITGA4,Cluster 46,Seed,3,9606.ENSP00000380227,ITGA4,protein,Homo sapiens
+POP4,Cluster 40,Clustered,3,9606.ENSP00000465213,POP4,protein,Homo sapiens
+ASPSCR1,Cluster 36,Seed,3,9606.ENSP00000306625,ASPSCR1,protein,Homo sapiens
+ELMO1,,Unclustered,3,9606.ENSP00000312185,ELMO1,protein,Homo sapiens
+C9orf72,,Unclustered,3,9606.ENSP00000482753,C9orf72,protein,Homo sapiens
+IRAK1,,Unclustered,3,9606.ENSP00000358997,IRAK1,protein,Homo sapiens
+CLINT1,,Unclustered,3,9606.ENSP00000429824,CLINT1,protein,Homo sapiens
+ATP5PF,,Unclustered,3,9606.ENSP00000389649,ATP5PF,protein,Homo sapiens
+ATP5PB,,Unclustered,3,9606.ENSP00000358737,ATP5PB,protein,Homo sapiens
+DEK,Cluster 40,Clustered,3,9606.ENSP00000498653,DEK,protein,Homo sapiens
+DDX21,Cluster 40,Clustered,3,9606.ENSP00000346120,DDX21,protein,Homo sapiens
+TWF1,Cluster 27,Clustered,3,9606.ENSP00000449428,TWF1,protein,Homo sapiens
+TPRN,Cluster 27,Seed,3,9606.ENSP00000387100,TPRN,protein,Homo sapiens
+HNRNPA2B1,Cluster 40,Clustered,3,9606.ENSP00000346694,HNRNPA2B1,protein,Homo sapiens
+ILF3,Cluster 40,Clustered,3,9606.ENSP00000404121,ILF3,protein,Homo sapiens
+SEM1,,Unclustered,3,9606.ENSP00000481021,SEM1,protein,Homo sapiens
+POT1,Cluster 34,Clustered,3,9606.ENSP00000350249,POT1,protein,Homo sapiens
+CTC1,Cluster 34,Clustered,3,9606.ENSP00000498499,CTC1,protein,Homo sapiens
+ACD,Cluster 34,Seed,3,9606.ENSP00000483117,ACD,protein,Homo sapiens
+PPP2R5C,Cluster 45,Clustered,2.888888889,9606.ENSP00000412324,PPP2R5C,protein,Homo sapiens
+STX12,Cluster 51,Clustered,2.777777778,9606.ENSP00000363054,STX12,protein,Homo sapiens
+BRMS1L,Cluster 33,Seed,2.7,9606.ENSP00000216807,BRMS1L,protein,Homo sapiens
+DICER1,Cluster 40,Clustered,2.7,9606.ENSP00000437256,DICER1,protein,Homo sapiens
+CHD4,Cluster 30,Clustered,2.7,9606.ENSP00000440542,CHD4,protein,Homo sapiens
+CHD3,Cluster 30,Clustered,2.7,9606.ENSP00000369716,CHD3,protein,Homo sapiens
+MBD3,Cluster 30,Clustered,2.7,9606.ENSP00000412302,MBD3,protein,Homo sapiens
+REV3L,Cluster 34,Clustered,2.7,9606.ENSP00000351697,REV3L,protein,Homo sapiens
+NSFL1C,Cluster 36,Clustered,2.7,9606.ENSP00000418529,NSFL1C,protein,Homo sapiens
+RRAGA,,Unclustered,2.7,9606.ENSP00000369899,RRAGA,protein,Homo sapiens
+FAF1,Cluster 36,Clustered,2.7,9606.ENSP00000379457,FAF1,protein,Homo sapiens
+AGO1,Cluster 40,Clustered,2.7,9606.ENSP00000362300,AGO1,protein,Homo sapiens
+HNRNPA3,Cluster 40,Clustered,2.7,9606.ENSP00000376309,HNRNPA3,protein,Homo sapiens
+MATR3,Cluster 40,Clustered,2.7,9606.ENSP00000378284,MATR3,protein,Homo sapiens
+BCL10,,Unclustered,2.7,9606.ENSP00000498104,BCL10,protein,Homo sapiens
+UBE2D3,,Unclustered,2.4,9606.ENSP00000349722,UBE2D3,protein,Homo sapiens
+ARID4A,Cluster 33,Clustered,2.4,9606.ENSP00000347602,ARID4A,protein,Homo sapiens
+PRIM2,Cluster 34,Clustered,2.4,9606.ENSP00000484105,PRIM2,protein,Homo sapiens
+POLD2,Cluster 34,Clustered,2.4,9606.ENSP00000480186,POLD2,protein,Homo sapiens
+LMNA,,Unclustered,2.4,9606.ENSP00000357283,LMNA,protein,Homo sapiens
+BRMS1,Cluster 33,Clustered,2.4,9606.ENSP00000396052,BRMS1,protein,Homo sapiens
+PTBP1,,Unclustered,2.4,9606.ENSP00000349428,PTBP1,protein,Homo sapiens
+SNX4,,Unclustered,2.222222222,9606.ENSP00000251775,SNX4,protein,Homo sapiens
+LCP2,Cluster 79,Clustered,2.2,9606.ENSP00000046794,LCP2,protein,Homo sapiens
+SOS1,Cluster 79,Seed,2.2,9606.ENSP00000384675,SOS1,protein,Homo sapiens
+SIN3B,Cluster 33,Clustered,2.2,9606.ENSP00000369131,SIN3B,protein,Homo sapiens
+SAP18,Cluster 33,Clustered,2.2,9606.ENSP00000481842,SAP18,protein,Homo sapiens
+ATP5F1C,,Unclustered,2.2,9606.ENSP00000349142,ATP5F1C,protein,Homo sapiens
+ARID4B,,Unclustered,2.142857143,9606.ENSP00000264183,ARID4B,protein,Homo sapiens
+TRAT1,Cluster 77,Seed,2,9606.ENSP00000295756,TRAT1,protein,Homo sapiens
+FYN,Cluster 79,Clustered,2,9606.ENSP00000346671,FYN,protein,Homo sapiens
+PPP1R3F,,Unclustered,2,9606.ENSP00000055335,PPP1R3F,protein,Homo sapiens
+PPP1R3B,,Unclustered,2,9606.ENSP00000308318,PPP1R3B,protein,Homo sapiens
+NCOR2,Cluster 54,Clustered,2,9606.ENSP00000384018,NCOR2,protein,Homo sapiens
+OSGEP,Cluster 76,Clustered,2,9606.ENSP00000206542,OSGEP,protein,Homo sapiens
+TP53RK,Cluster 76,Clustered,2,9606.ENSP00000361186,TP53RK,protein,Homo sapiens
+TPRKB,Cluster 76,Seed,2,9606.ENSP00000325398,TPRKB,protein,Homo sapiens
+AHCTF1,,Unclustered,2,9606.ENSP00000355465,AHCTF1,protein,Homo sapiens
+FBXW11,,Unclustered,2,9606.ENSP00000265094,FBXW11,protein,Homo sapiens
+SRSF4,,Unclustered,2,9606.ENSP00000362900,SRSF4,protein,Homo sapiens
+SRSF6,,Unclustered,2,9606.ENSP00000244020,SRSF6,protein,Homo sapiens
+SAP30L,,Unclustered,2,9606.ENSP00000297109,SAP30L,protein,Homo sapiens
+STAG2,Cluster 75,Clustered,2,9606.ENSP00000218089,STAG2,protein,Homo sapiens
+SGO2,Cluster 75,Clustered,2,9606.ENSP00000350447,SGO2,protein,Homo sapiens
+RAD21,Cluster 75,Seed,2,9606.ENSP00000297338,RAD21,protein,Homo sapiens
+LRWD1,,Unclustered,2,9606.ENSP00000292616,LRWD1,protein,Homo sapiens
+RNF40,,Unclustered,2,9606.ENSP00000325677,RNF40,protein,Homo sapiens
+UBE4B,,Unclustered,2,9606.ENSP00000343001,UBE4B,protein,Homo sapiens
+VPS8,Cluster 39,Clustered,2,9606.ENSP00000487164,VPS8,protein,Homo sapiens
+VPS41,Cluster 39,Seed,2,9606.ENSP00000309457,VPS41,protein,Homo sapiens
+SGTA,Cluster 74,Clustered,2,9606.ENSP00000221566,SGTA,protein,Homo sapiens
+BAG6,Cluster 74,Clustered,2,9606.ENSP00000365131,BAG6,protein,Homo sapiens
+UBL4A,Cluster 74,Seed,2,9606.ENSP00000358674,UBL4A,protein,Homo sapiens
+SNAPC4,,Unclustered,2,9606.ENSP00000298532,SNAPC4,protein,Homo sapiens
+NCL,,Unclustered,2,9606.ENSP00000318195,NCL,protein,Homo sapiens
+USF2,Cluster 78,Clustered,2,9606.ENSP00000222305,USF2,protein,Homo sapiens
+SP1,Cluster 78,Clustered,2,9606.ENSP00000329357,SP1,protein,Homo sapiens
+USF1,Cluster 78,Clustered,2,9606.ENSP00000357000,USF1,protein,Homo sapiens
+LFNG,Cluster 73,Clustered,2,9606.ENSP00000222725,LFNG,protein,Homo sapiens
+MFNG,Cluster 73,Clustered,2,9606.ENSP00000349490,MFNG,protein,Homo sapiens
+RFNG,Cluster 73,Seed,2,9606.ENSP00000307971,RFNG,protein,Homo sapiens
+JADE1,,Unclustered,2,9606.ENSP00000226319,JADE1,protein,Homo sapiens
+IL12RB1,,Unclustered,2,9606.ENSP00000470788,IL12RB1,protein,Homo sapiens
+MAPK14,,Unclustered,2,9606.ENSP00000229795,MAPK14,protein,Homo sapiens
+PKN1,,Unclustered,2,9606.ENSP00000343325,PKN1,protein,Homo sapiens
+HSPE1,,Unclustered,2,9606.ENSP00000233893,HSPE1,protein,Homo sapiens
+HSPD1,,Unclustered,2,9606.ENSP00000340019,HSPD1,protein,Homo sapiens
+CWF19L1,,Unclustered,2,9606.ENSP00000326411,CWF19L1,protein,Homo sapiens
+POLDIP3,,Unclustered,2,9606.ENSP00000397927,POLDIP3,protein,Homo sapiens
+NT5C,Cluster 72,Clustered,2,9606.ENSP00000245552,NT5C,protein,Homo sapiens
+DCK,Cluster 72,Clustered,2,9606.ENSP00000286648,DCK,protein,Homo sapiens
+NT5C3A,Cluster 72,Seed,2,9606.ENSP00000476480,NT5C3A,protein,Homo sapiens
+TENT2,,Unclustered,2,9606.ENSP00000397563,TENT2,protein,Homo sapiens
+SGPP1,Cluster 71,Clustered,2,9606.ENSP00000247225,SGPP1,protein,Homo sapiens
+PLPP3,Cluster 71,Clustered,2,9606.ENSP00000360296,PLPP3,protein,Homo sapiens
+PLPP2,Cluster 71,Seed,2,9606.ENSP00000329697,PLPP2,protein,Homo sapiens
+DIABLO,,Unclustered,2,9606.ENSP00000499058,DIABLO,protein,Homo sapiens
+MIB2,,Unclustered,2,9606.ENSP00000426103,MIB2,protein,Homo sapiens
+MON1B,Cluster 70,Clustered,2,9606.ENSP00000248248,MON1B,protein,Homo sapiens
+CCZ1B,Cluster 70,Clustered,2,9606.ENSP00000314544,CCZ1B,protein,Homo sapiens
+CCZ1,Cluster 70,Seed,2,9606.ENSP00000325681,CCZ1,protein,Homo sapiens
+CAPRIN1,,Unclustered,2,9606.ENSP00000340329,CAPRIN1,protein,Homo sapiens
+VPS29,Cluster 69,Seed,2,9606.ENSP00000480853,VPS29,protein,Homo sapiens
+ZNF274,,Unclustered,2,9606.ENSP00000484810,ZNF274,protein,Homo sapiens
+SETDB1,,Unclustered,2,9606.ENSP00000271640,SETDB1,protein,Homo sapiens
+EMC8,Cluster 68,Clustered,2,9606.ENSP00000253457,EMC8,protein,Homo sapiens
+EMC6,Cluster 68,Clustered,2,9606.ENSP00000380322,EMC6,protein,Homo sapiens
+MMGT1,Cluster 68,Seed,2,9606.ENSP00000306220,MMGT1,protein,Homo sapiens
+RAD9A,,Unclustered,2,9606.ENSP00000311360,RAD9A,protein,Homo sapiens
+EIF2B5,,Unclustered,2,9606.ENSP00000497160,EIF2B5,protein,Homo sapiens
+EIF2B4,,Unclustered,2,9606.ENSP00000429323,EIF2B4,protein,Homo sapiens
+ELP3,,Unclustered,2,9606.ENSP00000256398,ELP3,protein,Homo sapiens
+ELP6,,Unclustered,2,9606.ENSP00000296149,ELP6,protein,Homo sapiens
+BRPF1,,Unclustered,2,9606.ENSP00000373340,BRPF1,protein,Homo sapiens
+NGLY1,,Unclustered,2,9606.ENSP00000280700,NGLY1,protein,Homo sapiens
+LPCAT2,Cluster 67,Clustered,2,9606.ENSP00000262134,LPCAT2,protein,Homo sapiens
+LPCAT1,Cluster 67,Clustered,2,9606.ENSP00000283415,LPCAT1,protein,Homo sapiens
+LPGAT1,Cluster 67,Seed,2,9606.ENSP00000355964,LPGAT1,protein,Homo sapiens
+LAMTOR4,Cluster 66,Clustered,2,9606.ENSP00000343118,LAMTOR4,protein,Homo sapiens
+LAMTOR3,Cluster 66,Seed,2,9606.ENSP00000424183,LAMTOR3,protein,Homo sapiens
+STAMBP,,Unclustered,2,9606.ENSP00000377633,STAMBP,protein,Homo sapiens
+LYL1,Cluster 38,Clustered,2,9606.ENSP00000264824,LYL1,protein,Homo sapiens
+GDI1,Cluster 56,Clustered,2,9606.ENSP00000394071,GDI1,protein,Homo sapiens
+NBN,,Unclustered,2,9606.ENSP00000265433,NBN,protein,Homo sapiens
+ATRIP,,Unclustered,2,9606.ENSP00000323099,ATRIP,protein,Homo sapiens
+KPNA2,,Unclustered,2,9606.ENSP00000438483,KPNA2,protein,Homo sapiens
+SCAP,Cluster 78,Seed,2,9606.ENSP00000265565,SCAP,protein,Homo sapiens
+GID8,Cluster 65,Clustered,2,9606.ENSP00000266069,GID8,protein,Homo sapiens
+MAEA,Cluster 65,Clustered,2,9606.ENSP00000302830,MAEA,protein,Homo sapiens
+ARMC8,Cluster 65,Seed,2,9606.ENSP00000419413,ARMC8,protein,Homo sapiens
+ITPK1,Cluster 64,Clustered,2,9606.ENSP00000267615,ITPK1,protein,Homo sapiens
+INPP5A,Cluster 64,Clustered,2,9606.ENSP00000357583,INPP5A,protein,Homo sapiens
+INPP5K,Cluster 64,Seed,2,9606.ENSP00000413937,INPP5K,protein,Homo sapiens
+ADRB2,,Unclustered,2,9606.ENSP00000305372,ADRB2,protein,Homo sapiens
+ECSIT,,Unclustered,2,9606.ENSP00000270517,ECSIT,protein,Homo sapiens
+TIMM44,,Unclustered,2,9606.ENSP00000270538,TIMM44,protein,Homo sapiens
+PAM16,,Unclustered,2,9606.ENSP00000315693,PAM16,protein,Homo sapiens
+UPF3B,,Unclustered,2,9606.ENSP00000276201,UPF3B,protein,Homo sapiens
+UPF2,,Unclustered,2,9606.ENSP00000348708,UPF2,protein,Homo sapiens
+LIN7C,Cluster 59,Clustered,2,9606.ENSP00000278193,LIN7C,protein,Homo sapiens
+NVL,,Unclustered,2,9606.ENSP00000281701,NVL,protein,Homo sapiens
+RIOK3,,Unclustered,2,9606.ENSP00000341874,RIOK3,protein,Homo sapiens
+WIPI2,,Unclustered,2,9606.ENSP00000288828,WIPI2,protein,Homo sapiens
+TECPR1,,Unclustered,2,9606.ENSP00000404923,TECPR1,protein,Homo sapiens
+TSEN54,,Unclustered,2,9606.ENSP00000327487,TSEN54,protein,Homo sapiens
+TSEN15,,Unclustered,2,9606.ENSP00000355299,TSEN15,protein,Homo sapiens
+COL18A1,,Unclustered,2,9606.ENSP00000352798,COL18A1,protein,Homo sapiens
+SPRTN,,Unclustered,2,9606.ENSP00000295050,SPRTN,protein,Homo sapiens
+WDFY3,,Unclustered,2,9606.ENSP00000295888,WDFY3,protein,Homo sapiens
+THOC7,,Unclustered,2,9606.ENSP00000295899,THOC7,protein,Homo sapiens
+COG5,Cluster 63,Clustered,2,9606.ENSP00000297135,COG5,protein,Homo sapiens
+COG2,Cluster 63,Clustered,2,9606.ENSP00000355629,COG2,protein,Homo sapiens
+COG7,Cluster 63,Seed,2,9606.ENSP00000305442,COG7,protein,Homo sapiens
+MMS19,,Unclustered,2,9606.ENSP00000359818,MMS19,protein,Homo sapiens
+MYB,Cluster 38,Seed,2,9606.ENSP00000339992,MYB,protein,Homo sapiens
+LIN37,,Unclustered,2,9606.ENSP00000301159,LIN37,protein,Homo sapiens
+N6AMT1,,Unclustered,2,9606.ENSP00000303584,HEMK2,protein,Homo sapiens
+BRD3,,Unclustered,2,9606.ENSP00000305918,BRD3,protein,Homo sapiens
+QARS1,Cluster 62,Clustered,2,9606.ENSP00000307567,QARS1,protein,Homo sapiens
+EEF1E1,Cluster 62,Clustered,2,9606.ENSP00000369038,EEF1E1,protein,Homo sapiens
+LARS1,Cluster 62,Seed,2,9606.ENSP00000377954,LARS1,protein,Homo sapiens
+EIF4EBP3,Cluster 61,Clustered,2,9606.ENSP00000308472,EIF4EBP3,protein,Homo sapiens
+EIF4E3,Cluster 61,Clustered,2,9606.ENSP00000393324,EIF4E3,protein,Homo sapiens
+EIF4G2,Cluster 61,Seed,2,9606.ENSP00000433664,EIF4G2,protein,Homo sapiens
+GABRB3,,Unclustered,2,9606.ENSP00000308725,GABRB3,protein,Homo sapiens
+GABARAPL1,,Unclustered,2,9606.ENSP00000411256,GABARAPL1,protein,Homo sapiens
+GABRE,,Unclustered,2,9606.ENSP00000359353,GABRE,protein,Homo sapiens
+BOD1,Cluster 60,Clustered,2,9606.ENSP00000309644,BOD1,protein,Homo sapiens
+CENPF,Cluster 60,Clustered,2,9606.ENSP00000355922,CENPF,protein,Homo sapiens
+SKA2,Cluster 60,Seed,2,9606.ENSP00000333433,SKA2,protein,Homo sapiens
+CKS2,,Unclustered,2,9606.ENSP00000364976,CKS2,protein,Homo sapiens
+POLD4,,Unclustered,2,9606.ENSP00000311368,POLD4,protein,Homo sapiens
+GNG10,,Unclustered,2,9606.ENSP00000363411,GNG10,protein,Homo sapiens
+GNG5,,Unclustered,2,9606.ENSP00000359675,GNG5,protein,Homo sapiens
+FPR2,,Unclustered,2,9606.ENSP00000468897,FPR2,protein,Homo sapiens
+WASF2,Cluster 59,Seed,2,9606.ENSP00000483313,WASF2,protein,Homo sapiens
+BBS10,,Unclustered,2,9606.ENSP00000497413,BBS10,protein,Homo sapiens
+ZNF687,,Unclustered,2,9606.ENSP00000319829,ZNF687,protein,Homo sapiens
+LYPLA1,Cluster 37,Clustered,2,9606.ENSP00000320043,LYPLA1,protein,Homo sapiens
+APH1A,,Unclustered,2,9606.ENSP00000358105,APH1A,protein,Homo sapiens
+GP1BA,,Unclustered,2,9606.ENSP00000329380,GP1BA,protein,Homo sapiens
+VMA21,,Unclustered,2,9606.ENSP00000359386,VMA21,protein,Homo sapiens
+MAPK8IP2,Cluster 58,Clustered,2,9606.ENSP00000330572,MAPK8IP2,protein,Homo sapiens
+MAPK8IP3,Cluster 58,Clustered,2,9606.ENSP00000481780,MAPK8IP3,protein,Homo sapiens
+MAPK9,Cluster 58,Seed,2,9606.ENSP00000394560,MAPK9,protein,Homo sapiens
+AP1M1,,Unclustered,2,9606.ENSP00000388996,AP1M1,protein,Homo sapiens
+RAD51C,Cluster 57,Clustered,2,9606.ENSP00000336701,RAD51C,protein,Homo sapiens
+SFR1,Cluster 57,Clustered,2,9606.ENSP00000358742,SFR1,protein,Homo sapiens
+RAD51D,Cluster 57,Seed,2,9606.ENSP00000466399,RAD51D,protein,Homo sapiens
+BRIX1,,Unclustered,2,9606.ENSP00000338862,BRIX1,protein,Homo sapiens
+WDR74,,Unclustered,2,9606.ENSP00000432119,WDR74,protein,Homo sapiens
+IFNAR2,,Unclustered,2,9606.ENSP00000343957,IFNAR2,protein,Homo sapiens
+CCM2,,Unclustered,2,9606.ENSP00000370503,CCM2,protein,Homo sapiens
+NOTCH4,,Unclustered,2,9606.ENSP00000364163,NOTCH4,protein,Homo sapiens
+SRPK1,,Unclustered,2,9606.ENSP00000362931,SRPK1,protein,Homo sapiens
+PIAS2,,Unclustered,2,9606.ENSP00000465676,PIAS2,protein,Homo sapiens
+ZNF451,,Unclustered,2,9606.ENSP00000359740,ZNF451,protein,Homo sapiens
+PHF20L1,,Unclustered,2,9606.ENSP00000378784,PHF20L1,protein,Homo sapiens
+CARD9,,Unclustered,2,9606.ENSP00000360797,CARD9,protein,Homo sapiens
+RAB5B,Cluster 56,Clustered,2,9606.ENSP00000353444,RAB5B,protein,Homo sapiens
+RAB5C,Cluster 56,Seed,2,9606.ENSP00000447053,RAB5C,protein,Homo sapiens
+TLR9,,Unclustered,2,9606.ENSP00000353874,TLR9,protein,Homo sapiens
+QKI,,Unclustered,2,9606.ENSP00000355094,QKI,protein,Homo sapiens
+CSDE1,,Unclustered,2,9606.ENSP00000481762,CSDE1,protein,Homo sapiens
+ATXN7L2,,Unclustered,2,9606.ENSP00000358886,ATXN7L2,protein,Homo sapiens
+COX7A2,,Unclustered,2,9606.ENSP00000359098,COX7A2,protein,Homo sapiens
+IL13RA1,,Unclustered,2,9606.ENSP00000360730,IL13RA1,protein,Homo sapiens
+AMOT,Cluster 55,Clustered,2,9606.ENSP00000361027,AMOT,protein,Homo sapiens
+PRKCZ,Cluster 55,Clustered,2,9606.ENSP00000367830,PRKCZ,protein,Homo sapiens
+AMOTL2,Cluster 55,Seed,2,9606.ENSP00000424765,AMOTL2,protein,Homo sapiens
+LYPLA2,Cluster 37,Seed,2,9606.ENSP00000363638,LYPLA2,protein,Homo sapiens
+GPS2,Cluster 54,Clustered,2,9606.ENSP00000379841,GPS2,protein,Homo sapiens
+TBL1X,Cluster 54,Clustered,2,9606.ENSP00000495556,TBL1X,protein,Homo sapiens
+CSF2RB,,Unclustered,2,9606.ENSP00000384053,CSF2RB,protein,Homo sapiens
+PTPN6,,Unclustered,2,9606.ENSP00000391592,PTPN6,protein,Homo sapiens
+PIK3R1,Cluster 79,Clustered,1.928571429,9606.ENSP00000428056,PIK3R1,protein,Homo sapiens
+HNRNPH1,,Unclustered,1.821428571,9606.ENSP00000349168,HNRNPH1,protein,Homo sapiens
+NCK1,Cluster 59,Clustered,1.75,9606.ENSP00000417273,NCK1,protein,Homo sapiens
+MCM7,,Unclustered,1.714285714,9606.ENSP00000307288,MCM7,protein,Homo sapiens
+CSNK1A1,,Unclustered,1.714285714,9606.ENSP00000261798,CSNK1A1,protein,Homo sapiens
+PUF60,,Unclustered,1.714285714,9606.ENSP00000434359,PUF60,protein,Homo sapiens
+PTK2,,Unclustered,1.714285714,9606.ENSP00000341189,PTK2,protein,Homo sapiens
+MLST8,Cluster 66,Clustered,1.714285714,9606.ENSP00000457870,MLST8,protein,Homo sapiens
+DCP2,,Unclustered,1.714285714,9606.ENSP00000373715,DCP2,protein,Homo sapiens
+CD4,Cluster 77,Clustered,1.666666667,9606.ENSP00000011653,CD4,protein,Homo sapiens
+CD8A,Cluster 77,Clustered,1.666666667,9606.ENSP00000386559,CD8A,protein,Homo sapiens
+DCUN1D5,,Unclustered,1.666666667,9606.ENSP00000260247,DCUN1D5,protein,Homo sapiens
+UBE2M,,Unclustered,1.666666667,9606.ENSP00000253023,UBE2M,protein,Homo sapiens
+PAPOLG,,Unclustered,1.666666667,9606.ENSP00000238714,PAPOLG,protein,Homo sapiens
+VPS18,Cluster 39,Clustered,1.666666667,9606.ENSP00000220509,VPS18,protein,Homo sapiens
+VPS16,Cluster 39,Clustered,1.666666667,9606.ENSP00000369810,VPS16,protein,Homo sapiens
+KAT7,,Unclustered,1.666666667,9606.ENSP00000259021,KAT7,protein,Homo sapiens
+CDK1,,Unclustered,1.666666667,9606.ENSP00000378699,CDK1,protein,Homo sapiens
+DLG1,Cluster 59,Clustered,1.666666667,9606.ENSP00000345731,DLG1,protein,Homo sapiens
+FYTTD1,,Unclustered,1.666666667,9606.ENSP00000241502,FYTTD1,protein,Homo sapiens
+CHERP,,Unclustered,1.666666667,9606.ENSP00000439856,CHERP,protein,Homo sapiens
+SUMO2,,Unclustered,1.666666667,9606.ENSP00000405965,SUMO2,protein,Homo sapiens
+BANF1,Cluster 80,Clustered,1.666666667,9606.ENSP00000433760,BANF1,protein,Homo sapiens
+TMPO,Cluster 80,Seed,1.666666667,9606.ENSP00000266732,TMPO,protein,Homo sapiens
+GATA2,Cluster 38,Clustered,1.666666667,9606.ENSP00000345681,GATA2,protein,Homo sapiens
+RUNX1,Cluster 38,Clustered,1.666666667,9606.ENSP00000300305,RUNX1,protein,Homo sapiens
+SREBF1,Cluster 78,Clustered,1.666666667,9606.ENSP00000348069,SREBF1,protein,Homo sapiens
+SREBF2,Cluster 78,Clustered,1.666666667,9606.ENSP00000354476,SREBF2,protein,Homo sapiens
+E2F5,,Unclustered,1.666666667,9606.ENSP00000398124,E2F5,protein,Homo sapiens
+DLG4,Cluster 59,Clustered,1.666666667,9606.ENSP00000497806,DLG4,protein,Homo sapiens
+GNA12,,Unclustered,1.666666667,9606.ENSP00000275364,GNA12,protein,Homo sapiens
+INPP5D,,Unclustered,1.666666667,9606.ENSP00000405338,INPP5D,protein,Homo sapiens
+BRD2,,Unclustered,1.666666667,9606.ENSP00000378702,BRD2,protein,Homo sapiens
+BAIAP2,Cluster 59,Clustered,1.666666667,9606.ENSP00000316338,BAIAP2,protein,Homo sapiens
+BRK1,Cluster 59,Clustered,1.666666667,9606.ENSP00000432472,BRK1,protein,Homo sapiens
+PNPLA6,Cluster 37,Clustered,1.666666667,9606.ENSP00000407509,PNPLA6,protein,Homo sapiens
+PNPLA7,Cluster 37,Clustered,1.666666667,9606.ENSP00000384610,PNPLA7,protein,Homo sapiens
+PSEN1,,Unclustered,1.666666667,9606.ENSP00000326366,PSEN1,protein,Homo sapiens
+RBPJ,,Unclustered,1.666666667,9606.ENSP00000345206,RBPJ,protein,Homo sapiens
+HNRNPAB,,Unclustered,1.666666667,9606.ENSP00000425031,HNRNPAB,protein,Homo sapiens
+SNX5,Cluster 69,Clustered,1.666666667,9606.ENSP00000366998,SNX5,protein,Homo sapiens
+SNX6,Cluster 69,Clustered,1.666666667,9606.ENSP00000498872,SNX6,protein,Homo sapiens
+NPLOC4,,Unclustered,1.607142857,9606.ENSP00000331487,NPLOC4,protein,Homo sapiens
+DCUN1D1,,Unclustered,1.4,9606.ENSP00000292782,DCUN1D1,protein,Homo sapiens
+GNAQ,,Unclustered,1.4,9606.ENSP00000286548,GNAQ,protein,Homo sapiens
+LMNB1,Cluster 80,Clustered,1.4,9606.ENSP00000261366,LMNB1,protein,Homo sapiens
+EMD,Cluster 80,Clustered,1.4,9606.ENSP00000358857,EMD,protein,Homo sapiens
+GNAI2,,Unclustered,1.4,9606.ENSP00000312999,GNAI2,protein,Homo sapiens
+ERBB2,,Unclustered,1.2,9606.ENSP00000269571,ERBB2,protein,Homo sapiens
+AKT1,,Unclustered,1.2,9606.ENSP00000451828,AKT1,protein,Homo sapiens
+FANCE,,Unclustered,1.2,9606.ENSP00000229769,FANCE,protein,Homo sapiens
+MAP2K3,,Unclustered,1.2,9606.ENSP00000345083,MAP2K3,protein,Homo sapiens
+NSF,,Unclustered,1.2,9606.ENSP00000381293,NSF,protein,Homo sapiens
+TRIM28,,Unclustered,1.2,9606.ENSP00000253024,TRIM28,protein,Homo sapiens
+LBR,,Unclustered,1.2,9606.ENSP00000339883,LBR,protein,Homo sapiens
+GRK2,,Unclustered,1.2,9606.ENSP00000312262,GRK2,protein,Homo sapiens
+YWHAZ,,Unclustered,1.2,9606.ENSP00000379287,YWHAZ,protein,Homo sapiens
+UBE2L3,,Unclustered,1.2,9606.ENSP00000400906,UBE2L3,protein,Homo sapiens
+KPNB1,,Unclustered,1.2,9606.ENSP00000290158,KPNB1,protein,Homo sapiens
+INPPL1,,Unclustered,1.2,9606.ENSP00000298229,INPPL1,protein,Homo sapiens
+UBE2I,,Unclustered,1.066666667,9606.ENSP00000348056,UBE2I,protein,Homo sapiens
+THOC5,,Unclustered,1.066666667,9606.ENSP00000420306,THOC5,protein,Homo sapiens
+NOTCH1,,Unclustered,1.047619048,9606.ENSP00000498587,NOTCH1,protein,Homo sapiens
+ATG12,,Unclustered,0.952380952,9606.ENSP00000425107,ATG12,protein,Homo sapiens
+STUB1,,Unclustered,0.928571429,9606.ENSP00000219548,STUB1,protein,Homo sapiens
+HNRNPU,,Unclustered,0.928571429,9606.ENSP00000491215,HNRNPU,protein,Homo sapiens
+BTK,,Unclustered,0.857142857,9606.ENSP00000483570,BTK,protein,Homo sapiens
+GNB1,,Unclustered,0.857142857,9606.ENSP00000367872,GNB1,protein,Homo sapiens
+HLA-DMB,,Unclustered,0.666666667,9606.ENSP00000398890,HLA-DMB,protein,Homo sapiens
+GOLPH3,,Unclustered,0.666666667,9606.ENSP00000265070,GOLPH3,protein,Homo sapiens
+TBC1D23,,Unclustered,0.666666667,9606.ENSP00000377700,TBC1D23,protein,Homo sapiens
+VRK1,,Unclustered,0.666666667,9606.ENSP00000216639,VRK1,protein,Homo sapiens
+ANKLE2,,Unclustered,0.666666667,9606.ENSP00000350686,ANKLE2,protein,Homo sapiens
+FBXO2,,Unclustered,0.666666667,9606.ENSP00000346240,FBXO2,protein,Homo sapiens
+PLOD3,,Unclustered,0.666666667,9606.ENSP00000223127,PLOD3,protein,Homo sapiens
+ATP1B1,,Unclustered,0.666666667,9606.ENSP00000356790,ATP1B1,protein,Homo sapiens
+S1PR1,,Unclustered,0.666666667,9606.ENSP00000305416,S1PR1,protein,Homo sapiens
+TBC1D10A,,Unclustered,0.666666667,9606.ENSP00000384996,TBC1D10A,protein,Homo sapiens
+STK38,,Unclustered,0.666666667,9606.ENSP00000229812,STK38,protein,Homo sapiens
+SPTLC1,,Unclustered,0.666666667,9606.ENSP00000262554,SPTLC1,protein,Homo sapiens
+RBM10,,Unclustered,0.666666667,9606.ENSP00000328848,RBM10,protein,Homo sapiens
+SH3GLB1,,Unclustered,0.666666667,9606.ENSP00000479919,SH3GLB1,protein,Homo sapiens
+GSTP1,,Unclustered,0.666666667,9606.ENSP00000381607,GSTP1,protein,Homo sapiens
+PPFIA1,,Unclustered,0.666666667,9606.ENSP00000253925,PPFIA1,protein,Homo sapiens
+RXRB,,Unclustered,0.666666667,9606.ENSP00000363817,RXRB,protein,Homo sapiens
+TNPO1,,Unclustered,0.666666667,9606.ENSP00000336712,TNPO1,protein,Homo sapiens
+CSNK1G2,,Unclustered,0.666666667,9606.ENSP00000255641,CSNK1G2,protein,Homo sapiens
+USP33,,Unclustered,0.666666667,9606.ENSP00000359829,USP33,protein,Homo sapiens
+LAMC1,,Unclustered,0.666666667,9606.ENSP00000258341,LAMC1,protein,Homo sapiens
+PRNP,,Unclustered,0.666666667,9606.ENSP00000399376,PRNP,protein,Homo sapiens
+LRPPRC,,Unclustered,0.666666667,9606.ENSP00000260665,LRPPRC,protein,Homo sapiens
+ERBIN,,Unclustered,0.666666667,9606.ENSP00000426632,ERBIN,protein,Homo sapiens
+WTAP,,Unclustered,0.666666667,9606.ENSP00000351141,WTAP,protein,Homo sapiens
+ARF4,,Unclustered,0.666666667,9606.ENSP00000306010,ARF4,protein,Homo sapiens
+RAB3IP,,Unclustered,0.666666667,9606.ENSP00000447300,RAB3IP,protein,Homo sapiens
+NLRC5,,Unclustered,0.666666667,9606.ENSP00000262510,NLRC5,protein,Homo sapiens
+PIP5K1C,,Unclustered,0.666666667,9606.ENSP00000466363,PIP5K1C,protein,Homo sapiens
+GDI2,,Unclustered,0.666666667,9606.ENSP00000369538,GDI2,protein,Homo sapiens
+FCGR1A,,Unclustered,0.666666667,9606.ENSP00000358165,FCGR1A,protein,Homo sapiens
+FCGR2A,,Unclustered,0.666666667,9606.ENSP00000271450,FCGR2A,protein,Homo sapiens
+EPN2,,Unclustered,0.666666667,9606.ENSP00000320543,EPN2,protein,Homo sapiens
+COMMD10,,Unclustered,0.666666667,9606.ENSP00000274458,COMMD10,protein,Homo sapiens
+DOK2,,Unclustered,0.666666667,9606.ENSP00000276420,DOK2,protein,Homo sapiens
+CHEK2,,Unclustered,0.666666667,9606.ENSP00000372023,CHEK2,protein,Homo sapiens
+PPP6R1,,Unclustered,0.666666667,9606.ENSP00000414202,PPP6R1,protein,Homo sapiens
+PHB,,Unclustered,0.666666667,9606.ENSP00000479488,PHB1,protein,Homo sapiens
+ATG2A,,Unclustered,0.666666667,9606.ENSP00000366475,ATG2A,protein,Homo sapiens
+CTBP1,,Unclustered,0.666666667,9606.ENSP00000290921,CTBP1,protein,Homo sapiens
+SCFD1,,Unclustered,0.666666667,9606.ENSP00000390783,SCFD1,protein,Homo sapiens
+MAIP1,,Unclustered,0.666666667,9606.ENSP00000295079,MAIP1,protein,Homo sapiens
+BCLAF1,,Unclustered,0.666666667,9606.ENSP00000435210,BCLAF1,protein,Homo sapiens
+RHOT1,,Unclustered,0.666666667,9606.ENSP00000351132,RHOT1,protein,Homo sapiens
+GAK,,Unclustered,0.666666667,9606.ENSP00000314499,GAK,protein,Homo sapiens
+SPRED1,,Unclustered,0.666666667,9606.ENSP00000299084,SPRED1,protein,Homo sapiens
+NF1,,Unclustered,0.666666667,9606.ENSP00000351015,NF1,protein,Homo sapiens
+TMED7,,Unclustered,0.666666667,9606.ENSP00000405926,TMED7,protein,Homo sapiens
+PCLAF,,Unclustered,0.666666667,9606.ENSP00000300035,PCLAF,protein,Homo sapiens
+LARP7,,Unclustered,0.666666667,9606.ENSP00000422626,LARP7,protein,Homo sapiens
+PPID,,Unclustered,0.666666667,9606.ENSP00000303754,PPID,protein,Homo sapiens
+SLC25A6,,Unclustered,0.666666667,9606.ENSP00000370808,SLC25A6,protein,Homo sapiens
+CNNM3,,Unclustered,0.666666667,9606.ENSP00000305449,CNNM3,protein,Homo sapiens
+ZBTB17,,Unclustered,0.666666667,9606.ENSP00000364885,ZBTB17,protein,Homo sapiens
+APOBEC3G,,Unclustered,0.666666667,9606.ENSP00000385057,APOBEC3G,protein,Homo sapiens
+RHNO1,,Unclustered,0.666666667,9606.ENSP00000479598,RHNO1,protein,Homo sapiens
+ZYX,,Unclustered,0.666666667,9606.ENSP00000324422,ZYX,protein,Homo sapiens
+RSU1,,Unclustered,0.666666667,9606.ENSP00000367154,RSU1,protein,Homo sapiens
+CLIP1,,Unclustered,0.666666667,9606.ENSP00000479322,CLIP1,protein,Homo sapiens
+GLRX3,,Unclustered,0.666666667,9606.ENSP00000357633,GLRX3,protein,Homo sapiens
+TNFRSF14,,Unclustered,0.666666667,9606.ENSP00000347948,TNFRSF14,protein,Homo sapiens
+LIMK1,,Unclustered,0.666666667,9606.ENSP00000336740,LIMK1,protein,Homo sapiens
+PRDX6,,Unclustered,0.666666667,9606.ENSP00000342026,PRDX6,protein,Homo sapiens
+DYRK2,,Unclustered,0.666666667,9606.ENSP00000342105,DYRK2,protein,Homo sapiens
+RNF41,,Unclustered,0.666666667,9606.ENSP00000342755,RNF41,protein,Homo sapiens
+GNL3,,Unclustered,0.666666667,9606.ENSP00000395772,GNL3,protein,Homo sapiens
+PTPRC,,Unclustered,0.666666667,9606.ENSP00000411355,PTPRC,protein,Homo sapiens
+PEX14,,Unclustered,0.666666667,9606.ENSP00000349016,PEX14,protein,Homo sapiens
+BCAP31,,Unclustered,0.666666667,9606.ENSP00000392330,BCAP31,protein,Homo sapiens
+AKAP8L,,Unclustered,0.666666667,9606.ENSP00000380557,AKAP8L,protein,Homo sapiens
+GTF2I,,Unclustered,0.666666667,9606.ENSP00000460070,GTF2I,protein,Homo sapiens
+NUMA1,,Unclustered,0.666666667,9606.ENSP00000377298,NUMA1,protein,Homo sapiens
+GADD45A,,Unclustered,0.666666667,9606.ENSP00000360025,GADD45A,protein,Homo sapiens
+SRSF10,,Unclustered,0.666666667,9606.ENSP00000420195,SRSF10,protein,Homo sapiens
+HNRNPR,,Unclustered,0.666666667,9606.ENSP00000363745,HNRNPR,protein,Homo sapiens
+MAP1LC3A,,Unclustered,0.666666667,9606.ENSP00000363970,MAP1LC3A,protein,Homo sapiens
+FUNDC1,,Unclustered,0.666666667,9606.ENSP00000367284,FUNDC1,protein,Homo sapiens
+ATG9A,,Unclustered,0.666666667,9606.ENSP00000386710,ATG9A,protein,Homo sapiens
+PARVG,,Unclustered,0.666666667,9606.ENSP00000391583,PARVG,protein,Homo sapiens
+NCBP3,,Unclustered,0.666666667,9606.ENSP00000373657,NCBP3,protein,Homo sapiens
+SEPTIN9,,Unclustered,0.666666667,9606.ENSP00000391249,SEPTIN9,protein,Homo sapiens
+SYTL1,,Unclustered,0.666666667,9606.ENSP00000440704,SYTL1,protein,Homo sapiens
+CRY2,,Unclustered,0.666666667,9606.ENSP00000478187,CRY2,protein,Homo sapiens
+CHEK1,,Unclustered,0.666666667,9606.ENSP00000391090,CHEK1,protein,Homo sapiens
+TNIK,,Unclustered,0.666666667,9606.ENSP00000399511,TNIK,protein,Homo sapiens
+DAPK3,,Unclustered,0.666666667,9606.ENSP00000442973,DAPK3,protein,Homo sapiens
+HDAC7,,Unclustered,0.5,9606.ENSP00000080059,HDAC7,protein,Homo sapiens
+MEF2A,,Unclustered,0.5,9606.ENSP00000453095,MEF2A,protein,Homo sapiens
+RAB27A,,Unclustered,0.5,9606.ENSP00000379601,RAB27A,protein,Homo sapiens
+CSK,,Unclustered,0.5,9606.ENSP00000220003,CSK,protein,Homo sapiens
+GABPB1,,Unclustered,0.5,9606.ENSP00000220429,GABPB1,protein,Homo sapiens
+RAB35,,Unclustered,0.5,9606.ENSP00000229340,RAB35,protein,Homo sapiens
+TIA1,,Unclustered,0.5,9606.ENSP00000401371,TIA1,protein,Homo sapiens
+ATG14,,Unclustered,0.5,9606.ENSP00000247178,ATG14,protein,Homo sapiens
+SIRT2,,Unclustered,0.5,9606.ENSP00000249396,SIRT2,protein,Homo sapiens
+KMT2E,,Unclustered,0.5,9606.ENSP00000312379,KMT2E,protein,Homo sapiens
+MAP1S,,Unclustered,0.5,9606.ENSP00000325313,MAP1S,protein,Homo sapiens
+KLRC1,,Unclustered,0.5,9606.ENSP00000438038,KLRC1,protein,Homo sapiens
+RAB11FIP3,,Unclustered,0.5,9606.ENSP00000262305,RAB11FIP3,protein,Homo sapiens
+RAB7A,,Unclustered,0.5,9606.ENSP00000265062,RAB7A,protein,Homo sapiens
+RASSF5,,Unclustered,0.5,9606.ENSP00000462099,RASSF5,protein,Homo sapiens
+BBS4,,Unclustered,0.5,9606.ENSP00000268057,BBS4,protein,Homo sapiens
+MBP,,Unclustered,0.5,9606.ENSP00000380958,MBP,protein,Homo sapiens
+PVR,,Unclustered,0.5,9606.ENSP00000402060,PVR,protein,Homo sapiens
+RHOC,,Unclustered,0.5,9606.ENSP00000285735,RHOC,protein,Homo sapiens
+MCL1,,Unclustered,0.5,9606.ENSP00000358022,MCL1,protein,Homo sapiens
+PPARD,,Unclustered,0.5,9606.ENSP00000310928,PPARD,protein,Homo sapiens
+VIRMA,,Unclustered,0.5,9606.ENSP00000297591,VIRMA,protein,Homo sapiens
+YWHAG,,Unclustered,0.5,9606.ENSP00000306330,YWHAG,protein,Homo sapiens
+RASSF1,,Unclustered,0.5,9606.ENSP00000349547,RASSF1,protein,Homo sapiens
+CSNK1E,,Unclustered,0.5,9606.ENSP00000380044,CSNK1E,protein,Homo sapiens
+NCR3,,Unclustered,0.5,9606.ENSP00000342156,NCR3,protein,Homo sapiens
+MAF,,Unclustered,0.5,9606.ENSP00000327048,MAF,protein,Homo sapiens
+EPN1,,Unclustered,0.5,9606.ENSP00000406209,EPN1,protein,Homo sapiens
+PCBP2,,Unclustered,0.5,9606.ENSP00000352438,PCBP2,protein,Homo sapiens
+YTHDC1,,Unclustered,0.5,9606.ENSP00000463982,YTHDC1,protein,Homo sapiens
+PEX19,,Unclustered,0.4,9606.ENSP00000357051,PEX19,protein,Homo sapiens
+PTPN22,,Unclustered,0.4,9606.ENSP00000352833,PTPN22,protein,Homo sapiens
+EWSR1,,Unclustered,0.4,9606.ENSP00000400142,EWSR1,protein,Homo sapiens
+ULK1,,Unclustered,0.4,9606.ENSP00000324560,ULK1,protein,Homo sapiens
+IRF3,,Unclustered,0.4,9606.ENSP00000471896,IRF3,protein,Homo sapiens
+GIT1,,Unclustered,0.4,9606.ENSP00000378338,GIT1,protein,Homo sapiens
+RARA,,Unclustered,0.4,9606.ENSP00000254066,RARA,protein,Homo sapiens
+PRKACB,,Unclustered,0.4,9606.ENSP00000359719,PRKACB,protein,Homo sapiens
+LRRK2,,Unclustered,0.4,9606.ENSP00000298910,LRRK2,protein,Homo sapiens
+CTLA4,,Unclustered,0.4,9606.ENSP00000497102,CTLA4,protein,Homo sapiens
+RBMX,,Unclustered,0.4,9606.ENSP00000359645,RBMX,protein,Homo sapiens
+NLRP3,,Unclustered,0.333333333,9606.ENSP00000337383,NLRP3,protein,Homo sapiens
+SMAD2,,Unclustered,0.222222222,9606.ENSP00000262160,SMAD2,protein,Homo sapiens
+RPAP3,,Unclustered,0,9606.ENSP00000005386,RPAP3,protein,Homo sapiens
+URI1,,Unclustered,0,9606.ENSP00000376097,URI1,protein,Homo sapiens
+CD74,,Unclustered,0,9606.ENSP00000009530,CD74,protein,Homo sapiens
+ICAM3,,Unclustered,0,9606.ENSP00000160262,ICAM3,protein,Homo sapiens
+MNT,,Unclustered,0,9606.ENSP00000174618,MNT,protein,Homo sapiens
+MAP2K5,,Unclustered,0,9606.ENSP00000178640,MAP2K5,protein,Homo sapiens
+MAPK7,,Unclustered,0,9606.ENSP00000311005,MAPK7,protein,Homo sapiens
+HSPB11,,Unclustered,0,9606.ENSP00000194214,IFT25,protein,Homo sapiens
+IFT20,,Unclustered,0,9606.ENSP00000464443,IFT20,protein,Homo sapiens
+AMT,,Unclustered,0,9606.ENSP00000273588,AMT,protein,Homo sapiens
+UNC13D,,Unclustered,0,9606.ENSP00000207549,UNC13D,protein,Homo sapiens
+HSCB,,Unclustered,0,9606.ENSP00000216027,HSCB,protein,Homo sapiens
+HMGXB4,,Unclustered,0,9606.ENSP00000216106,HMGXB4,protein,Homo sapiens
+FBXL5,,Unclustered,0,9606.ENSP00000344866,FBXL5,protein,Homo sapiens
+SESN1,,Unclustered,0,9606.ENSP00000393762,SESN1,protein,Homo sapiens
+FBXO7,,Unclustered,0,9606.ENSP00000266087,FBXO7,protein,Homo sapiens
+PNN,,Unclustered,0,9606.ENSP00000216832,PNN,protein,Homo sapiens
+CDK5RAP1,,Unclustered,0,9606.ENSP00000217372,CDK5RAP1,protein,Homo sapiens
+IDH3G,,Unclustered,0,9606.ENSP00000217901,IDH3G,protein,Homo sapiens
+IDH1,,Unclustered,0,9606.ENSP00000390265,IDH1,protein,Homo sapiens
+ABCD1,,Unclustered,0,9606.ENSP00000218104,ABCD1,protein,Homo sapiens
+DNAJB6,,Unclustered,0,9606.ENSP00000262177,DNAJB6,protein,Homo sapiens
+PAG1,,Unclustered,0,9606.ENSP00000220597,PAG1,protein,Homo sapiens
+KIF5B,,Unclustered,0,9606.ENSP00000307078,KIF5B,protein,Homo sapiens
+GABPA,,Unclustered,0,9606.ENSP00000346886,GABPA,protein,Homo sapiens
+EXTL3,,Unclustered,0,9606.ENSP00000220562,EXTL3,protein,Homo sapiens
+EXTL2,,Unclustered,0,9606.ENSP00000359131,EXTL2,protein,Homo sapiens
+SNAPC2,,Unclustered,0,9606.ENSP00000221573,SNAPC2,protein,Homo sapiens
+COL9A2,,Unclustered,0,9606.ENSP00000361834,COL9A2,protein,Homo sapiens
+COLGALT1,,Unclustered,0,9606.ENSP00000252599,COLGALT1,protein,Homo sapiens
+HELB,,Unclustered,0,9606.ENSP00000247815,HELB,protein,Homo sapiens
+WFS1,,Unclustered,0,9606.ENSP00000226760,WFS1,protein,Homo sapiens
+CD69,,Unclustered,0,9606.ENSP00000228434,CD69,protein,Homo sapiens
+IL23A,,Unclustered,0,9606.ENSP00000228534,IL23A,protein,Homo sapiens
+CCND3,,Unclustered,0,9606.ENSP00000362082,CCND3,protein,Homo sapiens
+ACAP2,,Unclustered,0,9606.ENSP00000324287,ACAP2,protein,Homo sapiens
+DENND1A,,Unclustered,0,9606.ENSP00000362727,DENND1A,protein,Homo sapiens
+MAPKAPK3,,Unclustered,0,9606.ENSP00000396467,MAPKAPK3,protein,Homo sapiens
+MOB1A,,Unclustered,0,9606.ENSP00000379364,MOB1A,protein,Homo sapiens
+MOB2,,Unclustered,0,9606.ENSP00000328694,MOB2,protein,Homo sapiens
+MAPRE3,,Unclustered,0,9606.ENSP00000233121,MAPRE3,protein,Homo sapiens
+P3H1,,Unclustered,0,9606.ENSP00000236040,P3H1,protein,Homo sapiens
+CRTAP,,Unclustered,0,9606.ENSP00000323696,CRTAP,protein,Homo sapiens
+TBPL1,,Unclustered,0,9606.ENSP00000237264,TBPL1,protein,Homo sapiens
+IFT43,,Unclustered,0,9606.ENSP00000238628,IFT43,protein,Homo sapiens
+IFT122,,Unclustered,0,9606.ENSP00000296266,IFT122,protein,Homo sapiens
+WASHC3,,Unclustered,0,9606.ENSP00000240079,WASHC3,protein,Homo sapiens
+TFG,,Unclustered,0,9606.ENSP00000240851,TFG,protein,Homo sapiens
+TPM3,,Unclustered,0,9606.ENSP00000498577,TPM3,protein,Homo sapiens
+PEX16,,Unclustered,0,9606.ENSP00000241041,PEX16,protein,Homo sapiens
+ORMDL2,,Unclustered,0,9606.ENSP00000243045,ORMDL2,protein,Homo sapiens
+FNTB,,Unclustered,0,9606.ENSP00000246166,FNTB,protein,Homo sapiens
+FNTA,,Unclustered,0,9606.ENSP00000303423,FNTA,protein,Homo sapiens
+RALY,,Unclustered,0,9606.ENSP00000246194,RALY,protein,Homo sapiens
+ZFAND6,,Unclustered,0,9606.ENSP00000479071,ZFAND6,protein,Homo sapiens
+USP4,,Unclustered,0,9606.ENSP00000265560,USP4,protein,Homo sapiens
+USP48,,Unclustered,0,9606.ENSP00000309262,USP48,protein,Homo sapiens
+PIN1,,Unclustered,0,9606.ENSP00000247970,PIN1,protein,Homo sapiens
+BAHD1,,Unclustered,0,9606.ENSP00000396976,BAHD1,protein,Homo sapiens
+SYT7,,Unclustered,0,9606.ENSP00000444201,SYT7,protein,Homo sapiens
+VPS35L,,Unclustered,0,9606.ENSP00000251143,VPS35L,protein,Homo sapiens
+UBA3,,Unclustered,0,9606.ENSP00000354340,UBA3,protein,Homo sapiens
+ZNF74,,Unclustered,0,9606.ENSP00000383301,ZNF74,protein,Homo sapiens
+ZNF324,,Unclustered,0,9606.ENSP00000444812,ZNF324,protein,Homo sapiens
+ZNF629,,Unclustered,0,9606.ENSP00000262525,ZNF629,protein,Homo sapiens
+ZNF763,,Unclustered,0,9606.ENSP00000369774,ZNF763,protein,Homo sapiens
+EGLN2,,Unclustered,0,9606.ENSP00000469686,EGLN2,protein,Homo sapiens
+MORC3,,Unclustered,0,9606.ENSP00000383333,MORC3,protein,Homo sapiens
+HAT1,,Unclustered,0,9606.ENSP00000264108,HAT1,protein,Homo sapiens
+SMPD2,,Unclustered,0,9606.ENSP00000258052,SMPD2,protein,Homo sapiens
+SMPD1,,Unclustered,0,9606.ENSP00000340409,SMPD1,protein,Homo sapiens
+POLM,,Unclustered,0,9606.ENSP00000379174,POLM,protein,Homo sapiens
+DDX19B,,Unclustered,0,9606.ENSP00000455813,DDX19B,protein,Homo sapiens
+MYO1G,,Unclustered,0,9606.ENSP00000258787,MYO1G,protein,Homo sapiens
+PLCB2,,Unclustered,0,9606.ENSP00000260402,PLCB2,protein,Homo sapiens
+SLIRP,,Unclustered,0,9606.ENSP00000450909,SLIRP,protein,Homo sapiens
+METTL5,,Unclustered,0,9606.ENSP00000260953,METTL5,protein,Homo sapiens
+CLEC2D,,Unclustered,0,9606.ENSP00000261340,CLEC2D,protein,Homo sapiens
+PPP2R3C,,Unclustered,0,9606.ENSP00000261475,PPP2R3C,protein,Homo sapiens
+SCARB1,,Unclustered,0,9606.ENSP00000261693,SCARB1,protein,Homo sapiens
+LACTB,,Unclustered,0,9606.ENSP00000261893,LACTB,protein,Homo sapiens
+PPM1A,,Unclustered,0,9606.ENSP00000327255,PPM1A,protein,Homo sapiens
+HMGA2,,Unclustered,0,9606.ENSP00000437621,HMGA2,protein,Homo sapiens
+SKIL,,Unclustered,0,9606.ENSP00000415243,SKIL,protein,Homo sapiens
+RHEB,,Unclustered,0,9606.ENSP00000262187,RHEB,protein,Homo sapiens
+RAB11FIP4,,Unclustered,0,9606.ENSP00000482620,RAB11FIP4,protein,Homo sapiens
+WSB1,,Unclustered,0,9606.ENSP00000262394,WSB1,protein,Homo sapiens
+ABCA1,,Unclustered,0,9606.ENSP00000363868,ABCA1,protein,Homo sapiens
+MAP2K2,,Unclustered,0,9606.ENSP00000262948,MAP2K2,protein,Homo sapiens
+FARP2,,Unclustered,0,9606.ENSP00000264042,FARP2,protein,Homo sapiens
+MUL1,,Unclustered,0,9606.ENSP00000264198,MUL1,protein,Homo sapiens
+ZNHIT3,,Unclustered,0,9606.ENSP00000484687,ZNHIT3,protein,Homo sapiens
+MYO18A,,Unclustered,0,9606.ENSP00000437073,MYO18A,protein,Homo sapiens
+CASP6,,Unclustered,0,9606.ENSP00000265164,CASP6,protein,Homo sapiens
+PAPSS1,,Unclustered,0,9606.ENSP00000265174,PAPSS1,protein,Homo sapiens
+FLAD1,,Unclustered,0,9606.ENSP00000292180,FLAD1,protein,Homo sapiens
+HNRNPH3,,Unclustered,0,9606.ENSP00000265866,HNRNPH3,protein,Homo sapiens
+SERGEF,,Unclustered,0,9606.ENSP00000265965,SERGEF,protein,Homo sapiens
+DPH3,,Unclustered,0,9606.ENSP00000419599,DPH3,protein,Homo sapiens
+PIK3C2A,,Unclustered,0,9606.ENSP00000265970,PIK3C2A,protein,Homo sapiens
+GEMIN2,,Unclustered,0,9606.ENSP00000308533,GEMIN2,protein,Homo sapiens
+IFI16,,Unclustered,0,9606.ENSP00000357113,IFI16,protein,Homo sapiens
+BBIP1,,Unclustered,0,9606.ENSP00000433157,BBIP1,protein,Homo sapiens
+PFKL,,Unclustered,0,9606.ENSP00000269848,PFKL,protein,Homo sapiens
+FBP1,,Unclustered,0,9606.ENSP00000408025,FBP1,protein,Homo sapiens
+TMEM126B,,Unclustered,0,9606.ENSP00000351737,TMEM126B,protein,Homo sapiens
+NUF2,,Unclustered,0,9606.ENSP00000271452,NUF2,protein,Homo sapiens
+NSL1,,Unclustered,0,9606.ENSP00000355944,NSL1,protein,Homo sapiens
+CERS2,,Unclustered,0,9606.ENSP00000271688,CERS2,protein,Homo sapiens
+ASAH1,,Unclustered,0,9606.ENSP00000371152,ASAH1,protein,Homo sapiens
+CTDSP1,,Unclustered,0,9606.ENSP00000273062,CTDSP1,protein,Homo sapiens
+CTDSPL,,Unclustered,0,9606.ENSP00000273179,CTDSPL,protein,Homo sapiens
+COMMD7,,Unclustered,0,9606.ENSP00000278980,COMMD7,protein,Homo sapiens
+COMMD8,,Unclustered,0,9606.ENSP00000370984,COMMD8,protein,Homo sapiens
+CD200R1,,Unclustered,0,9606.ENSP00000311035,CD200R1,protein,Homo sapiens
+TM7SF2,,Unclustered,0,9606.ENSP00000279263,TM7SF2,protein,Homo sapiens
+VPS51,,Unclustered,0,9606.ENSP00000279281,VPS51,protein,Homo sapiens
+VPS50,,Unclustered,0,9606.ENSP00000307666,VPS50,protein,Homo sapiens
+HAUS1,,Unclustered,0,9606.ENSP00000282058,HAUS1,protein,Homo sapiens
+HAUS7,,Unclustered,0,9606.ENSP00000359230,HAUS7,protein,Homo sapiens
+ANKRD44,,Unclustered,0,9606.ENSP00000282272,ANKRD44,protein,Homo sapiens
+CD96,,Unclustered,0,9606.ENSP00000283285,CD96,protein,Homo sapiens
+DKK2,,Unclustered,0,9606.ENSP00000285311,DKK2,protein,Homo sapiens
+KREMEN1,,Unclustered,0,9606.ENSP00000331242,KREMEN1,protein,Homo sapiens
+ROCK1,,Unclustered,0,9606.ENSP00000382697,ROCK1,protein,Homo sapiens
+FMNL3,,Unclustered,0,9606.ENSP00000335655,FMNL3,protein,Homo sapiens
+PPIL3,,Unclustered,0,9606.ENSP00000286175,PPIL3,protein,Homo sapiens
+FZD7,,Unclustered,0,9606.ENSP00000286201,FZD7,protein,Homo sapiens
+CSF1R,,Unclustered,0,9606.ENSP00000286301,CSF1R,protein,Homo sapiens
+ATP1B3,,Unclustered,0,9606.ENSP00000286371,ATP1B3,protein,Homo sapiens
+P2RY2,,Unclustered,0,9606.ENSP00000310305,P2RY2,protein,Homo sapiens
+LPAR2,,Unclustered,0,9606.ENSP00000443256,LPAR2,protein,Homo sapiens
+STOM,,Unclustered,0,9606.ENSP00000286713,STOM,protein,Homo sapiens
+MTERF3,,Unclustered,0,9606.ENSP00000287025,MTERF3,protein,Homo sapiens
+H2BC5,,Unclustered,0,9606.ENSP00000289316,H2BC5,protein,Homo sapiens
+MITD1,,Unclustered,0,9606.ENSP00000289359,MITD1,protein,Homo sapiens
+BTN3A1,,Unclustered,0,9606.ENSP00000289361,BTN3A1,protein,Homo sapiens
+BTN3A2,,Unclustered,0,9606.ENSP00000366937,BTN3A2,protein,Homo sapiens
+NISCH,,Unclustered,0,9606.ENSP00000418232,NISCH,protein,Homo sapiens
+RNF25,,Unclustered,0,9606.ENSP00000295704,RNF25,protein,Homo sapiens
+HMGB2,,Unclustered,0,9606.ENSP00000296503,HMGB2,protein,Homo sapiens
+MAD2L1BP,,Unclustered,0,9606.ENSP00000410818,MAD2L1BP,protein,Homo sapiens
+ARFIP1,,Unclustered,0,9606.ENSP00000296557,ARFIP1,protein,Homo sapiens
+FABP5,,Unclustered,0,9606.ENSP00000297258,FABP5,protein,Homo sapiens
+RPP25L,,Unclustered,0,9606.ENSP00000297613,RPP25L,protein,Homo sapiens
+FGFRL1,,Unclustered,0,9606.ENSP00000381498,FGFRL1,protein,Homo sapiens
+IKBIP,,Unclustered,0,9606.ENSP00000299157,IKBIP,protein,Homo sapiens
+TMED3,,Unclustered,0,9606.ENSP00000299705,TMED3,protein,Homo sapiens
+CIAO2A,,Unclustered,0,9606.ENSP00000300030,CIAO2A,protein,Homo sapiens
+NFATC3,,Unclustered,0,9606.ENSP00000300659,NFATC3,protein,Homo sapiens
+E4F1,,Unclustered,0,9606.ENSP00000301727,E4F1,protein,Homo sapiens
+SDHAF2,,Unclustered,0,9606.ENSP00000301761,SDHAF2,protein,Homo sapiens
+SDHD,,Unclustered,0,9606.ENSP00000364699,SDHD,protein,Homo sapiens
+HEXIM2,,Unclustered,0,9606.ENSP00000302276,HEXIM2,protein,Homo sapiens
+IL12A,,Unclustered,0,9606.ENSP00000303231,IL12A,protein,Homo sapiens
+PTP4A3,,Unclustered,0,9606.ENSP00000428976,PTP4A3,protein,Homo sapiens
+PTP4A2,,Unclustered,0,9606.ENSP00000493688,PTP4A2,protein,Homo sapiens
+B3GNT2,,Unclustered,0,9606.ENSP00000305595,B3GNT2,protein,Homo sapiens
+B3GNT3,,Unclustered,0,9606.ENSP00000321874,B3GNT3,protein,Homo sapiens
+DDX19A,,Unclustered,0,9606.ENSP00000306117,DDX19A,protein,Homo sapiens
+PI4KB,,Unclustered,0,9606.ENSP00000357869,PI4KB,protein,Homo sapiens
+CXCL8,,Unclustered,0,9606.ENSP00000306512,CXCL8,protein,Homo sapiens
+MCMBP,,Unclustered,0,9606.ENSP00000353098,MCMBP,protein,Homo sapiens
+ZBTB4,,Unclustered,0,9606.ENSP00000307858,ZBTB4,protein,Homo sapiens
+H2AZ2,,Unclustered,0,9606.ENSP00000308405,H2AZ2,protein,Homo sapiens
+EIF4EBP2,,Unclustered,0,9606.ENSP00000362314,EIF4EBP2,protein,Homo sapiens
+CATSPER1,,Unclustered,0,9606.ENSP00000309052,CATSPER1,protein,Homo sapiens
+CACNA2D4,,Unclustered,0,9606.ENSP00000372169,CACNA2D4,protein,Homo sapiens
+PIGS,,Unclustered,0,9606.ENSP00000309430,PIGS,protein,Homo sapiens
+PIGK,,Unclustered,0,9606.ENSP00000359848,PIGK,protein,Homo sapiens
+APOBEC3F,,Unclustered,0,9606.ENSP00000309749,APOBEC3F,protein,Homo sapiens
+TAOK2,,Unclustered,0,9606.ENSP00000310094,TAOK2,protein,Homo sapiens
+MRGPRD,,Unclustered,0,9606.ENSP00000310631,MRGPRD,protein,Homo sapiens
+MADD,,Unclustered,0,9606.ENSP00000310933,MADD,protein,Homo sapiens
+EDNRB,,Unclustered,0,9606.ENSP00000366416,EDNRB,protein,Homo sapiens
+DAB2,,Unclustered,0,9606.ENSP00000313391,DAB2,protein,Homo sapiens
+LDLR,,Unclustered,0,9606.ENSP00000454071,LDLR,protein,Homo sapiens
+PHKB,,Unclustered,0,9606.ENSP00000313504,PHKB,protein,Homo sapiens
+PHKG2,,Unclustered,0,9606.ENSP00000455607,PHKG2,protein,Homo sapiens
+BAG5,,Unclustered,0,9606.ENSP00000338814,BAG5,protein,Homo sapiens
+IL1RAP,,Unclustered,0,9606.ENSP00000314807,IL1RAP,protein,Homo sapiens
+PWWP3A,,Unclustered,0,9606.ENSP00000498656,PWWP3A,protein,Homo sapiens
+TSSC4,,Unclustered,0,9606.ENSP00000331087,TSSC4,protein,Homo sapiens
+CAPN6,,Unclustered,0,9606.ENSP00000317214,CAPN6,protein,Homo sapiens
+ARHGEF2,,Unclustered,0,9606.ENSP00000354837,ARHGEF2,protein,Homo sapiens
+BLOC1S4,,Unclustered,0,9606.ENSP00000318128,BLOC1S4,protein,Homo sapiens
+BLOC1S6,,Unclustered,0,9606.ENSP00000456851,BLOC1S6,protein,Homo sapiens
+YME1L1,,Unclustered,0,9606.ENSP00000318480,YME1L1,protein,Homo sapiens
+PARL,,Unclustered,0,9606.ENSP00000325421,PARL,protein,Homo sapiens
+TRAF7,,Unclustered,0,9606.ENSP00000318944,TRAF7,protein,Homo sapiens
+GATD1,,Unclustered,0,9606.ENSP00000321691,GATD1,protein,Homo sapiens
+CRYZL1,,Unclustered,0,9606.ENSP00000370966,CRYZL1,protein,Homo sapiens
+RHOT2,,Unclustered,0,9606.ENSP00000321971,RHOT2,protein,Homo sapiens
+RPRD1A,,Unclustered,0,9606.ENSP00000381984,RPRD1A,protein,Homo sapiens
+POLR1E,,Unclustered,0,9606.ENSP00000367029,POLR1E,protein,Homo sapiens
+ATG101,,Unclustered,0,9606.ENSP00000338990,ATG101,protein,Homo sapiens
+NFATC2IP,,Unclustered,0,9606.ENSP00000324792,NFATC2IP,protein,Homo sapiens
+TIPRL,,Unclustered,0,9606.ENSP00000356807,TIPRL,protein,Homo sapiens
+WAC,,Unclustered,0,9606.ENSP00000346986,WAC,protein,Homo sapiens
+ATG16L2,,Unclustered,0,9606.ENSP00000326340,ATG16L2,protein,Homo sapiens
+NFX1,,Unclustered,0,9606.ENSP00000368856,NFX1,protein,Homo sapiens
+ZFPM1,,Unclustered,0,9606.ENSP00000326630,ZFPM1,protein,Homo sapiens
+LIMS2,,Unclustered,0,9606.ENSP00000326888,LIMS2,protein,Homo sapiens
+BACH1,,Unclustered,0,9606.ENSP00000382805,BACH1,protein,Homo sapiens
+NFE2L1,,Unclustered,0,9606.ENSP00000354855,NFE2L1,protein,Homo sapiens
+NFE2L2,,Unclustered,0,9606.ENSP00000380252,NFE2L2,protein,Homo sapiens
+VIPR1,,Unclustered,0,9606.ENSP00000327246,VIPR1,protein,Homo sapiens
+SETD3,,Unclustered,0,9606.ENSP00000327436,SETD3,protein,Homo sapiens
+FCHO1,,Unclustered,0,9606.ENSP00000473001,FCHO1,protein,Homo sapiens
+CLASP2,,Unclustered,0,9606.ENSP00000327760,CLASP2,protein,Homo sapiens
+H1-10,,Unclustered,0,9606.ENSP00000329662,H1-10,protein,Homo sapiens
+IP6K2,,Unclustered,0,9606.ENSP00000331103,IP6K2,protein,Homo sapiens
+IP6K1,,Unclustered,0,9606.ENSP00000482032,IP6K1,protein,Homo sapiens
+BOLA2,,Unclustered,0,9606.ENSP00000331127,BOLA2,protein,Homo sapiens
+FES,,Unclustered,0,9606.ENSP00000331504,FES,protein,Homo sapiens
+CD86,,Unclustered,0,9606.ENSP00000332049,CD86,protein,Homo sapiens
+BTLA,,Unclustered,0,9606.ENSP00000333919,BTLA,protein,Homo sapiens
+TRMT11,,Unclustered,0,9606.ENSP00000333934,TRMT11,protein,Homo sapiens
+CARMIL2,,Unclustered,0,9606.ENSP00000334958,CARMIL2,protein,Homo sapiens
+LIMK2,,Unclustered,0,9606.ENSP00000339916,LIMK2,protein,Homo sapiens
+NEK7,,Unclustered,0,9606.ENSP00000356355,NEK7,protein,Homo sapiens
+PIDD1,,Unclustered,0,9606.ENSP00000337797,PIDD1,protein,Homo sapiens
+CORO1B,,Unclustered,0,9606.ENSP00000340211,CORO1B,protein,Homo sapiens
+CORO1C,,Unclustered,0,9606.ENSP00000394496,CORO1C,protein,Homo sapiens
+G3BP2,,Unclustered,0,9606.ENSP00000352738,G3BP2,protein,Homo sapiens
+CYB5A,,Unclustered,0,9606.ENSP00000341625,CYB5A,protein,Homo sapiens
+CYB5R1,,Unclustered,0,9606.ENSP00000356218,CYB5R1,protein,Homo sapiens
+NCR3LG1,,Unclustered,0,9606.ENSP00000341637,NCR3LG1,protein,Homo sapiens
+GPX4,,Unclustered,0,9606.ENSP00000346103,GPX4,protein,Homo sapiens
+MARK2,,Unclustered,0,9606.ENSP00000385751,MARK2,protein,Homo sapiens
+NOXA1,,Unclustered,0,9606.ENSP00000342848,NOXA1,protein,Homo sapiens
+TMEM189,,Unclustered,0,9606.ENSP00000360715,PEDS1,protein,Homo sapiens
+GFI1B,,Unclustered,0,9606.ENSP00000344782,GFI1B,protein,Homo sapiens
+NRCAM,,Unclustered,0,9606.ENSP00000368314,NRCAM,protein,Homo sapiens
+KMT2B,,Unclustered,0,9606.ENSP00000398837,KMT2B,protein,Homo sapiens
+ANXA2,,Unclustered,0,9606.ENSP00000346032,ANXA2,protein,Homo sapiens
+RPS6KA1,,Unclustered,0,9606.ENSP00000435412,RPS6KA1,protein,Homo sapiens
+PTPRA,,Unclustered,0,9606.ENSP00000369756,PTPRA,protein,Homo sapiens
+FAR1,,Unclustered,0,9606.ENSP00000346874,FAR1,protein,Homo sapiens
+FAR2,,Unclustered,0,9606.ENSP00000443291,FAR2,protein,Homo sapiens
+NAA80,,Unclustered,0,9606.ENSP00000346927,NAA80,protein,Homo sapiens
+GIT2,,Unclustered,0,9606.ENSP00000347464,GIT2,protein,Homo sapiens
+PIAS3,,Unclustered,0,9606.ENSP00000376765,PIAS3,protein,Homo sapiens
+RWDD3,,Unclustered,0,9606.ENSP00000359221,RWDD3,protein,Homo sapiens
+IPO13,,Unclustered,0,9606.ENSP00000361418,IPO13,protein,Homo sapiens
+UBA5,,Unclustered,0,9606.ENSP00000348565,UBA5,protein,Homo sapiens
+UFM1,,Unclustered,0,9606.ENSP00000368970,UFM1,protein,Homo sapiens
+SFPQ,,Unclustered,0,9606.ENSP00000349748,SFPQ,protein,Homo sapiens
+REPS2,,Unclustered,0,9606.ENSP00000349824,REPS2,protein,Homo sapiens
+CREB5,,Unclustered,0,9606.ENSP00000350359,CREB5,protein,Homo sapiens
+ATF6B,,Unclustered,0,9606.ENSP00000364349,ATF6B,protein,Homo sapiens
+NRAS,,Unclustered,0,9606.ENSP00000358548,NRAS,protein,Homo sapiens
+RECQL,,Unclustered,0,9606.ENSP00000416739,RECQL,protein,Homo sapiens
+CYREN,,Unclustered,0,9606.ENSP00000376823,CYREN,protein,Homo sapiens
+DUSP22,,Unclustered,0,9606.ENSP00000397459,DUSP22,protein,Homo sapiens
+PSTPIP1,,Unclustered,0,9606.ENSP00000452746,PSTPIP1,protein,Homo sapiens
+CUX1,,Unclustered,0,9606.ENSP00000353401,CUX1,protein,Homo sapiens
+COA3,,Unclustered,0,9606.ENSP00000354762,COA3,protein,Homo sapiens
+SURF1,,Unclustered,0,9606.ENSP00000361042,SURF1,protein,Homo sapiens
+NIN,,Unclustered,0,9606.ENSP00000371472,NIN,protein,Homo sapiens
+TFB2M,,Unclustered,0,9606.ENSP00000355471,TFB2M,protein,Homo sapiens
+POLRMT,,Unclustered,0,9606.ENSP00000465759,POLRMT,protein,Homo sapiens
+COA6,,Unclustered,0,9606.ENSP00000355574,COA6,protein,Homo sapiens
+RO60,,Unclustered,0,9606.ENSP00000356416,RO60,protein,Homo sapiens
+SSB,,Unclustered,0,9606.ENSP00000386636,SSB,protein,Homo sapiens
+IVNS1ABP,,Unclustered,0,9606.ENSP00000356468,IVNS1ABP,protein,Homo sapiens
+STXBP2,,Unclustered,0,9606.ENSP00000413606,STXBP2,protein,Homo sapiens
+SGK1,,Unclustered,0,9606.ENSP00000356832,SGK1,protein,Homo sapiens
+TSC22D3,,Unclustered,0,9606.ENSP00000361458,TSC22D3,protein,Homo sapiens
+SLC25A17,,Unclustered,0,9606.ENSP00000390722,SLC25A17,protein,Homo sapiens
+EPB41L2,,Unclustered,0,9606.ENSP00000357110,EPB41L2,protein,Homo sapiens
+BCCIP,,Unclustered,0,9606.ENSP00000357748,BCCIP,protein,Homo sapiens
+GTF3C6,,Unclustered,0,9606.ENSP00000357863,GTF3C6,protein,Homo sapiens
+GTF3C5,,Unclustered,0,9606.ENSP00000361180,GTF3C5,protein,Homo sapiens
+RTL10,,Unclustered,0,9606.ENSP00000384924,RTL10,protein,Homo sapiens
+UFL1,,Unclustered,0,9606.ENSP00000358283,UFL1,protein,Homo sapiens
+CDK5RAP3,,Unclustered,0,9606.ENSP00000438886,CDK5RAP3,protein,Homo sapiens
+RAP1A,,Unclustered,0,9606.ENSP00000358723,RAP1A,protein,Homo sapiens
+PRKCB,,Unclustered,0,9606.ENSP00000496129,PRKCB,protein,Homo sapiens
+TKTL1,,Unclustered,0,9606.ENSP00000358931,TKTL1,protein,Homo sapiens
+TKT,,Unclustered,0,9606.ENSP00000391481,TKT,protein,Homo sapiens
+SIGIRR,,Unclustered,0,9606.ENSP00000403104,SIGIRR,protein,Homo sapiens
+STXBP3,,Unclustered,0,9606.ENSP00000359025,STXBP3,protein,Homo sapiens
+SEC31B,,Unclustered,0,9606.ENSP00000359370,SEC31B,protein,Homo sapiens
+SAR1B,,Unclustered,0,9606.ENSP00000385432,SAR1B,protein,Homo sapiens
+ACADM,,Unclustered,0,9606.ENSP00000359871,ACADM,protein,Homo sapiens
+ETFA,,Unclustered,0,9606.ENSP00000452762,ETFA,protein,Homo sapiens
+PGAM1,,Unclustered,0,9606.ENSP00000359991,PGAM1,protein,Homo sapiens
+PGAM4,,Unclustered,0,9606.ENSP00000412189,PGAM4,protein,Homo sapiens
+SH3GLB2,,Unclustered,0,9606.ENSP00000361634,SH3GLB2,protein,Homo sapiens
+INPP5B,,Unclustered,0,9606.ENSP00000362115,INPP5B,protein,Homo sapiens
+TNRC6B,,Unclustered,0,9606.ENSP00000401946,TNRC6B,protein,Homo sapiens
+SRPK2,,Unclustered,0,9606.ENSP00000377262,SRPK2,protein,Homo sapiens
+DLGAP4,,Unclustered,0,9606.ENSP00000363023,DLGAP4,protein,Homo sapiens
+VARS1,,Unclustered,0,9606.ENSP00000364815,VARS1,protein,Homo sapiens
+EEF1B2,,Unclustered,0,9606.ENSP00000376055,EEF1B2,protein,Homo sapiens
+HERC3,,Unclustered,0,9606.ENSP00000385684,HERC3,protein,Homo sapiens
+GPR183,,Unclustered,0,9606.ENSP00000365596,GPR183,protein,Homo sapiens
+TBC1D25,,Unclustered,0,9606.ENSP00000365962,TBC1D25,protein,Homo sapiens
+SLC3A2,,Unclustered,0,9606.ENSP00000367123,SLC3A2,protein,Homo sapiens
+SLC7A7,,Unclustered,0,9606.ENSP00000380666,SLC7A7,protein,Homo sapiens
+ADM2,,Unclustered,0,9606.ENSP00000379087,ADM2,protein,Homo sapiens
+BCAP29,,Unclustered,0,9606.ENSP00000368414,BCAP29,protein,Homo sapiens
+SLC30A6,,Unclustered,0,9606.ENSP00000368648,SLC30A6,protein,Homo sapiens
+SLC30A5,,Unclustered,0,9606.ENSP00000379836,SLC30A5,protein,Homo sapiens
+RPS6KA3,,Unclustered,0,9606.ENSP00000368884,RPS6KA3,protein,Homo sapiens
+HMGN1,,Unclustered,0,9606.ENSP00000370125,HMGN1,protein,Homo sapiens
+CEP152,,Unclustered,0,9606.ENSP00000370337,CEP152,protein,Homo sapiens
+GGA1,,Unclustered,0,9606.ENSP00000371175,GGA1,protein,Homo sapiens
+GART,,Unclustered,0,9606.ENSP00000371253,GART,protein,Homo sapiens
+MTHFD1L,,Unclustered,0,9606.ENSP00000478253,MTHFD1L,protein,Homo sapiens
+WIPF1,,Unclustered,0,9606.ENSP00000376330,WIPF1,protein,Homo sapiens
+GPSM1,,Unclustered,0,9606.ENSP00000392828,GPSM1,protein,Homo sapiens
+BAD,,Unclustered,0,9606.ENSP00000378040,BAD,protein,Homo sapiens
+ALG13,,Unclustered,0,9606.ENSP00000378260,ALG13,protein,Homo sapiens
+DPAGT1,,Unclustered,0,9606.ENSP00000386597,DPAGT1,protein,Homo sapiens
+SYTL3,,Unclustered,0,9606.ENSP00000483936,SYTL3,protein,Homo sapiens
+UBE2E2,,Unclustered,0,9606.ENSP00000379931,UBE2E2,protein,Homo sapiens
+TCTN1,,Unclustered,0,9606.ENSP00000380779,TCTN1,protein,Homo sapiens
+TCTN3,,Unclustered,0,9606.ENSP00000483364,TCTN3,protein,Homo sapiens
+PLP1,,Unclustered,0,9606.ENSP00000481006,PLP1,protein,Homo sapiens
+ANKRD28,,Unclustered,0,9606.ENSP00000382379,ANKRD28,protein,Homo sapiens
+RCOR3,,Unclustered,0,9606.ENSP00000413929,RCOR3,protein,Homo sapiens
+ATG4B,,Unclustered,0,9606.ENSP00000384259,ATG4B,protein,Homo sapiens
+CHKB,,Unclustered,0,9606.ENSP00000384400,CHKB,protein,Homo sapiens
+PHOSPHO1,,Unclustered,0,9606.ENSP00000406909,PHOSPHO1,protein,Homo sapiens
+PICK1,,Unclustered,0,9606.ENSP00000385205,PICK1,protein,Homo sapiens
+PCYOX1,,Unclustered,0,9606.ENSP00000387654,PCYOX1,protein,Homo sapiens
+DBI,,Unclustered,0,9606.ENSP00000486361,DBI,protein,Homo sapiens
+ARPC4,,Unclustered,0,9606.ENSP00000388169,ARPC4,protein,Homo sapiens
+DHRS9,,Unclustered,0,9606.ENSP00000389241,DHRS9,protein,Homo sapiens
+DHRS3,,Unclustered,0,9606.ENSP00000480439,DHRS3,protein,Homo sapiens
+HIGD1A,,Unclustered,0,9606.ENSP00000398064,HIGD1A,protein,Homo sapiens
+PTPRJ,,Unclustered,0,9606.ENSP00000400010,PTPRJ,protein,Homo sapiens
+WDR83,,Unclustered,0,9606.ENSP00000402653,WDR83,protein,Homo sapiens
+CNEP1R1,,Unclustered,0,9606.ENSP00000405635,CNEP1R1,protein,Homo sapiens
+CTDNEP1,,Unclustered,0,9606.ENSP00000460683,CTDNEP1,protein,Homo sapiens
+TBC1D15,,Unclustered,0,9606.ENSP00000448182,TBC1D15,protein,Homo sapiens
+SEMA4D,,Unclustered,0,9606.ENSP00000416523,SEMA4D,protein,Homo sapiens
+SLBP,,Unclustered,0,9606.ENSP00000417686,SLBP,protein,Homo sapiens
+IL11RA,,Unclustered,0,9606.ENSP00000450565,IL11RA,protein,Homo sapiens
+HOMER3,,Unclustered,0,9606.ENSP00000439937,HOMER3,protein,Homo sapiens
+DAPK2,,Unclustered,0,9606.ENSP00000484390,DAPK2,protein,Homo sapiens
+SPSB3,,Unclustered,0,9606.ENSP00000457206,SPSB3,protein,Homo sapiens
+CENPT,,Unclustered,0,9606.ENSP00000457810,CENPT,protein,Homo sapiens
+SCAMP1,,Unclustered,0,9606.ENSP00000481022,SCAMP1,protein,Homo sapiens
+MRTFA,,Unclustered,0,9606.ENSP00000498671,MRTFA,protein,Homo sapiens
+CARD14,,Unclustered,0,9606.ENSP00000498071,CARD14,protein,Homo sapiens
+FSTL3,,Unclustered,0,9606.ENSP00000166139,FSTL3,protein,Homo sapiens
+STK40,,Unclustered,0,9606.ENSP00000362222,STK40,protein,Homo sapiens
+KLHDC8B,,Unclustered,0,9606.ENSP00000327468,KLHDC8B,protein,Homo sapiens
+IL1RN,,Unclustered,0,9606.ENSP00000259206,IL1RN,protein,Homo sapiens
+ANGEL2,,Unclustered,0,9606.ENSP00000355929,ANGEL2,protein,Homo sapiens
+ADPRH,,Unclustered,0,9606.ENSP00000420200,ADPRH,protein,Homo sapiens
+SLC22A2,,Unclustered,0,9606.ENSP00000355920,SLC22A2,protein,Homo sapiens
+NPEPL1,,Unclustered,0,9606.ENSP00000348395,NPEPL1,protein,Homo sapiens
+KLHL17,,Unclustered,0,9606.ENSP00000343930,KLHL17,protein,Homo sapiens
+RRAS2,,Unclustered,0,9606.ENSP00000256196,RRAS2,protein,Homo sapiens
+FAM91A1,,Unclustered,0,9606.ENSP00000335082,FAM91A1,protein,Homo sapiens
+TMEM141,,Unclustered,0,9606.ENSP00000290079,TMEM141,protein,Homo sapiens
+RPE,,Unclustered,0,9606.ENSP00000352401,RPE,protein,Homo sapiens
+RGL2,,Unclustered,0,9606.ENSP00000420211,RGL2,protein,Homo sapiens
+PLAGL1,,Unclustered,0,9606.ENSP00000353734,PLAGL1,protein,Homo sapiens
+BMX,,Unclustered,0,9606.ENSP00000350224,BMX,protein,Homo sapiens
+GAA,,Unclustered,0,9606.ENSP00000305692,GAA,protein,Homo sapiens
+CYP20A1,,Unclustered,0,9606.ENSP00000348380,CYP20A1,protein,Homo sapiens
+SSBP1,,Unclustered,0,9606.ENSP00000419665,SSBP1,protein,Homo sapiens
+ADD3,,Unclustered,0,9606.ENSP00000348381,ADD3,protein,Homo sapiens
+OPA3,,Unclustered,0,9606.ENSP00000319817,OPA3,protein,Homo sapiens
+MAP7D1,,Unclustered,0,9606.ENSP00000362244,MAP7D1,protein,Homo sapiens
+KIAA2013,,Unclustered,0,9606.ENSP00000365756,KIAA2013,protein,Homo sapiens
+C1GALT1C1,,Unclustered,0,9606.ENSP00000304364,C1GALT1C1,protein,Homo sapiens
+RTL8C,,Unclustered,0,9606.ENSP00000257013,RTL8C,protein,Homo sapiens
+SDCBP,,Unclustered,0,9606.ENSP00000428184,SDCBP,protein,Homo sapiens
+MSMO1,,Unclustered,0,9606.ENSP00000261507,MSMO1,protein,Homo sapiens
+SPECC1,,Unclustered,0,9606.ENSP00000261503,SPECC1,protein,Homo sapiens
+ZNF529,,Unclustered,0,9606.ENSP00000465578,ZNF529,protein,Homo sapiens
+TTC12,,Unclustered,0,9606.ENSP00000419652,TTC12,protein,Homo sapiens
+PDE5A,,Unclustered,0,9606.ENSP00000347046,PDE5A,protein,Homo sapiens
+ZNF419,,Unclustered,0,9606.ENSP00000388864,ZNF419,protein,Homo sapiens
+UQCC3,,Unclustered,0,9606.ENSP00000432692,UQCC3,protein,Homo sapiens
+CSGALNACT2,,Unclustered,0,9606.ENSP00000363590,CSGALNACT2,protein,Homo sapiens
+MTHFR,,Unclustered,0,9606.ENSP00000365770,MTHFR,protein,Homo sapiens
+ZNF212,,Unclustered,0,9606.ENSP00000338572,ZNF212,protein,Homo sapiens
+LYRM2,,Unclustered,0,9606.ENSP00000430025,LYRM2,protein,Homo sapiens
+AMY1C,,Unclustered,0,9606.ENSP00000359096,AMY1C,protein,Homo sapiens
+GALK2,,Unclustered,0,9606.ENSP00000453129,GALK2,protein,Homo sapiens
+PRSS23,,Unclustered,0,9606.ENSP00000280258,PRSS23,protein,Homo sapiens
+PLEKHG3,,Unclustered,0,9606.ENSP00000247226,PLEKHG3,protein,Homo sapiens
+ZNF699,,Unclustered,0,9606.ENSP00000467723,ZNF699,protein,Homo sapiens
+FKRP,,Unclustered,0,9606.ENSP00000326570,FKRP,protein,Homo sapiens
+PRRC1,,Unclustered,0,9606.ENSP00000421965,PRRC1,protein,Homo sapiens
+GIMAP2,,Unclustered,0,9606.ENSP00000223293,GIMAP2,protein,Homo sapiens
+DHX32,,Unclustered,0,9606.ENSP00000284690,DHX32,protein,Homo sapiens
+TMIGD2,,Unclustered,0,9606.ENSP00000301272,TMIGD2,protein,Homo sapiens
+ADPRHL2,,Unclustered,0,9606.ENSP00000362273,ADPRS,protein,Homo sapiens
+DNAJC30,,Unclustered,0,9606.ENSP00000378605,DNAJC30,protein,Homo sapiens
+FAM3B,,Unclustered,0,9606.ENSP00000350673,FAM3B,protein,Homo sapiens
+ENTPD4,,Unclustered,0,9606.ENSP00000351520,ENTPD4,protein,Homo sapiens
+TOM1L2,,Unclustered,0,9606.ENSP00000368818,TOM1L2,protein,Homo sapiens
+SIPA1,,Unclustered,0,9606.ENSP00000377771,SIPA1,protein,Homo sapiens
+CRB3,,Unclustered,0,9606.ENSP00000349204,CRB3,protein,Homo sapiens
+RBM34,,Unclustered,0,9606.ENSP00000386226,RBM34,protein,Homo sapiens
+MGMT,,Unclustered,0,9606.ENSP00000302111,MGMT,protein,Homo sapiens
+SLC2A14,,Unclustered,0,9606.ENSP00000445929,SLC2A14,protein,Homo sapiens
+SLC45A4,,Unclustered,0,9606.ENSP00000428137,SLC45A4,protein,Homo sapiens
+TMEM214,,Unclustered,0,9606.ENSP00000238788,TMEM214,protein,Homo sapiens
+HEATR5B,,Unclustered,0,9606.ENSP00000233099,HEATR5B,protein,Homo sapiens
+SLC29A3,,Unclustered,0,9606.ENSP00000362285,SLC29A3,protein,Homo sapiens
+ARHGAP24,,Unclustered,0,9606.ENSP00000378611,ARHGAP24,protein,Homo sapiens
+ASB1,,Unclustered,0,9606.ENSP00000264607,ASB1,protein,Homo sapiens
+NBPF3,,Unclustered,0,9606.ENSP00000316782,NBPF3,protein,Homo sapiens
+MKNK2,,Unclustered,0,9606.ENSP00000250896,MKNK2,protein,Homo sapiens
+PGA3,,Unclustered,0,9606.ENSP00000322192,PGA3,protein,Homo sapiens
+ILRUN,,Unclustered,0,9606.ENSP00000363135,ILRUN,protein,Homo sapiens
+TVP23B,,Unclustered,0,9606.ENSP00000305654,TVP23B,protein,Homo sapiens
+C19orf25,,Unclustered,0,9606.ENSP00000397394,C19orf25,protein,Homo sapiens
+RNASE4,,Unclustered,0,9606.ENSP00000452245,RNASE4,protein,Homo sapiens
+TAF1D,,Unclustered,0,9606.ENSP00000410409,TAF1D,protein,Homo sapiens
+SELENOF,,Unclustered,0,9606.ENSP00000328729,SELENOF,protein,Homo sapiens
+HERC4,,Unclustered,0,9606.ENSP00000378624,HERC4,protein,Homo sapiens
+NBPF11,,Unclustered,0,9606.ENSP00000477509,NBPF11,protein,Homo sapiens
+SPG21,,Unclustered,0,9606.ENSP00000204566,SPG21,protein,Homo sapiens
+PGLS,,Unclustered,0,9606.ENSP00000252603,PGLS,protein,Homo sapiens
+ENG,,Unclustered,0,9606.ENSP00000362299,ENG,protein,Homo sapiens
+EVI2A,,Unclustered,0,9606.ENSP00000247270,EVI2A,protein,Homo sapiens
+RIMS4,,Unclustered,0,9606.ENSP00000439287,RIMS4,protein,Homo sapiens
+CDC123,,Unclustered,0,9606.ENSP00000281141,CDC123,protein,Homo sapiens
+PNRC2,,Unclustered,0,9606.ENSP00000497590,PNRC2,protein,Homo sapiens
+FAM53B,,Unclustered,0,9606.ENSP00000338532,FAM53B,protein,Homo sapiens
+CCNB1IP1,,Unclustered,0,9606.ENSP00000409896,CCNB1IP1,protein,Homo sapiens
+RENBP,,Unclustered,0,9606.ENSP00000377303,RENBP,protein,Homo sapiens
+DNAH1,,Unclustered,0,9606.ENSP00000401514,DNAH1,protein,Homo sapiens
+ARFGAP2,,Unclustered,0,9606.ENSP00000434442,ARFGAP2,protein,Homo sapiens
+TCEAL8,,Unclustered,0,9606.ENSP00000361770,TCEAL8,protein,Homo sapiens
+STK36,,Unclustered,0,9606.ENSP00000295709,STK36,protein,Homo sapiens
+ZNF581,,Unclustered,0,9606.ENSP00000466047,ZNF581,protein,Homo sapiens
+KCTD2,,Unclustered,0,9606.ENSP00000312814,KCTD2,protein,Homo sapiens
+NUDT22,,Unclustered,0,9606.ENSP00000279206,NUDT22,protein,Homo sapiens
+MDH2,,Unclustered,0,9606.ENSP00000327070,MDH2,protein,Homo sapiens
+RABEPK,,Unclustered,0,9606.ENSP00000362639,RABEPK,protein,Homo sapiens
+SULT1B1,,Unclustered,0,9606.ENSP00000308770,SULT1B1,protein,Homo sapiens
+NAPRT,,Unclustered,0,9606.ENSP00000401508,NAPRT,protein,Homo sapiens
+TBRG4,,Unclustered,0,9606.ENSP00000258770,TBRG4,protein,Homo sapiens
+PIGQ,,Unclustered,0,9606.ENSP00000026218,PIGQ,protein,Homo sapiens
+GMPR2,,Unclustered,0,9606.ENSP00000454038,GMPR2,protein,Homo sapiens
+HPD,,Unclustered,0,9606.ENSP00000289004,HPD,protein,Homo sapiens
+DDX56,,Unclustered,0,9606.ENSP00000258772,DDX56,protein,Homo sapiens
+POGK,,Unclustered,0,9606.ENSP00000356849,POGK,protein,Homo sapiens
+OPN3,,Unclustered,0,9606.ENSP00000355512,OPN3,protein,Homo sapiens
+ATL1,,Unclustered,0,9606.ENSP00000351155,ATL1,protein,Homo sapiens
+ZNF26,,Unclustered,0,9606.ENSP00000333725,ZNF26,protein,Homo sapiens
+KLHL6,,Unclustered,0,9606.ENSP00000341342,KLHL6,protein,Homo sapiens
+TBX21,,Unclustered,0,9606.ENSP00000177694,TBX21,protein,Homo sapiens
+TMEM41B,,Unclustered,0,9606.ENSP00000433126,TMEM41B,protein,Homo sapiens
+LY86,,Unclustered,0,9606.ENSP00000369286,LY86,protein,Homo sapiens
+NBAS,,Unclustered,0,9606.ENSP00000281513,NBAS,protein,Homo sapiens
+GGPS1,,Unclustered,0,9606.ENSP00000282841,GGPS1,protein,Homo sapiens
+GBP5,,Unclustered,0,9606.ENSP00000359488,GBP5,protein,Homo sapiens
+UQCC1,,Unclustered,0,9606.ENSP00000363506,UQCC1,protein,Homo sapiens
+WDR81,,Unclustered,0,9606.ENSP00000386609,WDR81,protein,Homo sapiens
+ZNF564,,Unclustered,0,9606.ENSP00000340004,ZNF564,protein,Homo sapiens
+ARRDC1,,Unclustered,0,9606.ENSP00000360475,ARRDC1,protein,Homo sapiens
+LDAH,,Unclustered,0,9606.ENSP00000237822,LDAH,protein,Homo sapiens
+TRIM22,,Unclustered,0,9606.ENSP00000369299,TRIM22,protein,Homo sapiens
+TIGD7,,Unclustered,0,9606.ENSP00000380071,TIGD7,protein,Homo sapiens
+GPATCH3,,Unclustered,0,9606.ENSP00000354645,GPATCH3,protein,Homo sapiens
+MIGA2,,Unclustered,0,9606.ENSP00000351138,MIGA2,protein,Homo sapiens
+CPNE1,,Unclustered,0,9606.ENSP00000317257,CPNE1,protein,Homo sapiens
+CD99L2,,Unclustered,0,9606.ENSP00000480322,CD99L2,protein,Homo sapiens
+NSMCE3,,Unclustered,0,9606.ENSP00000330694,NSMCE3,protein,Homo sapiens
+TMEM42,,Unclustered,0,9606.ENSP00000306564,TMEM42,protein,Homo sapiens
+NPL,,Unclustered,0,9606.ENSP00000258317,CMAHP,protein,Homo sapiens
+CEP120,,Unclustered,0,9606.ENSP00000303058,CEP120,protein,Homo sapiens
+TATDN3,,Unclustered,0,9606.ENSP00000431376,TATDN3,protein,Homo sapiens
+SLC25A40,,Unclustered,0,9606.ENSP00000344831,SLC25A40,protein,Homo sapiens
+OGG1,,Unclustered,0,9606.ENSP00000306561,OGG1,protein,Homo sapiens
+ECD,,Unclustered,0,9606.ENSP00000401566,ECD,protein,Homo sapiens
+RANBP1,,Unclustered,0,9606.ENSP00000401564,RANBP1,protein,Homo sapiens
+CEP41,,Unclustered,0,9606.ENSP00000223208,CEP41,protein,Homo sapiens
+ANXA11,,Unclustered,0,9606.ENSP00000398610,ANXA11,protein,Homo sapiens
+PLGLB2,,Unclustered,0,9606.ENSP00000352458,PLGLB2,protein,Homo sapiens
+SELENOO,,Unclustered,0,9606.ENSP00000370288,SELENOO,protein,Homo sapiens
+ATAD1,,Unclustered,0,9606.ENSP00000339017,ATAD1,protein,Homo sapiens
+MAST3,,Unclustered,0,9606.ENSP00000262811,MAST3,protein,Homo sapiens
+HECTD1,,Unclustered,0,9606.ENSP00000382269,HECTD1,protein,Homo sapiens
+SCGB3A1,,Unclustered,0,9606.ENSP00000292641,SCGB3A1,protein,Homo sapiens
+SIVA1,,Unclustered,0,9606.ENSP00000329213,SIVA1,protein,Homo sapiens
+ALMS1,,Unclustered,0,9606.ENSP00000482968,ALMS1,protein,Homo sapiens
+FZD2,,Unclustered,0,9606.ENSP00000323901,FZD2,protein,Homo sapiens
+PEPD,,Unclustered,0,9606.ENSP00000244137,PEPD,protein,Homo sapiens
+SUSD5,,Unclustered,0,9606.ENSP00000308727,SUSD5,protein,Homo sapiens
+NENF,,Unclustered,0,9606.ENSP00000355955,NENF,protein,Homo sapiens
+ARMC10,,Unclustered,0,9606.ENSP00000319412,ARMC10,protein,Homo sapiens
+BSDC1,,Unclustered,0,9606.ENSP00000344816,BSDC1,protein,Homo sapiens
+PDE4B,,Unclustered,0,9606.ENSP00000342637,PDE4B,protein,Homo sapiens
+WDR73,,Unclustered,0,9606.ENSP00000387982,WDR73,protein,Homo sapiens
+SDF4,,Unclustered,0,9606.ENSP00000499387,SDF4,protein,Homo sapiens
+RPUSD3,,Unclustered,0,9606.ENSP00000373331,RPUSD3,protein,Homo sapiens
+ARHGAP4,,Unclustered,0,9606.ENSP00000359045,ARHGAP4,protein,Homo sapiens
+BPGM,,Unclustered,0,9606.ENSP00000376840,BPGM,protein,Homo sapiens
+LTB,,Unclustered,0,9606.ENSP00000410481,LTB,protein,Homo sapiens
+MGAT2,,Unclustered,0,9606.ENSP00000307423,MGAT2,protein,Homo sapiens
+RGPD1,,Unclustered,0,9606.ENSP00000453170,RGPD1,protein,Homo sapiens
+FERMT3,,Unclustered,0,9606.ENSP00000279227,FERMT3,protein,Homo sapiens
+TNFAIP8L1,,Unclustered,0,9606.ENSP00000444215,TNFAIP8L1,protein,Homo sapiens
+ABHD12,,Unclustered,0,9606.ENSP00000365725,ABHD12,protein,Homo sapiens
+TRIM69,,Unclustered,0,9606.ENSP00000453177,TRIM69,protein,Homo sapiens
+NSG1,,Unclustered,0,9606.ENSP00000388823,NSG1,protein,Homo sapiens
+SFTPD,,Unclustered,0,9606.ENSP00000361366,SFTPD,protein,Homo sapiens
+TTYH3,,Unclustered,0,9606.ENSP00000258796,TTYH3,protein,Homo sapiens
+SRGAP3,,Unclustered,0,9606.ENSP00000373347,SRGAP3,protein,Homo sapiens
+ADSS2,,Unclustered,0,9606.ENSP00000355493,ADSS2,protein,Homo sapiens
+TCEANC2,,Unclustered,0,9606.ENSP00000234827,TCEANC2,protein,Homo sapiens
+FAM110A,,Unclustered,0,9606.ENSP00000354163,FAM110A,protein,Homo sapiens
+RP2,,Unclustered,0,9606.ENSP00000218340,RP2,protein,Homo sapiens
+ZC3H10,,Unclustered,0,9606.ENSP00000257940,ZC3H10,protein,Homo sapiens
+FBXO8,,Unclustered,0,9606.ENSP00000377280,FBXO8,protein,Homo sapiens
+VAT1,,Unclustered,0,9606.ENSP00000347872,VAT1,protein,Homo sapiens
+HOPX,,Unclustered,0,9606.ENSP00000450527,HOPX,protein,Homo sapiens
+METTL23,,Unclustered,0,9606.ENSP00000482599,METTL23,protein,Homo sapiens
+TMEM187,,Unclustered,0,9606.ENSP00000358999,TMEM187,protein,Homo sapiens
+ZNF586,,Unclustered,0,9606.ENSP00000379458,ZNF586,protein,Homo sapiens
+NOP53,,Unclustered,0,9606.ENSP00000246802,NOP53,protein,Homo sapiens
+TBC1D22A,,Unclustered,0,9606.ENSP00000336724,TBC1D22A,protein,Homo sapiens
+PTDSS2,,Unclustered,0,9606.ENSP00000308258,PTDSS2,protein,Homo sapiens
+TMEM179B,,Unclustered,0,9606.ENSP00000333697,TMEM179B,protein,Homo sapiens
+ASPHD1,,Unclustered,0,9606.ENSP00000311447,ASPHD1,protein,Homo sapiens
+ZNF426,,Unclustered,0,9606.ENSP00000253115,ZNF426,protein,Homo sapiens
+PLLP,,Unclustered,0,9606.ENSP00000219207,PLLP,protein,Homo sapiens
+RBMS1,,Unclustered,0,9606.ENSP00000294904,RBMS1,protein,Homo sapiens
+EXOC3,,Unclustered,0,9606.ENSP00000425587,EXOC3,protein,Homo sapiens
+HINFP,,Unclustered,0,9606.ENSP00000318085,HINFP,protein,Homo sapiens
+GPBP1,,Unclustered,0,9606.ENSP00000401596,GPBP1,protein,Homo sapiens
+CD68,,Unclustered,0,9606.ENSP00000250092,CD68,protein,Homo sapiens
+LDHA,,Unclustered,0,9606.ENSP00000445175,LDHA,protein,Homo sapiens
+ZNF470,,Unclustered,0,9606.ENSP00000333223,ZNF470,protein,Homo sapiens
+CD58,,Unclustered,0,9606.ENSP00000358501,CD58,protein,Homo sapiens
+TCEAL3,,Unclustered,0,9606.ENSP00000361711,TCEAL3,protein,Homo sapiens
+KCNK6,,Unclustered,0,9606.ENSP00000263372,KCNK6,protein,Homo sapiens
+SH2B1,,Unclustered,0,9606.ENSP00000321221,SH2B1,protein,Homo sapiens
+NKIRAS1,,Unclustered,0,9606.ENSP00000393785,NKIRAS1,protein,Homo sapiens
+SRGN,,Unclustered,0,9606.ENSP00000242465,SRGN,protein,Homo sapiens
+FAM229B,,Unclustered,0,9606.ENSP00000357645,FAM229B,protein,Homo sapiens
+FAM200A,,Unclustered,0,9606.ENSP00000411372,FAM200A,protein,Homo sapiens
+NSUN5,,Unclustered,0,9606.ENSP00000309126,NSUN5,protein,Homo sapiens
+ZNF358,,Unclustered,0,9606.ENSP00000472305,ZNF358,protein,Homo sapiens
+TMEM50B,,Unclustered,0,9606.ENSP00000439768,TMEM50B,protein,Homo sapiens
+ZSCAN18,,Unclustered,0,9606.ENSP00000470123,ZSCAN18,protein,Homo sapiens
+MYO9B,,Unclustered,0,9606.ENSP00000471457,MYO9B,protein,Homo sapiens
+MYO1F,,Unclustered,0,9606.ENSP00000494550,MYO1F,protein,Homo sapiens
+B3GLCT,,Unclustered,0,9606.ENSP00000343002,B3GLCT,protein,Homo sapiens
+RNASET2,,Unclustered,0,9606.ENSP00000426455,RNASET2,protein,Homo sapiens
+UBE2H,,Unclustered,0,9606.ENSP00000347836,UBE2H,protein,Homo sapiens
+IFI27,,Unclustered,0,9606.ENSP00000483430,IFI27,protein,Homo sapiens
+ENHO,,Unclustered,0,9606.ENSP00000382675,ENHO,protein,Homo sapiens
+DDX51,,Unclustered,0,9606.ENSP00000380495,DDX51,protein,Homo sapiens
+HS1BP3,,Unclustered,0,9606.ENSP00000305193,HS1BP3,protein,Homo sapiens
+TIMP1,,Unclustered,0,9606.ENSP00000218388,TIMP1,protein,Homo sapiens
+TBC1D13,,Unclustered,0,9606.ENSP00000361731,TBC1D13,protein,Homo sapiens
+RBM26,,Unclustered,0,9606.ENSP00000483408,RBM26,protein,Homo sapiens
+SEPSECS,,Unclustered,0,9606.ENSP00000371535,SEPSECS,protein,Homo sapiens
+TMEM120A,,Unclustered,0,9606.ENSP00000484736,TMEM120A,protein,Homo sapiens
+PLEC,,Unclustered,0,9606.ENSP00000323856,PLEC,protein,Homo sapiens
+FICD,,Unclustered,0,9606.ENSP00000446479,FICD,protein,Homo sapiens
+MEGF10,,Unclustered,0,9606.ENSP00000423354,MEGF10,protein,Homo sapiens
+PATE3,,Unclustered,0,9606.ENSP00000395505,PATE3,protein,Homo sapiens
+DENND4B,,Unclustered,0,9606.ENSP00000354597,DENND4B,protein,Homo sapiens
+GNPTAB,,Unclustered,0,9606.ENSP00000299314,GNPTAB,protein,Homo sapiens
+F5,,Unclustered,0,9606.ENSP00000356771,F5,protein,Homo sapiens
+SFT2D1,,Unclustered,0,9606.ENSP00000354590,SFT2D1,protein,Homo sapiens
+PDP2,,Unclustered,0,9606.ENSP00000309548,PDP2,protein,Homo sapiens
+ARRDC3,,Unclustered,0,9606.ENSP00000265138,ARRDC3,protein,Homo sapiens
+FZD10,,Unclustered,0,9606.ENSP00000229030,FZD10,protein,Homo sapiens
+ORAI1,,Unclustered,0,9606.ENSP00000482568,ORAI1,protein,Homo sapiens
+RIF1,,Unclustered,0,9606.ENSP00000243326,RIF1,protein,Homo sapiens
+ZNF84,,Unclustered,0,9606.ENSP00000331465,ZNF84,protein,Homo sapiens
+CABIN1,,Unclustered,0,9606.ENSP00000381364,CABIN1,protein,Homo sapiens
+PTPN2,,Unclustered,0,9606.ENSP00000311857,PTPN2,protein,Homo sapiens
+SELENOK,,Unclustered,0,9606.ENSP00000418813,SELENOK,protein,Homo sapiens
+VIM,,Unclustered,0,9606.ENSP00000446007,VIM,protein,Homo sapiens
+B3GNT8,,Unclustered,0,9606.ENSP00000312700,B3GNT8,protein,Homo sapiens
+ACOT13,,Unclustered,0,9606.ENSP00000230048,ACOT13,protein,Homo sapiens
+MIA2,,Unclustered,0,9606.ENSP00000491014,MIA2,protein,Homo sapiens
+RHBDD1,,Unclustered,0,9606.ENSP00000375914,RHBDD1,protein,Homo sapiens
+PDLIM5,,Unclustered,0,9606.ENSP00000480359,PDLIM5,protein,Homo sapiens
+TMEM205,,Unclustered,0,9606.ENSP00000346954,TMEM205,protein,Homo sapiens
+NPEPPS,,Unclustered,0,9606.ENSP00000320324,NPEPPS,protein,Homo sapiens
+NAGLU,,Unclustered,0,9606.ENSP00000225927,NAGLU,protein,Homo sapiens
+ZCCHC14,,Unclustered,0,9606.ENSP00000268616,ZCCHC14,protein,Homo sapiens
+PARM1,,Unclustered,0,9606.ENSP00000370224,PARM1,protein,Homo sapiens
+RIMS3,,Unclustered,0,9606.ENSP00000361769,RIMS3,protein,Homo sapiens
+RNF121,,Unclustered,0,9606.ENSP00000354571,RNF121,protein,Homo sapiens
+ANO9,,Unclustered,0,9606.ENSP00000332788,ANO9,protein,Homo sapiens
+YIF1B,,Unclustered,0,9606.ENSP00000343435,YIF1B,protein,Homo sapiens
+CLRN1,,Unclustered,0,9606.ENSP00000329158,CLRN1,protein,Homo sapiens
+TP53INP2,,Unclustered,0,9606.ENSP00000363943,TP53INP2,protein,Homo sapiens
+TOR1AIP1,,Unclustered,0,9606.ENSP00000435365,TOR1AIP1,protein,Homo sapiens
+ACBD4,,Unclustered,0,9606.ENSP00000405969,ACBD4,protein,Homo sapiens
+NFIC,,Unclustered,0,9606.ENSP00000396843,NFIC,protein,Homo sapiens
+LXN,,Unclustered,0,9606.ENSP00000264265,LXN,protein,Homo sapiens
+MICAL1,,Unclustered,0,9606.ENSP00000486901,MICAL1,protein,Homo sapiens
+LYPLAL1,,Unclustered,0,9606.ENSP00000355895,LYPLAL1,protein,Homo sapiens
+GTSF1,,Unclustered,0,9606.ENSP00000446485,GTSF1,protein,Homo sapiens
+G6PC3,,Unclustered,0,9606.ENSP00000269097,G6PC3,protein,Homo sapiens
+DNAJC24,,Unclustered,0,9606.ENSP00000417548,DNAJC24,protein,Homo sapiens
+JMJD8,,Unclustered,0,9606.ENSP00000399475,JMJD8,protein,Homo sapiens
+ABHD14A,,Unclustered,0,9606.ENSP00000273596,ABHD14A,protein,Homo sapiens
+JPT1,,Unclustered,0,9606.ENSP00000348316,JPT1,protein,Homo sapiens
+ELOVL1,,Unclustered,0,9606.ENSP00000477602,ELOVL1,protein,Homo sapiens
+CISD1,,Unclustered,0,9606.ENSP00000363041,CISD1,protein,Homo sapiens
+TPGS2,,Unclustered,0,9606.ENSP00000464780,TPGS2,protein,Homo sapiens
+NUDT14,,Unclustered,0,9606.ENSP00000376349,NUDT14,protein,Homo sapiens
+WDR25,,Unclustered,0,9606.ENSP00000334148,WDR25,protein,Homo sapiens
+TTC23,,Unclustered,0,9606.ENSP00000377690,TTC23,protein,Homo sapiens
+MAP4K2,,Unclustered,0,9606.ENSP00000294066,MAP4K2,protein,Homo sapiens
+ZNF285,,Unclustered,0,9606.ENSP00000464788,ZNF285,protein,Homo sapiens
+TRMT1,,Unclustered,0,9606.ENSP00000466967,TRMT1,protein,Homo sapiens
+ZNF526,,Unclustered,0,9606.ENSP00000301215,ZNF526,protein,Homo sapiens
+TMEM41A,,Unclustered,0,9606.ENSP00000406885,TMEM41A,protein,Homo sapiens
+APLP2,,Unclustered,0,9606.ENSP00000497691,APLP2,protein,Homo sapiens
+PYROXD1,,Unclustered,0,9606.ENSP00000240651,PYROXD1,protein,Homo sapiens
+RFTN1,,Unclustered,0,9606.ENSP00000334153,RFTN1,protein,Homo sapiens
+RAB40C,,Unclustered,0,9606.ENSP00000248139,RAB40C,protein,Homo sapiens
+MAP6D1,,Unclustered,0,9606.ENSP00000314560,MAP6D1,protein,Homo sapiens
+OSBPL3,,Unclustered,0,9606.ENSP00000315410,OSBPL3,protein,Homo sapiens
+FGFR3,,Unclustered,0,9606.ENSP00000339824,FGFR3,protein,Homo sapiens
+KBTBD2,,Unclustered,0,9606.ENSP00000302586,KBTBD2,protein,Homo sapiens
+SPINT3,,Unclustered,0,9606.ENSP00000217428,SPINT3,protein,Homo sapiens
+ACP5,,Unclustered,0,9606.ENSP00000218758,ACP5,protein,Homo sapiens
+TMEM94,,Unclustered,0,9606.ENSP00000364397,TMEM94,protein,Homo sapiens
+MTO1,,Unclustered,0,9606.ENSP00000402038,MTO1,protein,Homo sapiens
+LRBA,,Unclustered,0,9606.ENSP00000349629,LRBA,protein,Homo sapiens
+PPIAL4A,,Unclustered,0,9606.ENSP00000485206,PPIAL4A,protein,Homo sapiens
+DENND6B,,Unclustered,0,9606.ENSP00000391524,DENND6B,protein,Homo sapiens
+RAB34,,Unclustered,0,9606.ENSP00000413156,RAB34,protein,Homo sapiens
+TPST2,,Unclustered,0,9606.ENSP00000339813,TPST2,protein,Homo sapiens
+ARAP1,,Unclustered,0,9606.ENSP00000377233,ARAP1,protein,Homo sapiens
+TMEM203,,Unclustered,0,9606.ENSP00000375053,TMEM203,protein,Homo sapiens
+SPINT2,,Unclustered,0,9606.ENSP00000301244,SPINT2,protein,Homo sapiens
+PITPNM1,,Unclustered,0,9606.ENSP00000348772,PITPNM1,protein,Homo sapiens
+FDX1,,Unclustered,0,9606.ENSP00000260270,FDX1,protein,Homo sapiens
+HMOX1,,Unclustered,0,9606.ENSP00000216117,HMOX1,protein,Homo sapiens
+ATG4C,,Unclustered,0,9606.ENSP00000322159,ATG4C,protein,Homo sapiens
+PTDSS1,,Unclustered,0,9606.ENSP00000430548,PTDSS1,protein,Homo sapiens
+CLEC7A,,Unclustered,0,9606.ENSP00000302569,CLEC7A,protein,Homo sapiens
+FAM50A,,Unclustered,0,9606.ENSP00000377225,FAM50A,protein,Homo sapiens
+TSLP,,Unclustered,0,9606.ENSP00000339804,TSLP,protein,Homo sapiens
+CD300LB,,Unclustered,0,9606.ENSP00000376397,CD300LB,protein,Homo sapiens
+METTL26,,Unclustered,0,9606.ENSP00000440765,METTL26,protein,Homo sapiens
+RAB37,,Unclustered,0,9606.ENSP00000376390,RAB37,protein,Homo sapiens
+GHDC,,Unclustered,0,9606.ENSP00000301671,GHDC,protein,Homo sapiens
+RIDA,,Unclustered,0,9606.ENSP00000254878,RIDA,protein,Homo sapiens
+SLC38A8,,Unclustered,0,9606.ENSP00000299709,SLC38A8,protein,Homo sapiens
+NRGN,,Unclustered,0,9606.ENSP00000284292,NRGN,protein,Homo sapiens
+PLD3,,Unclustered,0,9606.ENSP00000387050,PLD3,protein,Homo sapiens
+TCF25,,Unclustered,0,9606.ENSP00000263346,TCF25,protein,Homo sapiens
+CTSC,,Unclustered,0,9606.ENSP00000227266,CTSC,protein,Homo sapiens
+NR2C1,,Unclustered,0,9606.ENSP00000333275,NR2C1,protein,Homo sapiens
+GGT7,,Unclustered,0,9606.ENSP00000338964,GGT7,protein,Homo sapiens
+ZNF20,,Unclustered,0,9606.ENSP00000335437,ZNF20,protein,Homo sapiens
+FASTK,,Unclustered,0,9606.ENSP00000297532,FASTK,protein,Homo sapiens
+SDHAF3,,Unclustered,0,9606.ENSP00000414066,SDHAF3,protein,Homo sapiens
+SLC66A2,,Unclustered,0,9606.ENSP00000380880,SLC66A2,protein,Homo sapiens
+NIPA2,,Unclustered,0,9606.ENSP00000337618,NIPA2,protein,Homo sapiens
+TSPAN31,,Unclustered,0,9606.ENSP00000257910,TSPAN31,protein,Homo sapiens
+ANHX,,Unclustered,0,9606.ENSP00000409950,ANHX,protein,Homo sapiens
+SERPINB6,,Unclustered,0,9606.ENSP00000484343,SERPINB6,protein,Homo sapiens
+PHAX,,Unclustered,0,9606.ENSP00000297540,PHAX,protein,Homo sapiens
+UBAC1,,Unclustered,0,9606.ENSP00000360821,UBAC1,protein,Homo sapiens
+CDC42SE1,,Unclustered,0,9606.ENSP00000475845,CDC42SE1,protein,Homo sapiens
+SBNO1,,Unclustered,0,9606.ENSP00000473665,SBNO1,protein,Homo sapiens
+ZNF616,,Unclustered,0,9606.ENSP00000471000,ZNF616,protein,Homo sapiens
+MBD6,,Unclustered,0,9606.ENSP00000347896,MBD6,protein,Homo sapiens
+VGLL4,,Unclustered,0,9606.ENSP00000404251,VGLL4,protein,Homo sapiens
+BRICD5,,Unclustered,0,9606.ENSP00000332389,BRICD5,protein,Homo sapiens
+RCE1,,Unclustered,0,9606.ENSP00000309163,RCE1,protein,Homo sapiens
+ZNF524,,Unclustered,0,9606.ENSP00000466907,ZNF524,protein,Homo sapiens
+FAM126A,,Unclustered,0,9606.ENSP00000403396,HYCC1,protein,Homo sapiens
+TSPAN2,,Unclustered,0,9606.ENSP00000358529,TSPAN2,protein,Homo sapiens
+FASTKD3,,Unclustered,0,9606.ENSP00000264669,FASTKD3,protein,Homo sapiens
+TMEM126A,,Unclustered,0,9606.ENSP00000306887,TMEM126A,protein,Homo sapiens
+ITPRID2,,Unclustered,0,9606.ENSP00000388731,ITPRID2,protein,Homo sapiens
+TRNT1,,Unclustered,0,9606.ENSP00000251607,TRNT1,protein,Homo sapiens
+FAM174C,,Unclustered,0,9606.ENSP00000386557,FAM174C,protein,Homo sapiens
+XYLT2,,Unclustered,0,9606.ENSP00000017003,XYLT2,protein,Homo sapiens
+AAGAB,,Unclustered,0,9606.ENSP00000261880,AAGAB,protein,Homo sapiens
+MGAT4B,,Unclustered,0,9606.ENSP00000338487,MGAT4B,protein,Homo sapiens
+SP140,,Unclustered,0,9606.ENSP00000375899,SP140,protein,Homo sapiens
+PARP16,,Unclustered,0,9606.ENSP00000261888,PARP16,protein,Homo sapiens
+GLCCI1,,Unclustered,0,9606.ENSP00000223145,GLCCI1,protein,Homo sapiens
+RNF114,,Unclustered,0,9606.ENSP00000244061,RNF114,protein,Homo sapiens
+EPHA8,,Unclustered,0,9606.ENSP00000166244,EPHA8,protein,Homo sapiens
+RTTN,,Unclustered,0,9606.ENSP00000491507,RTTN,protein,Homo sapiens
+PLCXD1,,Unclustered,0,9606.ENSP00000371073,PLCXD1,protein,Homo sapiens
+MFF,,Unclustered,0,9606.ENSP00000302037,MFF,protein,Homo sapiens
+RNPEPL1,,Unclustered,0,9606.ENSP00000270357,RNPEPL1,protein,Homo sapiens
+RTCA,,Unclustered,0,9606.ENSP00000260563,RTCA,protein,Homo sapiens
+GPR137,,Unclustered,0,9606.ENSP00000411827,GPR137,protein,Homo sapiens
+PDCD4,,Unclustered,0,9606.ENSP00000280154,PDCD4,protein,Homo sapiens
+CHD9,,Unclustered,0,9606.ENSP00000396345,CHD9,protein,Homo sapiens
+IPO8,,Unclustered,0,9606.ENSP00000256079,IPO8,protein,Homo sapiens
+PPHLN1,,Unclustered,0,9606.ENSP00000378935,PPHLN1,protein,Homo sapiens
+CAPN5,,Unclustered,0,9606.ENSP00000498132,CAPN5,protein,Homo sapiens
+COX15,,Unclustered,0,9606.ENSP00000016171,COX15,protein,Homo sapiens
+MTHFD2,,Unclustered,0,9606.ENSP00000377617,MTHFD2,protein,Homo sapiens
+REX1BD,,Unclustered,0,9606.ENSP00000351422,REX1BD,protein,Homo sapiens
+FAM49B,,Unclustered,0,9606.ENSP00000429150,CYRIB,protein,Homo sapiens
+UMAD1,,Unclustered,0,9606.ENSP00000489648,UMAD1,protein,Homo sapiens
+TLE2,,Unclustered,0,9606.ENSP00000466542,TLE2,protein,Homo sapiens
+GMIP,,Unclustered,0,9606.ENSP00000203556,GMIP,protein,Homo sapiens
+TMEM79,,Unclustered,0,9606.ENSP00000295694,TMEM79,protein,Homo sapiens
+ANXA3,,Unclustered,0,9606.ENSP00000264908,ANXA3,protein,Homo sapiens
+LARGE2,,Unclustered,0,9606.ENSP00000385235,LARGE2,protein,Homo sapiens
+TMEM167A,,Unclustered,0,9606.ENSP00000424707,TMEM167A,protein,Homo sapiens
+D2HGDH,,Unclustered,0,9606.ENSP00000315351,D2HGDH,protein,Homo sapiens
+ARL6IP6,,Unclustered,0,9606.ENSP00000315357,ARL6IP6,protein,Homo sapiens
+HACD3,,Unclustered,0,9606.ENSP00000261875,HACD3,protein,Homo sapiens
+ACSL4,,Unclustered,0,9606.ENSP00000339787,ACSL4,protein,Homo sapiens
+ZNF337,,Unclustered,0,9606.ENSP00000252979,ZNF337,protein,Homo sapiens
+CREBRF,,Unclustered,0,9606.ENSP00000296953,CREBRF,protein,Homo sapiens
+ZKSCAN4,,Unclustered,0,9606.ENSP00000366509,ZKSCAN4,protein,Homo sapiens
+SEMA4C,,Unclustered,0,9606.ENSP00000306844,SEMA4C,protein,Homo sapiens
+MOB3A,,Unclustered,0,9606.ENSP00000349575,MOB3A,protein,Homo sapiens
+LRRC58,,Unclustered,0,9606.ENSP00000295628,LRRC58,protein,Homo sapiens
+ZNF266,,Unclustered,0,9606.ENSP00000498589,ZNF266,protein,Homo sapiens
+TMEM267,,Unclustered,0,9606.ENSP00000426067,TMEM267,protein,Homo sapiens
+RHBDD2,,Unclustered,0,9606.ENSP00000006777,RHBDD2,protein,Homo sapiens
+NPPA,,Unclustered,0,9606.ENSP00000365663,NPPA,protein,Homo sapiens
+C18orf54,,Unclustered,0,9606.ENSP00000477654,C18orf54,protein,Homo sapiens
+UBR7,,Unclustered,0,9606.ENSP00000013070,UBR7,protein,Homo sapiens
+NUBP2,,Unclustered,0,9606.ENSP00000262302,NUBP2,protein,Homo sapiens
+LSR,,Unclustered,0,9606.ENSP00000480821,LSR,protein,Homo sapiens
+PTPRR,,Unclustered,0,9606.ENSP00000283228,PTPRR,protein,Homo sapiens
+KLF10,,Unclustered,0,9606.ENSP00000285407,KLF10,protein,Homo sapiens
+FBXO34,,Unclustered,0,9606.ENSP00000313159,FBXO34,protein,Homo sapiens
+ZNF433,,Unclustered,0,9606.ENSP00000339767,ZNF433,protein,Homo sapiens
+CRLF3,,Unclustered,0,9606.ENSP00000318804,CRLF3,protein,Homo sapiens
+ETV3,,Unclustered,0,9606.ENSP00000357175,ETV3,protein,Homo sapiens
+GYG1,,Unclustered,0,9606.ENSP00000340736,GYG1,protein,Homo sapiens
+ZNF341,,Unclustered,0,9606.ENSP00000364346,ZNF341,protein,Homo sapiens
+DCXR,,Unclustered,0,9606.ENSP00000303356,DCXR,protein,Homo sapiens
+CDKN2B,,Unclustered,0,9606.ENSP00000276925,CDKN2B,protein,Homo sapiens
+CEP131,,Unclustered,0,9606.ENSP00000269392,CEP131,protein,Homo sapiens
+CNIH1,,Unclustered,0,9606.ENSP00000216416,CNIH1,protein,Homo sapiens
+CUTA,,Unclustered,0,9606.ENSP00000499422,CUTA,protein,Homo sapiens
+LSS,,Unclustered,0,9606.ENSP00000380837,LSS,protein,Homo sapiens
+ZBTB9,,Unclustered,0,9606.ENSP00000378503,ZBTB9,protein,Homo sapiens
+CEP72,,Unclustered,0,9606.ENSP00000264935,CEP72,protein,Homo sapiens
+CLK3,,Unclustered,0,9606.ENSP00000378505,CLK3,protein,Homo sapiens
+RNFT1,,Unclustered,0,9606.ENSP00000304670,RNFT1,protein,Homo sapiens
+CFP,,Unclustered,0,9606.ENSP00000247153,CFP,protein,Homo sapiens
+SLC25A46,,Unclustered,0,9606.ENSP00000348211,SLC25A46,protein,Homo sapiens
+NAA16,,Unclustered,0,9606.ENSP00000368716,NAA16,protein,Homo sapiens
+PRRC2A,,Unclustered,0,9606.ENSP00000365201,PRRC2A,protein,Homo sapiens
+PRELID3B,,Unclustered,0,9606.ENSP00000348206,PRELID3B,protein,Homo sapiens
+ZNF845,,Unclustered,0,9606.ENSP00000388311,ZNF845,protein,Homo sapiens
+HNRNPLL,,Unclustered,0,9606.ENSP00000390625,HNRNPLL,protein,Homo sapiens
+GAPVD1,,Unclustered,0,9606.ENSP00000377665,GAPVD1,protein,Homo sapiens
+GCC1,,Unclustered,0,9606.ENSP00000318821,GCC1,protein,Homo sapiens
+MARCHF8,,Unclustered,0,9606.ENSP00000411848,MARCHF8,protein,Homo sapiens
+RNF166,,Unclustered,0,9606.ENSP00000326095,RNF166,protein,Homo sapiens
+ASAP2,,Unclustered,0,9606.ENSP00000281419,ASAP2,protein,Homo sapiens
+FBXL15,,Unclustered,0,9606.ENSP00000224862,FBXL15,protein,Homo sapiens
+HACL1,,Unclustered,0,9606.ENSP00000323811,HACL1,protein,Homo sapiens
+APTX,,Unclustered,0,9606.ENSP00000369145,APTX,protein,Homo sapiens
+MCOLN1,,Unclustered,0,9606.ENSP00000264079,MCOLN1,protein,Homo sapiens
+CHFR,,Unclustered,0,9606.ENSP00000392395,CHFR,protein,Homo sapiens
+C12orf10,,Unclustered,0,9606.ENSP00000267103,MYG1,protein,Homo sapiens
+CABLES2,,Unclustered,0,9606.ENSP00000279101,CABLES2,protein,Homo sapiens
+PSD4,,Unclustered,0,9606.ENSP00000245796,PSD4,protein,Homo sapiens
+MAP3K6,,Unclustered,0,9606.ENSP00000350195,MAP3K6,protein,Homo sapiens
+NAGPA,,Unclustered,0,9606.ENSP00000310998,NAGPA,protein,Homo sapiens
+DEDD2,,Unclustered,0,9606.ENSP00000471512,DEDD2,protein,Homo sapiens
+ASB16,,Unclustered,0,9606.ENSP00000293414,ASB16,protein,Homo sapiens
+SHCBP1,,Unclustered,0,9606.ENSP00000306473,SHCBP1,protein,Homo sapiens
+ARHGEF18,,Unclustered,0,9606.ENSP00000482647,ARHGEF18,protein,Homo sapiens
+ZFYVE27,,Unclustered,0,9606.ENSP00000409594,ZFYVE27,protein,Homo sapiens
+HSD17B11,,Unclustered,0,9606.ENSP00000351035,HSD17B11,protein,Homo sapiens
+ZBTB3,,Unclustered,0,9606.ENSP00000501025,ZBTB3,protein,Homo sapiens
+RAB43,,Unclustered,0,9606.ENSP00000319781,RAB43,protein,Homo sapiens
+CPTP,,Unclustered,0,9606.ENSP00000343890,CPTP,protein,Homo sapiens
+ZBTB42,,Unclustered,0,9606.ENSP00000409107,ZBTB42,protein,Homo sapiens
+HARS1,,Unclustered,0,9606.ENSP00000425634,HARS1,protein,Homo sapiens
+DRG2,,Unclustered,0,9606.ENSP00000225729,DRG2,protein,Homo sapiens
+SLC10A7,,Unclustered,0,9606.ENSP00000421275,SLC10A7,protein,Homo sapiens
+PCBP4,,Unclustered,0,9606.ENSP00000417196,PCBP4,protein,Homo sapiens
+ZNF263,,Unclustered,0,9606.ENSP00000219069,ZNF263,protein,Homo sapiens
+RAB5IF,,Unclustered,0,9606.ENSP00000341213,RAB5IF,protein,Homo sapiens
+BORCS6,,Unclustered,0,9606.ENSP00000373669,BORCS6,protein,Homo sapiens
+RGS12,,Unclustered,0,9606.ENSP00000339381,RGS12,protein,Homo sapiens
+DYRK1A,,Unclustered,0,9606.ENSP00000340373,DYRK1A,protein,Homo sapiens
+OSBPL9,,Unclustered,0,9606.ENSP00000412733,OSBPL9,protein,Homo sapiens
+OXLD1,,Unclustered,0,9606.ENSP00000363873,OXLD1,protein,Homo sapiens
+SENP6,,Unclustered,0,9606.ENSP00000402527,SENP6,protein,Homo sapiens
+ZBTB48,,Unclustered,0,9606.ENSP00000366902,ZBTB48,protein,Homo sapiens
+EML3,,Unclustered,0,9606.ENSP00000434513,EML3,protein,Homo sapiens
+FHOD1,,Unclustered,0,9606.ENSP00000258201,FHOD1,protein,Homo sapiens
+AIP,,Unclustered,0,9606.ENSP00000279146,AIP,protein,Homo sapiens
+MTFMT,,Unclustered,0,9606.ENSP00000220058,MTFMT,protein,Homo sapiens
+ABCG1,,Unclustered,0,9606.ENSP00000354995,ABCG1,protein,Homo sapiens
+ZMYM5,,Unclustered,0,9606.ENSP00000372361,ZMYM5,protein,Homo sapiens
+ZNF446,,Unclustered,0,9606.ENSP00000472802,ZNF446,protein,Homo sapiens
+ARRDC2,,Unclustered,0,9606.ENSP00000222250,ARRDC2,protein,Homo sapiens
+GIMAP8,,Unclustered,0,9606.ENSP00000305107,GIMAP8,protein,Homo sapiens
+ZNF322,,Unclustered,0,9606.ENSP00000482607,ZNF322,protein,Homo sapiens
+AZIN1,,Unclustered,0,9606.ENSP00000337180,AZIN1,protein,Homo sapiens
+SLC38A10,,Unclustered,0,9606.ENSP00000363891,SLC38A10,protein,Homo sapiens
+STARD7,,Unclustered,0,9606.ENSP00000338030,STARD7,protein,Homo sapiens
+LRSAM1,,Unclustered,0,9606.ENSP00000322937,LRSAM1,protein,Homo sapiens
+NRBP1,,Unclustered,0,9606.ENSP00000369192,NRBP1,protein,Homo sapiens
+EML2,,Unclustered,0,9606.ENSP00000468312,EML2,protein,Homo sapiens
+DDX31,,Unclustered,0,9606.ENSP00000361232,DDX31,protein,Homo sapiens
+ZBTB43,,Unclustered,0,9606.ENSP00000362563,ZBTB43,protein,Homo sapiens
+ZNF416,,Unclustered,0,9606.ENSP00000196489,ZNF416,protein,Homo sapiens
+FCSK,,Unclustered,0,9606.ENSP00000288078,FCSK,protein,Homo sapiens
+NIPSNAP3A,,Unclustered,0,9606.ENSP00000363899,NIPSNAP3A,protein,Homo sapiens
+PAQR7,,Unclustered,0,9606.ENSP00000363414,PAQR7,protein,Homo sapiens
+DNAJC25-GNG10,,Unclustered,0,9606.ENSP00000363412,DNAJC25-GNG10,protein,Homo sapiens
+NUDT15,,Unclustered,0,9606.ENSP00000258662,NUDT15,protein,Homo sapiens
+KBTBD4,,Unclustered,0,9606.ENSP00000436713,KBTBD4,protein,Homo sapiens
+PLEKHG4,,Unclustered,0,9606.ENSP00000353646,PLEKHG4,protein,Homo sapiens
+TMEM185A,,Unclustered,0,9606.ENSP00000471932,TMEM185A,protein,Homo sapiens
+KYAT3,,Unclustered,0,9606.ENSP00000260508,KYAT3,protein,Homo sapiens
+BTN2A2,,Unclustered,0,9606.ENSP00000349143,BTN2A2,protein,Homo sapiens
+RGS10,,Unclustered,0,9606.ENSP00000358099,RGS10,protein,Homo sapiens
+KLHL5,,Unclustered,0,9606.ENSP00000423897,KLHL5,protein,Homo sapiens
+S100PBP,,Unclustered,0,9606.ENSP00000362574,S100PBP,protein,Homo sapiens
+BIVM,,Unclustered,0,9606.ENSP00000257336,BIVM,protein,Homo sapiens
+SMAGP,,Unclustered,0,9606.ENSP00000475068,SMAGP,protein,Homo sapiens
+DPEP2,,Unclustered,0,9606.ENSP00000458977,DPEP2,protein,Homo sapiens
+KCTD21,,Unclustered,0,9606.ENSP00000339340,KCTD21,protein,Homo sapiens
+MAN2B1,,Unclustered,0,9606.ENSP00000395473,MAN2B1,protein,Homo sapiens
+TMC6,,Unclustered,0,9606.ENSP00000465261,TMC6,protein,Homo sapiens
+SERTAD3,,Unclustered,0,9606.ENSP00000375882,SERTAD3,protein,Homo sapiens
+RSRP1,,Unclustered,0,9606.ENSP00000243189,RSRP1,protein,Homo sapiens
+DNAJB2,,Unclustered,0,9606.ENSP00000338019,DNAJB2,protein,Homo sapiens
+LINS1,,Unclustered,0,9606.ENSP00000318423,LINS1,protein,Homo sapiens
+BCAR3,,Unclustered,0,9606.ENSP00000260502,BCAR3,protein,Homo sapiens
+ITIH5,,Unclustered,0,9606.ENSP00000380333,ITIH5,protein,Homo sapiens
+OSGIN1,,Unclustered,0,9606.ENSP00000355374,OSGIN1,protein,Homo sapiens
+CYB561D1,,Unclustered,0,9606.ENSP00000358884,CYB561D1,protein,Homo sapiens
+ZNF417,,Unclustered,0,9606.ENSP00000311319,ZNF417,protein,Homo sapiens
+RABL6,,Unclustered,0,9606.ENSP00000360727,RABL6,protein,Homo sapiens
+ZSCAN2,,Unclustered,0,9606.ENSP00000410198,ZSCAN2,protein,Homo sapiens
+PNKD,,Unclustered,0,9606.ENSP00000273077,PNKD,protein,Homo sapiens
+CAVIN3,,Unclustered,0,9606.ENSP00000307292,CAVIN3,protein,Homo sapiens
+COASY,,Unclustered,0,9606.ENSP00000464814,COASY,protein,Homo sapiens
+ESS2,,Unclustered,0,9606.ENSP00000252137,ESS2,protein,Homo sapiens
+ACO1,,Unclustered,0,9606.ENSP00000309477,ACO1,protein,Homo sapiens
+DNAJB12,,Unclustered,0,9606.ENSP00000345575,DNAJB12,protein,Homo sapiens
+NPTN,,Unclustered,0,9606.ENSP00000290401,NPTN,protein,Homo sapiens
+TSPAN32,,Unclustered,0,9606.ENSP00000182290,TSPAN32,protein,Homo sapiens
+DAGLB,,Unclustered,0,9606.ENSP00000297056,DAGLB,protein,Homo sapiens
+ZMYM1,,Unclustered,0,9606.ENSP00000496876,ZMYM1,protein,Homo sapiens
+SIAH2,,Unclustered,0,9606.ENSP00000322457,SIAH2,protein,Homo sapiens
+ZNF35,,Unclustered,0,9606.ENSP00000379368,ZNF35,protein,Homo sapiens
+ZNF836,,Unclustered,0,9606.ENSP00000470239,ZNF836,protein,Homo sapiens
+SLC27A1,,Unclustered,0,9606.ENSP00000252595,SLC27A1,protein,Homo sapiens
+DNAL4,,Unclustered,0,9606.ENSP00000216068,DNAL4,protein,Homo sapiens
+CYTH2,,Unclustered,0,9606.ENSP00000493357,CYTH2,protein,Homo sapiens
+COX17,,Unclustered,0,9606.ENSP00000261070,COX17,protein,Homo sapiens
+GLYCTK,,Unclustered,0,9606.ENSP00000389175,GLYCTK,protein,Homo sapiens
+ARSD,,Unclustered,0,9606.ENSP00000370546,ARSD,protein,Homo sapiens
+RASA2,,Unclustered,0,9606.ENSP00000286364,RASA2,protein,Homo sapiens
+TRAF4,,Unclustered,0,9606.ENSP00000262395,TRAF4,protein,Homo sapiens
+FAM126B,,Unclustered,0,9606.ENSP00000393667,HYCC2,protein,Homo sapiens
+LMF2,,Unclustered,0,9606.ENSP00000424381,LMF2,protein,Homo sapiens
+C1orf50,,Unclustered,0,9606.ENSP00000361603,C1orf50,protein,Homo sapiens
+SH3BGRL2,,Unclustered,0,9606.ENSP00000358853,SH3BGRL2,protein,Homo sapiens
+ZSWIM1,,Unclustered,0,9606.ENSP00000361601,ZSWIM1,protein,Homo sapiens
+SLC18B1,,Unclustered,0,9606.ENSP00000275227,SLC18B1,protein,Homo sapiens
+SYN2,,Unclustered,0,9606.ENSP00000480050,SYN2,protein,Homo sapiens
+FKBP2,,Unclustered,0,9606.ENSP00000378046,FKBP2,protein,Homo sapiens
+RAB4B,,Unclustered,0,9606.ENSP00000470246,RAB4B,protein,Homo sapiens
+G6PD,,Unclustered,0,9606.ENSP00000377192,G6PD,protein,Homo sapiens
+JMJD7-PLA2G4B,,Unclustered,0,9606.ENSP00000371886,JMJD7-PLA2G4B,protein,Homo sapiens
+CDC42SE2,,Unclustered,0,9606.ENSP00000427421,CDC42SE2,protein,Homo sapiens
+FCAR,,Unclustered,0,9606.ENSP00000347714,FCAR,protein,Homo sapiens
+PXYLP1,,Unclustered,0,9606.ENSP00000286353,PXYLP1,protein,Homo sapiens
+TNFAIP8,,Unclustered,0,9606.ENSP00000427424,TNFAIP8,protein,Homo sapiens
+ZNF439,,Unclustered,0,9606.ENSP00000305077,ZNF439,protein,Homo sapiens
+CHPF2,,Unclustered,0,9606.ENSP00000035307,CHPF2,protein,Homo sapiens
+RFXANK,,Unclustered,0,9606.ENSP00000305071,RFXANK,protein,Homo sapiens
+MS4A1,,Unclustered,0,9606.ENSP00000433277,MS4A1,protein,Homo sapiens
+PFKFB3,,Unclustered,0,9606.ENSP00000492001,PFKFB3,protein,Homo sapiens
+COX19,,Unclustered,0,9606.ENSP00000342015,COX19,protein,Homo sapiens
+TRPT1,,Unclustered,0,9606.ENSP00000378050,TRPT1,protein,Homo sapiens
+OR2A42,,Unclustered,0,9606.ENSP00000493333,OR2A42,protein,Homo sapiens
+ARHGAP25,,Unclustered,0,9606.ENSP00000386911,ARHGAP25,protein,Homo sapiens
+ZNF799,,Unclustered,0,9606.ENSP00000411084,ZNF799,protein,Homo sapiens
+CYTH4,,Unclustered,0,9606.ENSP00000248901,CYTH4,protein,Homo sapiens
+TMED5,,Unclustered,0,9606.ENSP00000359305,TMED5,protein,Homo sapiens
+TMEM134,,Unclustered,0,9606.ENSP00000312615,TMEM134,protein,Homo sapiens
+IGF2BP3,,Unclustered,0,9606.ENSP00000258729,IGF2BP3,protein,Homo sapiens
+NFYC,,Unclustered,0,9606.ENSP00000312617,NFYC,protein,Homo sapiens
+ANKRD50,,Unclustered,0,9606.ENSP00000425658,ANKRD50,protein,Homo sapiens
+FOCAD,,Unclustered,0,9606.ENSP00000369599,FOCAD,protein,Homo sapiens
+CHORDC1,,Unclustered,0,9606.ENSP00000319255,CHORDC1,protein,Homo sapiens
+TMEM191B,,Unclustered,0,9606.ENSP00000481358,TMEM191B,protein,Homo sapiens
+AGPS,,Unclustered,0,9606.ENSP00000264167,AGPS,protein,Homo sapiens
+TMEM256,,Unclustered,0,9606.ENSP00000301939,TMEM256,protein,Homo sapiens
+ASB6,,Unclustered,0,9606.ENSP00000277458,ASB6,protein,Homo sapiens
+ZDHHC1,,Unclustered,0,9606.ENSP00000340299,ZDHHC1,protein,Homo sapiens
+ZNF544,,Unclustered,0,9606.ENSP00000269829,ZNF544,protein,Homo sapiens
+CTPS2,,Unclustered,0,9606.ENSP00000401264,CTPS2,protein,Homo sapiens
+DNAJA1,,Unclustered,0,9606.ENSP00000369127,DNAJA1,protein,Homo sapiens
+CCS,,Unclustered,0,9606.ENSP00000436318,CCS,protein,Homo sapiens
+DHX30,,Unclustered,0,9606.ENSP00000405620,DHX30,protein,Homo sapiens
+YIF1A,,Unclustered,0,9606.ENSP00000366098,YIF1A,protein,Homo sapiens
+CHN2,,Unclustered,0,9606.ENSP00000222792,CHN2,protein,Homo sapiens
+GET1,,Unclustered,0,9606.ENSP00000496813,GET1,protein,Homo sapiens
+ZIK1,,Unclustered,0,9606.ENSP00000472867,ZIK1,protein,Homo sapiens
+CLN8,,Unclustered,0,9606.ENSP00000328182,CLN8,protein,Homo sapiens
+SLC24A3,,Unclustered,0,9606.ENSP00000333519,SLC24A3,protein,Homo sapiens
+AMER2,,Unclustered,0,9606.ENSP00000426528,AMER2,protein,Homo sapiens
+KBTBD11,,Unclustered,0,9606.ENSP00000321544,KBTBD11,protein,Homo sapiens
+SERPINB1,,Unclustered,0,9606.ENSP00000370115,SERPINB1,protein,Homo sapiens
+SMC2,,Unclustered,0,9606.ENSP00000286398,SMC2,protein,Homo sapiens
+SGSM2,,Unclustered,0,9606.ENSP00000268989,SGSM2,protein,Homo sapiens
+SLC43A2,,Unclustered,0,9606.ENSP00000461382,SLC43A2,protein,Homo sapiens
+ZNF580,,Unclustered,0,9606.ENSP00000443957,ZNF580,protein,Homo sapiens
+SLC9A4,,Unclustered,0,9606.ENSP00000295269,SLC9A4,protein,Homo sapiens
+CD1C,,Unclustered,0,9606.ENSP00000357152,CD1C,protein,Homo sapiens
+ACOT9,,Unclustered,0,9606.ENSP00000368605,ACOT9,protein,Homo sapiens
+BLCAP,,Unclustered,0,9606.ENSP00000397172,BLCAP,protein,Homo sapiens
+TGFBI,,Unclustered,0,9606.ENSP00000416330,TGFBI,protein,Homo sapiens
+LZIC,,Unclustered,0,9606.ENSP00000366430,LZIC,protein,Homo sapiens
+IPP,,Unclustered,0,9606.ENSP00000379739,IPP,protein,Homo sapiens
+PRDM4,,Unclustered,0,9606.ENSP00000228437,PRDM4,protein,Homo sapiens
+BCKDK,,Unclustered,0,9606.ENSP00000378405,BCKDK,protein,Homo sapiens
+CD1E,,Unclustered,0,9606.ENSP00000357149,CD1E,protein,Homo sapiens
+KIAA1143,,Unclustered,0,9606.ENSP00000296121,KIAA1143,protein,Homo sapiens
+DBNL,,Unclustered,0,9606.ENSP00000417653,DBNL,protein,Homo sapiens
+NADSYN1,,Unclustered,0,9606.ENSP00000326424,NADSYN1,protein,Homo sapiens
+VWA8,,Unclustered,0,9606.ENSP00000368612,VWA8,protein,Homo sapiens
+SERPINF1,,Unclustered,0,9606.ENSP00000254722,SERPINF1,protein,Homo sapiens
+MLLT6,,Unclustered,0,9606.ENSP00000479910,MLLT6,protein,Homo sapiens
+PGP,,Unclustered,0,9606.ENSP00000330918,PGP,protein,Homo sapiens
+GALNT6,,Unclustered,0,9606.ENSP00000348668,GALNT6,protein,Homo sapiens
+HS3ST3A1,,Unclustered,0,9606.ENSP00000284110,HS3ST3A1,protein,Homo sapiens
+MARCHF11,,Unclustered,0,9606.ENSP00000333181,MARCHF11,protein,Homo sapiens
+METTL1,,Unclustered,0,9606.ENSP00000314441,METTL1,protein,Homo sapiens
+MAK,,Unclustered,0,9606.ENSP00000346484,MAK,protein,Homo sapiens
+RETREG1,,Unclustered,0,9606.ENSP00000304642,RETREG1,protein,Homo sapiens
+PON2,,Unclustered,0,9606.ENSP00000488838,PON2,protein,Homo sapiens
+VKORC1,,Unclustered,0,9606.ENSP00000378426,VKORC1,protein,Homo sapiens
+ANGPT1,,Unclustered,0,9606.ENSP00000428340,ANGPT1,protein,Homo sapiens
+RASGRP2,,Unclustered,0,9606.ENSP00000338864,RASGRP2,protein,Homo sapiens
+RBIS,,Unclustered,0,9606.ENSP00000484492,RBIS,protein,Homo sapiens
+NCKAP5L,,Unclustered,0,9606.ENSP00000337998,NCKAP5L,protein,Homo sapiens
+CLEC11A,,Unclustered,0,9606.ENSP00000250340,CLEC11A,protein,Homo sapiens
+SAMD15,,Unclustered,0,9606.ENSP00000216471,SAMD15,protein,Homo sapiens
+ZNF17,,Unclustered,0,9606.ENSP00000302455,ZNF17,protein,Homo sapiens
+ZKSCAN3,,Unclustered,0,9606.ENSP00000366465,ZKSCAN3,protein,Homo sapiens
+SLC8B1,,Unclustered,0,9606.ENSP00000447091,SLC8B1,protein,Homo sapiens
+OSBPL5,,Unclustered,0,9606.ENSP00000263650,OSBPL5,protein,Homo sapiens
+DMAC1,,Unclustered,0,9606.ENSP00000350961,DMAC1,protein,Homo sapiens
+GSDMB,,Unclustered,0,9606.ENSP00000415049,GSDMB,protein,Homo sapiens
+CPXM1,,Unclustered,0,9606.ENSP00000369979,CPXM1,protein,Homo sapiens
+ERGIC3,,Unclustered,0,9606.ENSP00000349970,ERGIC3,protein,Homo sapiens
+ALKBH1,,Unclustered,0,9606.ENSP00000216489,ALKBH1,protein,Homo sapiens
+C1orf159,,Unclustered,0,9606.ENSP00000368644,C1orf159,protein,Homo sapiens
+KLF2,,Unclustered,0,9606.ENSP00000248071,KLF2,protein,Homo sapiens
+MICU2,,Unclustered,0,9606.ENSP00000371811,MICU2,protein,Homo sapiens
+CCNDBP1,,Unclustered,0,9606.ENSP00000300213,CCNDBP1,protein,Homo sapiens
+DTWD1,,Unclustered,0,9606.ENSP00000251250,DTWD1,protein,Homo sapiens
+SEC14L1,,Unclustered,0,9606.ENSP00000376268,SEC14L1,protein,Homo sapiens
+GLUD1,,Unclustered,0,9606.ENSP00000277865,GLUD1,protein,Homo sapiens
+KRT23,,Unclustered,0,9606.ENSP00000209718,KRT23,protein,Homo sapiens
+TMCO6,,Unclustered,0,9606.ENSP00000252100,TMCO6,protein,Homo sapiens
+SLC26A8,,Unclustered,0,9606.ENSP00000347778,SLC26A8,protein,Homo sapiens
+EEF1AKMT3,,Unclustered,0,9606.ENSP00000300209,EEF1AKMT3,protein,Homo sapiens
+SQLE,,Unclustered,0,9606.ENSP00000265896,SQLE,protein,Homo sapiens
+SELPLG,,Unclustered,0,9606.ENSP00000228463,SELPLG,protein,Homo sapiens
+METRNL,,Unclustered,0,9606.ENSP00000315731,METRNL,protein,Homo sapiens
+ZHX3,,Unclustered,0,9606.ENSP00000312222,ZHX3,protein,Homo sapiens
+IFFO1,,Unclustered,0,9606.ENSP00000482285,IFFO1,protein,Homo sapiens
+DNAJB14,,Unclustered,0,9606.ENSP00000404381,DNAJB14,protein,Homo sapiens
+FBXL6,,Unclustered,0,9606.ENSP00000330098,FBXL6,protein,Homo sapiens
+AK2,,Unclustered,0,9606.ENSP00000499935,AK2,protein,Homo sapiens
+GBA2,,Unclustered,0,9606.ENSP00000367343,GBA2,protein,Homo sapiens
+C3orf38,,Unclustered,0,9606.ENSP00000322469,C3orf38,protein,Homo sapiens
+TES,,Unclustered,0,9606.ENSP00000350937,TES,protein,Homo sapiens
+TRIR,,Unclustered,0,9606.ENSP00000242784,TRIR,protein,Homo sapiens
+SORBS3,,Unclustered,0,9606.ENSP00000240123,SORBS3,protein,Homo sapiens
+OIP5,,Unclustered,0,9606.ENSP00000220514,OIP5,protein,Homo sapiens
+CXorf40A,,Unclustered,0,9606.ENSP00000423099,EOLA1,protein,Homo sapiens
+ALKBH7,,Unclustered,0,9606.ENSP00000245812,ALKBH7,protein,Homo sapiens
+TRIM61,,Unclustered,0,9606.ENSP00000332288,TRIM61,protein,Homo sapiens
+ZBTB8OS,,Unclustered,0,9606.ENSP00000417677,ZBTB8OS,protein,Homo sapiens
+HCFC1R1,,Unclustered,0,9606.ENSP00000248089,HCFC1R1,protein,Homo sapiens
+NFAT5,,Unclustered,0,9606.ENSP00000338806,NFAT5,protein,Homo sapiens
+ARAP2,,Unclustered,0,9606.ENSP00000302895,ARAP2,protein,Homo sapiens
+CAPNS1,,Unclustered,0,9606.ENSP00000464849,CAPNS1,protein,Homo sapiens
+MGRN1,,Unclustered,0,9606.ENSP00000262370,MGRN1,protein,Homo sapiens
+JOSD1,,Unclustered,0,9606.ENSP00000216039,JOSD1,protein,Homo sapiens
+ARHGEF35,,Unclustered,0,9606.ENSP00000367355,ARHGEF35,protein,Homo sapiens
+DEAF1,,Unclustered,0,9606.ENSP00000371846,DEAF1,protein,Homo sapiens
+PPM1F,,Unclustered,0,9606.ENSP00000263212,PPM1F,protein,Homo sapiens
+SIGLEC7,,Unclustered,0,9606.ENSP00000323328,SIGLEC7,protein,Homo sapiens
+SPON2,,Unclustered,0,9606.ENSP00000483599,SPON2,protein,Homo sapiens
+DGAT1,,Unclustered,0,9606.ENSP00000482264,DGAT1,protein,Homo sapiens
+SPCS3,,Unclustered,0,9606.ENSP00000427463,SPCS3,protein,Homo sapiens
+VENTX,,Unclustered,0,9606.ENSP00000357556,VENTX,protein,Homo sapiens
+RAB28,,Unclustered,0,9606.ENSP00000328551,RAB28,protein,Homo sapiens
+PPM1H,,Unclustered,0,9606.ENSP00000228705,PPM1H,protein,Homo sapiens
+ARMCX3,,Unclustered,0,9606.ENSP00000340672,ARMCX3,protein,Homo sapiens
+SLC2A8,,Unclustered,0,9606.ENSP00000362469,SLC2A8,protein,Homo sapiens
+ZNF804A,,Unclustered,0,9606.ENSP00000303252,ZNF804A,protein,Homo sapiens
+LRRC45,,Unclustered,0,9606.ENSP00000306760,LRRC45,protein,Homo sapiens
+ALG11,,Unclustered,0,9606.ENSP00000430236,ALG11,protein,Homo sapiens
+LONP2,,Unclustered,0,9606.ENSP00000285737,LONP2,protein,Homo sapiens
+PMP22,,Unclustered,0,9606.ENSP00000308937,PMP22,protein,Homo sapiens
+CNIH4,,Unclustered,0,9606.ENSP00000420443,CNIH4,protein,Homo sapiens
+LMTK3,,Unclustered,0,9606.ENSP00000270238,LMTK3,protein,Homo sapiens
+RHEBL1,,Unclustered,0,9606.ENSP00000301068,RHEBL1,protein,Homo sapiens
+SLC25A1,,Unclustered,0,9606.ENSP00000215882,SLC25A1,protein,Homo sapiens
+ACAP1,,Unclustered,0,9606.ENSP00000158762,ACAP1,protein,Homo sapiens
+LYSMD4,,Unclustered,0,9606.ENSP00000342840,LYSMD4,protein,Homo sapiens
+HIC2,,Unclustered,0,9606.ENSP00000387757,HIC2,protein,Homo sapiens
+SLA,,Unclustered,0,9606.ENSP00000394049,SLA,protein,Homo sapiens
+DELE1,,Unclustered,0,9606.ENSP00000396225,DELE1,protein,Homo sapiens
+CCDC77,,Unclustered,0,9606.ENSP00000239830,CCDC77,protein,Homo sapiens
+CALD1,,Unclustered,0,9606.ENSP00000354826,CALD1,protein,Homo sapiens
+TLR10,,Unclustered,0,9606.ENSP00000308925,TLR10,protein,Homo sapiens
+KRTAP20-3,,Unclustered,0,9606.ENSP00000372276,KRTAP20-3,protein,Homo sapiens
+STK17B,,Unclustered,0,9606.ENSP00000263955,STK17B,protein,Homo sapiens
+UBXN11,,Unclustered,0,9606.ENSP00000363339,UBXN11,protein,Homo sapiens
+DMWD,,Unclustered,0,9606.ENSP00000270223,DMWD,protein,Homo sapiens
+JMJD6,,Unclustered,0,9606.ENSP00000394085,JMJD6,protein,Homo sapiens
+TDRD9,,Unclustered,0,9606.ENSP00000387303,TDRD9,protein,Homo sapiens
+GCH1,,Unclustered,0,9606.ENSP00000477796,GCH1,protein,Homo sapiens
+UBE2W,,Unclustered,0,9606.ENSP00000498255,UBE2W,protein,Homo sapiens
+SLC25A24,,Unclustered,0,9606.ENSP00000457733,SLC25A24,protein,Homo sapiens
+HPF1,,Unclustered,0,9606.ENSP00000406598,HPF1,protein,Homo sapiens
+SLC15A3,,Unclustered,0,9606.ENSP00000227880,SLC15A3,protein,Homo sapiens
+SPOUT1,,Unclustered,0,9606.ENSP00000354812,SPOUT1,protein,Homo sapiens
+SLC44A2,,Unclustered,0,9606.ENSP00000466664,SLC44A2,protein,Homo sapiens
+PITPNC1,,Unclustered,0,9606.ENSP00000464006,PITPNC1,protein,Homo sapiens
+PXDN,,Unclustered,0,9606.ENSP00000252804,PXDN,protein,Homo sapiens
+SLC9B1,,Unclustered,0,9606.ENSP00000296422,SLC9B1,protein,Homo sapiens
+ATP13A2,,Unclustered,0,9606.ENSP00000327214,ATP13A2,protein,Homo sapiens
+QRICH1,,Unclustered,0,9606.ENSP00000378830,QRICH1,protein,Homo sapiens
+TNFRSF8,,Unclustered,0,9606.ENSP00000263932,TNFRSF8,protein,Homo sapiens
+OGFR,,Unclustered,0,9606.ENSP00000290291,OGFR,protein,Homo sapiens
+DDX10,,Unclustered,0,9606.ENSP00000314348,DDX10,protein,Homo sapiens
+ASGR1,,Unclustered,0,9606.ENSP00000269299,ASGR1,protein,Homo sapiens
+SLC25A12,,Unclustered,0,9606.ENSP00000388658,SLC25A12,protein,Homo sapiens
+PAXBP1,,Unclustered,0,9606.ENSP00000328992,PAXBP1,protein,Homo sapiens
+GK,,Unclustered,0,9606.ENSP00000401720,GK,protein,Homo sapiens
+COA8,,Unclustered,0,9606.ENSP00000386485,COA8,protein,Homo sapiens
+BRAT1,,Unclustered,0,9606.ENSP00000339637,BRAT1,protein,Homo sapiens
+FAM72B,,Unclustered,0,9606.ENSP00000358397,FAM72B,protein,Homo sapiens
+FAIM,,Unclustered,0,9606.ENSP00000342805,FAIM,protein,Homo sapiens
+PCOLCE,,Unclustered,0,9606.ENSP00000223061,PCOLCE,protein,Homo sapiens
+CPAMD8,,Unclustered,0,9606.ENSP00000498697,CPAMD8,protein,Homo sapiens
+ZNF16,,Unclustered,0,9606.ENSP00000276816,ZNF16,protein,Homo sapiens
+FXYD5,,Unclustered,0,9606.ENSP00000444839,FXYD5,protein,Homo sapiens
+CXorf65,,Unclustered,0,9606.ENSP00000363369,CXorf65,protein,Homo sapiens
+ARHGAP21,,Unclustered,0,9606.ENSP00000379709,ARHGAP21,protein,Homo sapiens
+PSPH,,Unclustered,0,9606.ENSP00000378854,PSPH,protein,Homo sapiens
+PRAM1,,Unclustered,0,9606.ENSP00000408342,PRAM1,protein,Homo sapiens
+FAM153A,,Unclustered,0,9606.ENSP00000411506,FAM153A,protein,Homo sapiens
+DUSP11,,Unclustered,0,9606.ENSP00000272444,DUSP11,protein,Homo sapiens
+OR10J1,,Unclustered,0,9606.ENSP00000492902,OR10J1,protein,Homo sapiens
+TP53I13,,Unclustered,0,9606.ENSP00000301057,TP53I13,protein,Homo sapiens
+RASSF7,,Unclustered,0,9606.ENSP00000380713,RASSF7,protein,Homo sapiens
+R3HDM2,,Unclustered,0,9606.ENSP00000385169,R3HDM2,protein,Homo sapiens
+ADAM15,,Unclustered,0,9606.ENSP00000349436,ADAM15,protein,Homo sapiens
+CDYL,,Unclustered,0,9606.ENSP00000380718,CDYL,protein,Homo sapiens
+ZNF18,,Unclustered,0,9606.ENSP00000315664,ZNF18,protein,Homo sapiens
+GTPBP8,,Unclustered,0,9606.ENSP00000373176,GTPBP8,protein,Homo sapiens
+ZC3H15,,Unclustered,0,9606.ENSP00000338788,ZC3H15,protein,Homo sapiens
+TM9SF1,,Unclustered,0,9606.ENSP00000261789,TM9SF1,protein,Homo sapiens
+TNFRSF21,,Unclustered,0,9606.ENSP00000296861,TNFRSF21,protein,Homo sapiens
+ALDH16A1,,Unclustered,0,9606.ENSP00000293350,ALDH16A1,protein,Homo sapiens
+SCAF11,,Unclustered,0,9606.ENSP00000358374,SCAF11,protein,Homo sapiens
+AKR1C3,,Unclustered,0,9606.ENSP00000369927,AKR1C3,protein,Homo sapiens
+MPLKIP,,Unclustered,0,9606.ENSP00000304553,MPLKIP,protein,Homo sapiens
+MTCH2,,Unclustered,0,9606.ENSP00000303222,MTCH2,protein,Homo sapiens
+PIGF,,Unclustered,0,9606.ENSP00000281382,PIGF,protein,Homo sapiens
+NDST1,,Unclustered,0,9606.ENSP00000261797,NDST1,protein,Homo sapiens
+OBSCN,,Unclustered,0,9606.ENSP00000455507,OBSCN,protein,Homo sapiens
+LIMD2,,Unclustered,0,9606.ENSP00000259006,LIMD2,protein,Homo sapiens
+TMLHE,,Unclustered,0,9606.ENSP00000335261,TMLHE,protein,Homo sapiens
+ADCK1,,Unclustered,0,9606.ENSP00000238561,ADCK1,protein,Homo sapiens
+AGPAT1,,Unclustered,0,9606.ENSP00000378877,AGPAT1,protein,Homo sapiens
+C12orf49,,Unclustered,0,9606.ENSP00000261318,SPRING1,protein,Homo sapiens
+ZNF766,,Unclustered,0,9606.ENSP00000409652,ZNF766,protein,Homo sapiens
+STARD3,,Unclustered,0,9606.ENSP00000337446,STARD3,protein,Homo sapiens
+ADAP1,,Unclustered,0,9606.ENSP00000442682,ADAP1,protein,Homo sapiens
+TMEM184B,,Unclustered,0,9606.ENSP00000354441,TMEM184B,protein,Homo sapiens
+BMP2K,,Unclustered,0,9606.ENSP00000334836,BMP2K,protein,Homo sapiens
+PTGDS,,Unclustered,0,9606.ENSP00000360687,PTGDS,protein,Homo sapiens
+GATD3A,,Unclustered,0,9606.ENSP00000291577,GATD3,protein,Homo sapiens
+ATPAF1,,Unclustered,0,9606.ENSP00000460964,ATPAF1,protein,Homo sapiens
+NAMPT,,Unclustered,0,9606.ENSP00000222553,NAMPT,protein,Homo sapiens
+GNB1L,,Unclustered,0,9606.ENSP00000331313,GNB1L,protein,Homo sapiens
+ZNF653,,Unclustered,0,9606.ENSP00000293771,ZNF653,protein,Homo sapiens
+TMEM259,,Unclustered,0,9606.ENSP00000349087,TMEM259,protein,Homo sapiens
+TYSND1,,Unclustered,0,9606.ENSP00000287078,TYSND1,protein,Homo sapiens
+TMEM9B,,Unclustered,0,9606.ENSP00000433361,TMEM9B,protein,Homo sapiens
+PDXK,,Unclustered,0,9606.ENSP00000291565,PDXK,protein,Homo sapiens
+TEX264,,Unclustered,0,9606.ENSP00000396628,TEX264,protein,Homo sapiens
+PTCD2,,Unclustered,0,9606.ENSP00000370013,PTCD2,protein,Homo sapiens
+PCSK6,,Unclustered,0,9606.ENSP00000482760,PCSK6,protein,Homo sapiens
+RINL,,Unclustered,0,9606.ENSP00000467107,RINL,protein,Homo sapiens
+WDR13,,Unclustered,0,9606.ENSP00000365919,WDR13,protein,Homo sapiens
+ABHD6,,Unclustered,0,9606.ENSP00000295962,ABHD6,protein,Homo sapiens
+RHOBTB2,,Unclustered,0,9606.ENSP00000427926,RHOBTB2,protein,Homo sapiens
+TACO1,,Unclustered,0,9606.ENSP00000258975,TACO1,protein,Homo sapiens
+ABCA7,,Unclustered,0,9606.ENSP00000263094,ABCA7,protein,Homo sapiens
+RBM27,,Unclustered,0,9606.ENSP00000265271,RBM27,protein,Homo sapiens
+TRIM35,,Unclustered,0,9606.ENSP00000301924,TRIM35,protein,Homo sapiens
+CCL3L1,,Unclustered,0,9606.ENSP00000480558,CCL3L3,protein,Homo sapiens
+PTOV1,,Unclustered,0,9606.ENSP00000375717,PTOV1,protein,Homo sapiens
+ZNF627,,Unclustered,0,9606.ENSP00000354414,ZNF627,protein,Homo sapiens
+ABHD14B,,Unclustered,0,9606.ENSP00000420065,ABHD14B,protein,Homo sapiens
+HADHA,,Unclustered,0,9606.ENSP00000370023,HADHA,protein,Homo sapiens
+COQ8A,,Unclustered,0,9606.ENSP00000355741,COQ8A,protein,Homo sapiens
+IER5L,,Unclustered,0,9606.ENSP00000361569,IER5L,protein,Homo sapiens
+PGK1,,Unclustered,0,9606.ENSP00000362413,PGK1,protein,Homo sapiens
+ZNF3,,Unclustered,0,9606.ENSP00000306372,ZNF3,protein,Homo sapiens
+THADA,,Unclustered,0,9606.ENSP00000385995,THADA,protein,Homo sapiens
+SERINC3,,Unclustered,0,9606.ENSP00000340243,SERINC3,protein,Homo sapiens
+CCNI2,,Unclustered,0,9606.ENSP00000478257,CCNI2,protein,Homo sapiens
+CIC,,Unclustered,0,9606.ENSP00000458663,CIC,protein,Homo sapiens
+ROGDI,,Unclustered,0,9606.ENSP00000322832,ROGDI,protein,Homo sapiens
+PKNOX1,,Unclustered,0,9606.ENSP00000291547,PKNOX1,protein,Homo sapiens
+YARS2,,Unclustered,0,9606.ENSP00000320658,YARS2,protein,Homo sapiens
+SERP1,,Unclustered,0,9606.ENSP00000420076,SERP1,protein,Homo sapiens
+TMEM156,,Unclustered,0,9606.ENSP00000371364,TMEM156,protein,Homo sapiens
+GCLM,,Unclustered,0,9606.ENSP00000359258,GCLM,protein,Homo sapiens
+SUGP2,,Unclustered,0,9606.ENSP00000472914,SUGP2,protein,Homo sapiens
+PWWP2B,,Unclustered,0,9606.ENSP00000306324,PWWP2B,protein,Homo sapiens
+ATP2C1,,Unclustered,0,9606.ENSP00000421326,ATP2C1,protein,Homo sapiens
+TXNRD2,,Unclustered,0,9606.ENSP00000383365,TXNRD2,protein,Homo sapiens
+SP2,,Unclustered,0,9606.ENSP00000365931,SP2,protein,Homo sapiens
+LETMD1,,Unclustered,0,9606.ENSP00000389903,LETMD1,protein,Homo sapiens
+U2AF1L4,,Unclustered,0,9606.ENSP00000292879,U2AF1L4,protein,Homo sapiens
+DPPA3,,Unclustered,0,9606.ENSP00000339250,DPPA3,protein,Homo sapiens
+PLAC8,,Unclustered,0,9606.ENSP00000399700,PLAC8,protein,Homo sapiens
+ZNF679,,Unclustered,0,9606.ENSP00000416809,ZNF679,protein,Homo sapiens
+NMT1,,Unclustered,0,9606.ENSP00000468424,NMT1,protein,Homo sapiens
+BTBD1,,Unclustered,0,9606.ENSP00000261721,BTBD1,protein,Homo sapiens
+JMJD4,,Unclustered,0,9606.ENSP00000355720,JMJD4,protein,Homo sapiens
+LCMT1,,Unclustered,0,9606.ENSP00000382021,LCMT1,protein,Homo sapiens
+CTSF,,Unclustered,0,9606.ENSP00000310832,CTSF,protein,Homo sapiens
+TARS1,,Unclustered,0,9606.ENSP00000387710,TARS1,protein,Homo sapiens
+SH3BP2,,Unclustered,0,9606.ENSP00000424846,SH3BP2,protein,Homo sapiens
+CDC42EP3,,Unclustered,0,9606.ENSP00000480549,CDC42EP3,protein,Homo sapiens
+ERP29,,Unclustered,0,9606.ENSP00000261735,ERP29,protein,Homo sapiens
+PDCD5,,Unclustered,0,9606.ENSP00000466214,PDCD5,protein,Homo sapiens
+AGGF1,,Unclustered,0,9606.ENSP00000316109,AGGF1,protein,Homo sapiens
+RBM4,,Unclustered,0,9606.ENSP00000386894,RBM4,protein,Homo sapiens
+TRPV1,,Unclustered,0,9606.ENSP00000459962,TRPV1,protein,Homo sapiens
+RER1,,Unclustered,0,9606.ENSP00000475168,RER1,protein,Homo sapiens
+CES2,,Unclustered,0,9606.ENSP00000499140,CES2,protein,Homo sapiens
+IER3,,Unclustered,0,9606.ENSP00000259874,IER3,protein,Homo sapiens
+PNPLA8,,Unclustered,0,9606.ENSP00000257694,PNPLA8,protein,Homo sapiens
+SYNJ2BP,,Unclustered,0,9606.ENSP00000256366,SYNJ2BP,protein,Homo sapiens
+CD24,,Unclustered,0,9606.ENSP00000481841,CD24,protein,Homo sapiens
+OGA,,Unclustered,0,9606.ENSP00000354850,OGA,protein,Homo sapiens
+ST3GAL3,,Unclustered,0,9606.ENSP00000493823,ST3GAL3,protein,Homo sapiens
+SLC25A11,,Unclustered,0,9606.ENSP00000225665,SLC25A11,protein,Homo sapiens
+TCAIM,,Unclustered,0,9606.ENSP00000341539,TCAIM,protein,Homo sapiens
+MAP4K5,,Unclustered,0,9606.ENSP00000013125,MAP4K5,protein,Homo sapiens
+ZNF823,,Unclustered,0,9606.ENSP00000340683,ZNF823,protein,Homo sapiens
+GTF2IRD2B,,Unclustered,0,9606.ENSP00000480524,GTF2IRD2B,protein,Homo sapiens
+CNN2,,Unclustered,0,9606.ENSP00000456436,CNN2,protein,Homo sapiens
+METTL21A,,Unclustered,0,9606.ENSP00000272839,METTL21A,protein,Homo sapiens
+CORO7,,Unclustered,0,9606.ENSP00000251166,CORO7,protein,Homo sapiens
+KIAA0753,,Unclustered,0,9606.ENSP00000355250,KIAA0753,protein,Homo sapiens
+STEAP4,,Unclustered,0,9606.ENSP00000369419,STEAP4,protein,Homo sapiens
+MAN2A2,,Unclustered,0,9606.ENSP00000452948,MAN2A2,protein,Homo sapiens
+AKIRIN1,,Unclustered,0,9606.ENSP00000392678,AKIRIN1,protein,Homo sapiens
+GORASP1,,Unclustered,0,9606.ENSP00000313869,GORASP1,protein,Homo sapiens
+NAA20,,Unclustered,0,9606.ENSP00000335636,NAA20,protein,Homo sapiens
+SNRK,,Unclustered,0,9606.ENSP00000296088,SNRK,protein,Homo sapiens
+SLC48A1,,Unclustered,0,9606.ENSP00000415998,SLC48A1,protein,Homo sapiens
+PRCP,,Unclustered,0,9606.ENSP00000377055,PRCP,protein,Homo sapiens
+CDK20,,Unclustered,0,9606.ENSP00000322343,CDK20,protein,Homo sapiens
+C6orf47,,Unclustered,0,9606.ENSP00000365076,C6orf47,protein,Homo sapiens
+TTC38,,Unclustered,0,9606.ENSP00000370419,TTC38,protein,Homo sapiens
+UBE2J2,,Unclustered,0,9606.ENSP00000383719,UBE2J2,protein,Homo sapiens
+OVGP1,,Unclustered,0,9606.ENSP00000358747,OVGP1,protein,Homo sapiens
+RPGRIP1,,Unclustered,0,9606.ENSP00000382895,RPGRIP1,protein,Homo sapiens
+KCNG1,,Unclustered,0,9606.ENSP00000360626,KCNG1,protein,Homo sapiens
+PGAP6,,Unclustered,0,9606.ENSP00000401338,PGAP6,protein,Homo sapiens
+ILKAP,,Unclustered,0,9606.ENSP00000254654,ILKAP,protein,Homo sapiens
+ADCK2,,Unclustered,0,9606.ENSP00000072869,ADCK2,protein,Homo sapiens
+HMGN2,,Unclustered,0,9606.ENSP00000355228,HMGN2,protein,Homo sapiens
+MCRIP1,,Unclustered,0,9606.ENSP00000461433,MCRIP1,protein,Homo sapiens
+DPP7,,Unclustered,0,9606.ENSP00000360635,DPP7,protein,Homo sapiens
+DPM1,,Unclustered,0,9606.ENSP00000360638,DPM1,protein,Homo sapiens
+CYP2S1,,Unclustered,0,9606.ENSP00000308032,CYP2S1,protein,Homo sapiens
+AASDHPPT,,Unclustered,0,9606.ENSP00000278618,AASDHPPT,protein,Homo sapiens
+TMEM177,,Unclustered,0,9606.ENSP00000402661,TMEM177,protein,Homo sapiens
+FIBP,,Unclustered,0,9606.ENSP00000344572,FIBP,protein,Homo sapiens
+COQ7,,Unclustered,0,9606.ENSP00000322316,COQ7,protein,Homo sapiens
+DNAAF2,,Unclustered,0,9606.ENSP00000298292,DNAAF2,protein,Homo sapiens
+P2RX4,,Unclustered,0,9606.ENSP00000353032,P2RX4,protein,Homo sapiens
+PIP4P1,,Unclustered,0,9606.ENSP00000381102,PIP4P1,protein,Homo sapiens
+CA11,,Unclustered,0,9606.ENSP00000084798,CA11,protein,Homo sapiens
+PHF2,,Unclustered,0,9606.ENSP00000352185,PHF2,protein,Homo sapiens
+MAN1B1,,Unclustered,0,9606.ENSP00000360645,MAN1B1,protein,Homo sapiens
+CMTM7,,Unclustered,0,9606.ENSP00000335605,CMTM7,protein,Homo sapiens
+ECI2,,Unclustered,0,9606.ENSP00000369461,ECI2,protein,Homo sapiens
+AVPI1,,Unclustered,0,9606.ENSP00000359660,AVPI1,protein,Homo sapiens
+FAM3C,,Unclustered,0,9606.ENSP00000353025,FAM3C,protein,Homo sapiens
+GSTM3,,Unclustered,0,9606.ENSP00000354357,GSTM3,protein,Homo sapiens
+IDUA,,Unclustered,0,9606.ENSP00000247933,IDUA,protein,Homo sapiens
+RPS6KA4,,Unclustered,0,9606.ENSP00000333896,RPS6KA4,protein,Homo sapiens
+ARHGAP10,,Unclustered,0,9606.ENSP00000336923,ARHGAP10,protein,Homo sapiens
+SLC39A3,,Unclustered,0,9606.ENSP00000269740,SLC39A3,protein,Homo sapiens
+VSIG10,,Unclustered,0,9606.ENSP00000352172,VSIG10,protein,Homo sapiens
+ACACB,,Unclustered,0,9606.ENSP00000341044,ACACB,protein,Homo sapiens
+THAP1,,Unclustered,0,9606.ENSP00000254250,THAP1,protein,Homo sapiens
+ZNF589,,Unclustered,0,9606.ENSP00000346729,ZNF589,protein,Homo sapiens
+NAT1,,Unclustered,0,9606.ENSP00000443194,NAT1,protein,Homo sapiens
+MMADHC,,Unclustered,0,9606.ENSP00000389060,MMADHC,protein,Homo sapiens
+CLCF1,,Unclustered,0,9606.ENSP00000309338,CLCF1,protein,Homo sapiens
+IBA57,,Unclustered,0,9606.ENSP00000355672,IBA57,protein,Homo sapiens
+FGD3,,Unclustered,0,9606.ENSP00000336914,FGD3,protein,Homo sapiens
+BTF3L4,,Unclustered,0,9606.ENSP00000360664,BTF3L4,protein,Homo sapiens
+MDFIC,,Unclustered,0,9606.ENSP00000257724,MDFIC,protein,Homo sapiens
+WRAP73,,Unclustered,0,9606.ENSP00000270708,WRAP73,protein,Homo sapiens
+CLECL1,,Unclustered,0,9606.ENSP00000483624,CLECL1,protein,Homo sapiens
+ZNF317,,Unclustered,0,9606.ENSP00000247956,ZNF317,protein,Homo sapiens
+SULF2,,Unclustered,0,9606.ENSP00000353007,SULF2,protein,Homo sapiens
+FAM177A1,,Unclustered,0,9606.ENSP00000280987,FAM177A1,protein,Homo sapiens
+SOD2,,Unclustered,0,9606.ENSP00000446252,SOD2,protein,Homo sapiens
+ARHGAP30,,Unclustered,0,9606.ENSP00000356992,ARHGAP30,protein,Homo sapiens
+CRYL1,,Unclustered,0,9606.ENSP00000298248,CRYL1,protein,Homo sapiens
+TEPSIN,,Unclustered,0,9606.ENSP00000490393,TEPSIN,protein,Homo sapiens
+ZNF329,,Unclustered,0,9606.ENSP00000470323,ZNF329,protein,Homo sapiens
+KIF18A,,Unclustered,0,9606.ENSP00000263181,KIF18A,protein,Homo sapiens
+INSL3,,Unclustered,0,9606.ENSP00000369017,INSL3,protein,Homo sapiens
+WNT8A,,Unclustered,0,9606.ENSP00000426653,WNT8A,protein,Homo sapiens
+ACSS2,,Unclustered,0,9606.ENSP00000253382,ACSS2,protein,Homo sapiens
+OAT,,Unclustered,0,9606.ENSP00000357838,OAT,protein,Homo sapiens
+SLC38A1,,Unclustered,0,9606.ENSP00000449756,SLC38A1,protein,Homo sapiens
+SYPL1,,Unclustered,0,9606.ENSP00000011473,SYPL1,protein,Homo sapiens
+SNURF,,Unclustered,0,9606.ENSP00000463201,SNURF,protein,Homo sapiens
+WDCP,,Unclustered,0,9606.ENSP00000295148,WDCP,protein,Homo sapiens
+APEX2,,Unclustered,0,9606.ENSP00000364126,APEX2,protein,Homo sapiens
+LSM12,,Unclustered,0,9606.ENSP00000466718,LSM12,protein,Homo sapiens
+ABHD10,,Unclustered,0,9606.ENSP00000273359,ABHD10,protein,Homo sapiens
+HMBS,,Unclustered,0,9606.ENSP00000498786,HMBS,protein,Homo sapiens
+FAM167A,,Unclustered,0,9606.ENSP00000284486,FAM167A,protein,Homo sapiens
+CTU2,,Unclustered,0,9606.ENSP00000456908,CTU2,protein,Homo sapiens
+ARAP3,,Unclustered,0,9606.ENSP00000239440,ARAP3,protein,Homo sapiens
+GPR141,,Unclustered,0,9606.ENSP00000390410,GPR141,protein,Homo sapiens
+ITFG2,,Unclustered,0,9606.ENSP00000228799,ITFG2,protein,Homo sapiens
+MTMR14,,Unclustered,0,9606.ENSP00000296003,MTMR14,protein,Homo sapiens
+CASP4,,Unclustered,0,9606.ENSP00000388566,CASP4,protein,Homo sapiens
+FKBP3,,Unclustered,0,9606.ENSP00000216330,FKBP3,protein,Homo sapiens
+APBB3,,Unclustered,0,9606.ENSP00000346378,APBB3,protein,Homo sapiens
+RAI14,,Unclustered,0,9606.ENSP00000427123,RAI14,protein,Homo sapiens
+NPC2,,Unclustered,0,9606.ENSP00000451206,NPC2,protein,Homo sapiens
+HINT3,,Unclustered,0,9606.ENSP00000229633,HINT3,protein,Homo sapiens
+ENGASE,,Unclustered,0,9606.ENSP00000462333,ENGASE,protein,Homo sapiens
+RASAL3,,Unclustered,0,9606.ENSP00000341905,RASAL3,protein,Homo sapiens
+CD244,,Unclustered,0,9606.ENSP00000357012,CD244,protein,Homo sapiens
+SLC39A8,,Unclustered,0,9606.ENSP00000378310,SLC39A8,protein,Homo sapiens
+DENND4C,,Unclustered,0,9606.ENSP00000473469,DENND4C,protein,Homo sapiens
+ARL16,,Unclustered,0,9606.ENSP00000380635,ARL16,protein,Homo sapiens
+FAM234A,,Unclustered,0,9606.ENSP00000382814,FAM234A,protein,Homo sapiens
+ZNF773,,Unclustered,0,9606.ENSP00000282292,ZNF773,protein,Homo sapiens
+TRIM10,,Unclustered,0,9606.ENSP00000397073,TRIM10,protein,Homo sapiens
+RIPOR1,,Unclustered,0,9606.ENSP00000400099,RIPOR1,protein,Homo sapiens
+RBM38,,Unclustered,0,9606.ENSP00000348538,RBM38,protein,Homo sapiens
+ZNF792,,Unclustered,0,9606.ENSP00000385099,ZNF792,protein,Homo sapiens
+ZNF491,,Unclustered,0,9606.ENSP00000313443,ZNF491,protein,Homo sapiens
+FBXO30,,Unclustered,0,9606.ENSP00000237281,FBXO30,protein,Homo sapiens
+PRR13,,Unclustered,0,9606.ENSP00000412064,PRR13,protein,Homo sapiens
+ME2,,Unclustered,0,9606.ENSP00000321070,ME2,protein,Homo sapiens
+GFPT1,,Unclustered,0,9606.ENSP00000349860,GFPT1,protein,Homo sapiens
+NPIPB4,,Unclustered,0,9606.ENSP00000404439,NPIPB4,protein,Homo sapiens
+KDM4B,,Unclustered,0,9606.ENSP00000159111,KDM4B,protein,Homo sapiens
+MAT2B,,Unclustered,0,9606.ENSP00000325425,MAT2B,protein,Homo sapiens
+POTEM,,Unclustered,0,9606.ENSP00000448062,POTEM,protein,Homo sapiens
+SPIRE1,,Unclustered,0,9606.ENSP00000387266,SPIRE1,protein,Homo sapiens
+TMEM222,,Unclustered,0,9606.ENSP00000483276,TMEM222,protein,Homo sapiens
+WDR45B,,Unclustered,0,9606.ENSP00000376139,WDR45B,protein,Homo sapiens
+ACADVL,,Unclustered,0,9606.ENSP00000438689,ACADVL,protein,Homo sapiens
+ACP1,,Unclustered,0,9606.ENSP00000272067,ACP1,protein,Homo sapiens
+POGLUT1,,Unclustered,0,9606.ENSP00000295588,POGLUT1,protein,Homo sapiens
+PLEKHF2,,Unclustered,0,9606.ENSP00000322373,PLEKHF2,protein,Homo sapiens
+PLSCR1,,Unclustered,0,9606.ENSP00000345494,PLSCR1,protein,Homo sapiens
+TMEM86B,,Unclustered,0,9606.ENSP00000321038,TMEM86B,protein,Homo sapiens
+TMEM150A,,Unclustered,0,9606.ENSP00000387292,TMEM150A,protein,Homo sapiens
+RECK,,Unclustered,0,9606.ENSP00000367202,RECK,protein,Homo sapiens
+HEATR6,,Unclustered,0,9606.ENSP00000184956,HEATR6,protein,Homo sapiens
+C2orf42,,Unclustered,0,9606.ENSP00000264434,C2orf42,protein,Homo sapiens
+CD300LF,,Unclustered,0,9606.ENSP00000462309,CD300LF,protein,Homo sapiens
+UGP2,,Unclustered,0,9606.ENSP00000338703,UGP2,protein,Homo sapiens
+GIN1,,Unclustered,0,9606.ENSP00000381970,GIN1,protein,Homo sapiens
+SLC35A2,,Unclustered,0,9606.ENSP00000416002,SLC35A2,protein,Homo sapiens
+TMEM80,,Unclustered,0,9606.ENSP00000380646,TMEM80,protein,Homo sapiens
+CASC4,,Unclustered,0,9606.ENSP00000299957,GOLM2,protein,Homo sapiens
+MKRN1,,Unclustered,0,9606.ENSP00000255977,MKRN1,protein,Homo sapiens
+AGFG1,,Unclustered,0,9606.ENSP00000387282,AGFG1,protein,Homo sapiens
+LRRC28,,Unclustered,0,9606.ENSP00000304923,LRRC28,protein,Homo sapiens
+ZNF160,,Unclustered,0,9606.ENSP00000406201,ZNF160,protein,Homo sapiens
+KHNYN,,Unclustered,0,9606.ENSP00000450799,KHNYN,protein,Homo sapiens
+HNRNPDL,,Unclustered,0,9606.ENSP00000483254,HNRNPDL,protein,Homo sapiens
+VCPKMT,,Unclustered,0,9606.ENSP00000379201,VCPKMT,protein,Homo sapiens
+MAN1A1,,Unclustered,0,9606.ENSP00000357453,MAN1A1,protein,Homo sapiens
+DSC2,,Unclustered,0,9606.ENSP00000280904,DSC2,protein,Homo sapiens
+RABL3,,Unclustered,0,9606.ENSP00000273375,RABL3,protein,Homo sapiens
+APEH,,Unclustered,0,9606.ENSP00000296456,APEH,protein,Homo sapiens
+MZF1,,Unclustered,0,9606.ENSP00000215057,MZF1,protein,Homo sapiens
+SON,,Unclustered,0,9606.ENSP00000348984,SON,protein,Homo sapiens
+ZADH2,,Unclustered,0,9606.ENSP00000323678,PTGR3,protein,Homo sapiens
+SLC37A3,,Unclustered,0,9606.ENSP00000321498,SLC37A3,protein,Homo sapiens
+PALD1,,Unclustered,0,9606.ENSP00000263563,PALD1,protein,Homo sapiens
+NUTM2E,,Unclustered,0,9606.ENSP00000407521,NUTM2E,protein,Homo sapiens
+GDE1,,Unclustered,0,9606.ENSP00000261386,GDE1,protein,Homo sapiens
+CFAP77,,Unclustered,0,9606.ENSP00000343290,CFAP77,protein,Homo sapiens
+MND1,,Unclustered,0,9606.ENSP00000240488,MND1,protein,Homo sapiens
+CEP250,,Unclustered,0,9606.ENSP00000380661,CEP250,protein,Homo sapiens
+CNPY3,,Unclustered,0,9606.ENSP00000361926,CNPY3,protein,Homo sapiens
+OCEL1,,Unclustered,0,9606.ENSP00000215061,OCEL1,protein,Homo sapiens
+SLK,,Unclustered,0,9606.ENSP00000358770,SLK,protein,Homo sapiens
+SLC11A2,,Unclustered,0,9606.ENSP00000378364,SLC11A2,protein,Homo sapiens
+SLTM,,Unclustered,0,9606.ENSP00000369887,SLTM,protein,Homo sapiens
+ZNF579,,Unclustered,0,9606.ENSP00000320188,ZNF579,protein,Homo sapiens
+SUCLA2,,Unclustered,0,9606.ENSP00000494360,SUCLA2,protein,Homo sapiens
+DNM2,,Unclustered,0,9606.ENSP00000373905,DNM2,protein,Homo sapiens
+TMEM8B,,Unclustered,0,9606.ENSP00000367230,TMEM8B,protein,Homo sapiens
+RAB44,,Unclustered,0,9606.ENSP00000481054,RAB44,protein,Homo sapiens
+G2E3,,Unclustered,0,9606.ENSP00000206595,G2E3,protein,Homo sapiens
+CLPTM1,,Unclustered,0,9606.ENSP00000336994,CLPTM1,protein,Homo sapiens
+ERAP1,,Unclustered,0,9606.ENSP00000296754,ERAP1,protein,Homo sapiens
+COQ8B,,Unclustered,0,9606.ENSP00000315118,COQ8B,protein,Homo sapiens
+IL18BP,,Unclustered,0,9606.ENSP00000434717,IL18BP,protein,Homo sapiens
+DHPS,,Unclustered,0,9606.ENSP00000210060,DHPS,protein,Homo sapiens
+TBCE,,Unclustered,0,9606.ENSP00000439170,TBCE,protein,Homo sapiens
+ZNF148,,Unclustered,0,9606.ENSP00000353863,ZNF148,protein,Homo sapiens
+MACROH2A2,,Unclustered,0,9606.ENSP00000362352,MACROH2A2,protein,Homo sapiens
+KCTD6,,Unclustered,0,9606.ENSP00000347188,KCTD6,protein,Homo sapiens
+POTEE,,Unclustered,0,9606.ENSP00000439189,POTEE,protein,Homo sapiens
+ZFYVE21,,Unclustered,0,9606.ENSP00000216602,ZFYVE21,protein,Homo sapiens
+GMCL1,,Unclustered,0,9606.ENSP00000282570,GMCL1,protein,Homo sapiens
+TSC22D1,,Unclustered,0,9606.ENSP00000397435,TSC22D1,protein,Homo sapiens
+CCDC90B,,Unclustered,0,9606.ENSP00000434724,CCDC90B,protein,Homo sapiens
+APBA3,,Unclustered,0,9606.ENSP00000315136,APBA3,protein,Homo sapiens
+BRWD1,,Unclustered,0,9606.ENSP00000330753,BRWD1,protein,Homo sapiens
+ZNF562,,Unclustered,0,9606.ENSP00000410734,ZNF562,protein,Homo sapiens
+CTDSPL2,,Unclustered,0,9606.ENSP00000260327,CTDSPL2,protein,Homo sapiens
+CLIP2,,Unclustered,0,9606.ENSP00000223398,CLIP2,protein,Homo sapiens
+TVP23C,,Unclustered,0,9606.ENSP00000225576,TVP23C,protein,Homo sapiens
+MLH3,,Unclustered,0,9606.ENSP00000348020,MLH3,protein,Homo sapiens
+SLAIN1,,Unclustered,0,9606.ENSP00000400921,SLAIN1,protein,Homo sapiens
+SASH3,,Unclustered,0,9606.ENSP00000349359,SASH3,protein,Homo sapiens
+MANEA,,Unclustered,0,9606.ENSP00000351669,MANEA,protein,Homo sapiens
+TMEM250,,Unclustered,0,9606.ENSP00000453019,TMEM250,protein,Homo sapiens
+ASB13,,Unclustered,0,9606.ENSP00000350331,ASB13,protein,Homo sapiens
+CALB2,,Unclustered,0,9606.ENSP00000307508,CALB2,protein,Homo sapiens
+KRTAP11-1,,Unclustered,0,9606.ENSP00000330720,KRTAP11-1,protein,Homo sapiens
+ALPG,,Unclustered,0,9606.ENSP00000295453,ALPG,protein,Homo sapiens
+ANKRA2,,Unclustered,0,9606.ENSP00000296785,ANKRA2,protein,Homo sapiens
+WDR83OS,,Unclustered,0,9606.ENSP00000468969,WDR83OS,protein,Homo sapiens
+TMBIM1,,Unclustered,0,9606.ENSP00000409738,TMBIM1,protein,Homo sapiens
+SLC52A2,,Unclustered,0,9606.ENSP00000496184,SLC52A2,protein,Homo sapiens
+DPP9,,Unclustered,0,9606.ENSP00000262960,DPP9,protein,Homo sapiens
+HAGHL,,Unclustered,0,9606.ENSP00000374353,HAGHL,protein,Homo sapiens
+ZXDC,,Unclustered,0,9606.ENSP00000374359,ZXDC,protein,Homo sapiens
+ITFG1,,Unclustered,0,9606.ENSP00000319918,ITFG1,protein,Homo sapiens
+CLCN7,,Unclustered,0,9606.ENSP00000372193,CLCN7,protein,Homo sapiens
+THAP5,,Unclustered,0,9606.ENSP00000400500,THAP5,protein,Homo sapiens
+NKRF,,Unclustered,0,9606.ENSP00000442308,NKRF,protein,Homo sapiens
+FBRS,,Unclustered,0,9606.ENSP00000348489,FBRS,protein,Homo sapiens
+FBRSL1,,Unclustered,0,9606.ENSP00000396160,FBRSL1,protein,Homo sapiens
+POMGNT1,,Unclustered,0,9606.ENSP00000361060,POMGNT1,protein,Homo sapiens
+UBALD1,,Unclustered,0,9606.ENSP00000283474,UBALD1,protein,Homo sapiens
+TDP1,,Unclustered,0,9606.ENSP00000337353,TDP1,protein,Homo sapiens
+C19orf53,,Unclustered,0,9606.ENSP00000465432,C19orf53,protein,Homo sapiens
+SLC39A6,,Unclustered,0,9606.ENSP00000269187,SLC39A6,protein,Homo sapiens
+GGACT,,Unclustered,0,9606.ENSP00000365426,GGACT,protein,Homo sapiens
+LRRC25,,Unclustered,0,9606.ENSP00000340983,LRRC25,protein,Homo sapiens
+ALKBH3,,Unclustered,0,9606.ENSP00000302232,ALKBH3,protein,Homo sapiens
+RBM18,,Unclustered,0,9606.ENSP00000409315,RBM18,protein,Homo sapiens
+MAF1,,Unclustered,0,9606.ENSP00000318604,MAF1,protein,Homo sapiens
+LBH,,Unclustered,0,9606.ENSP00000378733,LBH,protein,Homo sapiens
+CDK10,,Unclustered,0,9606.ENSP00000338673,CDK10,protein,Homo sapiens
+RFLNA,,Unclustered,0,9606.ENSP00000374377,RFLNA,protein,Homo sapiens
+URB1,,Unclustered,0,9606.ENSP00000372199,URB1,protein,Homo sapiens
+ZNF654,,Unclustered,0,9606.ENSP00000490842,ZNF654,protein,Homo sapiens
+OSBPL7,,Unclustered,0,9606.ENSP00000007414,OSBPL7,protein,Homo sapiens
+TBC1D10C,,Unclustered,0,9606.ENSP00000443654,TBC1D10C,protein,Homo sapiens
+IMPA2,,Unclustered,0,9606.ENSP00000269159,IMPA2,protein,Homo sapiens
+CACNA2D3,,Unclustered,0,9606.ENSP00000419101,CACNA2D3,protein,Homo sapiens
+LAMP5,,Unclustered,0,9606.ENSP00000246070,LAMP5,protein,Homo sapiens
+NINJ1,,Unclustered,0,9606.ENSP00000364595,NINJ1,protein,Homo sapiens
+DCANP1,,Unclustered,0,9606.ENSP00000421871,DCANP1,protein,Homo sapiens
+MPPE1,,Unclustered,0,9606.ENSP00000465894,MPPE1,protein,Homo sapiens
+CNBP,,Unclustered,0,9606.ENSP00000410769,CNBP,protein,Homo sapiens
+GLYATL1,,Unclustered,0,9606.ENSP00000300079,GLYATL1,protein,Homo sapiens
+C11orf68,,Unclustered,0,9606.ENSP00000398350,C11orf68,protein,Homo sapiens
+SERPINA1,,Unclustered,0,9606.ENSP00000416066,SERPINA1,protein,Homo sapiens
+NFU1,,Unclustered,0,9606.ENSP00000387219,NFU1,protein,Homo sapiens
+TMEM69,,Unclustered,0,9606.ENSP00000361095,TMEM69,protein,Homo sapiens
+TCFL5,,Unclustered,0,9606.ENSP00000334294,TCFL5,protein,Homo sapiens
+SCP2,,Unclustered,0,9606.ENSP00000360569,SCP2,protein,Homo sapiens
+SNX17,,Unclustered,0,9606.ENSP00000233575,SNX17,protein,Homo sapiens
+ZCCHC24,,Unclustered,0,9606.ENSP00000361411,ZCCHC24,protein,Homo sapiens
+LRP3,,Unclustered,0,9606.ENSP00000253193,LRP3,protein,Homo sapiens
+BANP,,Unclustered,0,9606.ENSP00000376902,BANP,protein,Homo sapiens
+DEF8,,Unclustered,0,9606.ENSP00000268676,DEF8,protein,Homo sapiens
+DDX41,,Unclustered,0,9606.ENSP00000330349,DDX41,protein,Homo sapiens
+SLC19A1,,Unclustered,0,9606.ENSP00000308895,SLC19A1,protein,Homo sapiens
+C8orf33,,Unclustered,0,9606.ENSP00000330361,C8orf33,protein,Homo sapiens
+FUCA1,,Unclustered,0,9606.ENSP00000363603,FUCA1,protein,Homo sapiens
+RPS6KB2,,Unclustered,0,9606.ENSP00000308413,RPS6KB2,protein,Homo sapiens
+ZNF429,,Unclustered,0,9606.ENSP00000351280,ZNF429,protein,Homo sapiens
+LAT2,,Unclustered,0,9606.ENSP00000381492,LAT2,protein,Homo sapiens
+RABGAP1,,Unclustered,0,9606.ENSP00000362751,RABGAP1,protein,Homo sapiens
+MAP4K4,,Unclustered,0,9606.ENSP00000343658,MAP4K4,protein,Homo sapiens
+MYADML2,,Unclustered,0,9606.ENSP00000386702,MYADML2,protein,Homo sapiens
+LAPTM5,,Unclustered,0,9606.ENSP00000294507,LAPTM5,protein,Homo sapiens
+TMEM115,,Unclustered,0,9606.ENSP00000266025,TMEM115,protein,Homo sapiens
+HACE1,,Unclustered,0,9606.ENSP00000262903,HACE1,protein,Homo sapiens
+HIKESHI,,Unclustered,0,9606.ENSP00000278483,HIKESHI,protein,Homo sapiens
+PNMA3,,Unclustered,0,9606.ENSP00000469445,PNMA3,protein,Homo sapiens
+PITRM1,,Unclustered,0,9606.ENSP00000370377,PITRM1,protein,Homo sapiens
+CFAP410,,Unclustered,0,9606.ENSP00000381047,CFAP410,protein,Homo sapiens
+SAMD11,,Unclustered,0,9606.ENSP00000342313,SAMD11,protein,Homo sapiens
+ANKMY1,,Unclustered,0,9606.ENSP00000385887,ANKMY1,protein,Homo sapiens
+ABHD3,,Unclustered,0,9606.ENSP00000289119,ABHD3,protein,Homo sapiens
+PLEKHA3,,Unclustered,0,9606.ENSP00000234453,PLEKHA3,protein,Homo sapiens
+FAM3A,,Unclustered,0,9606.ENSP00000320521,FAM3A,protein,Homo sapiens
+CRELD1,,Unclustered,0,9606.ENSP00000321856,CRELD1,protein,Homo sapiens
+PARP8,,Unclustered,0,9606.ENSP00000281631,PARP8,protein,Homo sapiens
+CYP4F12,,Unclustered,0,9606.ENSP00000448998,CYP4F12,protein,Homo sapiens
+RAB20,,Unclustered,0,9606.ENSP00000267328,RAB20,protein,Homo sapiens
+TTC13,,Unclustered,0,9606.ENSP00000355621,TTC13,protein,Homo sapiens
+PLEKHM2,,Unclustered,0,9606.ENSP00000364956,PLEKHM2,protein,Homo sapiens
+CMTM4,,Unclustered,0,9606.ENSP00000333833,CMTM4,protein,Homo sapiens
+BTBD3,,Unclustered,0,9606.ENSP00000384545,BTBD3,protein,Homo sapiens
+LRRC26,,Unclustered,0,9606.ENSP00000360597,LRRC26,protein,Homo sapiens
+FCGRT,,Unclustered,0,9606.ENSP00000410798,FCGRT,protein,Homo sapiens
+SH3BGRL,,Unclustered,0,9606.ENSP00000362308,SH3BGRL,protein,Homo sapiens
+PGBD2,,Unclustered,0,9606.ENSP00000331643,PGBD2,protein,Homo sapiens
+GMEB2,,Unclustered,0,9606.ENSP00000266068,GMEB2,protein,Homo sapiens
+TMEM127,,Unclustered,0,9606.ENSP00000258439,TMEM127,protein,Homo sapiens
+UBE3B,,Unclustered,0,9606.ENSP00000340596,UBE3B,protein,Homo sapiens
+ARL15,,Unclustered,0,9606.ENSP00000433427,ARL15,protein,Homo sapiens
+PTS,,Unclustered,0,9606.ENSP00000280362,PTS,protein,Homo sapiens
+GPD1L,,Unclustered,0,9606.ENSP00000282541,GPD1L,protein,Homo sapiens
+RNF227,,Unclustered,0,9606.ENSP00000490456,RNF227,protein,Homo sapiens
+PLEKHB2,,Unclustered,0,9606.ENSP00000385892,PLEKHB2,protein,Homo sapiens
+TXN,,Unclustered,0,9606.ENSP00000363641,TXN,protein,Homo sapiens
+NR2C2AP,,Unclustered,0,9606.ENSP00000402756,NR2C2AP,protein,Homo sapiens
+SELENOM,,Unclustered,0,9606.ENSP00000384564,SELENOM,protein,Homo sapiens
+NUDT16L1,,Unclustered,0,9606.ENSP00000306670,NUDT16L1,protein,Homo sapiens
+RRM2B,,Unclustered,0,9606.ENSP00000251810,RRM2B,protein,Homo sapiens
+HNRNPCL2,,Unclustered,0,9606.ENSP00000479203,HNRNPCL2,protein,Homo sapiens
+SH3TC1,,Unclustered,0,9606.ENSP00000245105,SH3TC1,protein,Homo sapiens
+VRK3,,Unclustered,0,9606.ENSP00000469880,VRK3,protein,Homo sapiens
+ZNF671,,Unclustered,0,9606.ENSP00000321848,ZNF671,protein,Homo sapiens
+NEURL4,,Unclustered,0,9606.ENSP00000382390,NEURL4,protein,Homo sapiens
+ZKSCAN2,,Unclustered,0,9606.ENSP00000331626,ZKSCAN2,protein,Homo sapiens
+PEMT,,Unclustered,0,9606.ENSP00000255389,PEMT,protein,Homo sapiens
+SIL1,,Unclustered,0,9606.ENSP00000265195,SIL1,protein,Homo sapiens
+CLCN6,,Unclustered,0,9606.ENSP00000234488,CLCN6,protein,Homo sapiens
+P4HTM,,Unclustered,0,9606.ENSP00000341422,P4HTM,protein,Homo sapiens
+RETREG2,,Unclustered,0,9606.ENSP00000395249,RETREG2,protein,Homo sapiens
+HDDC3,,Unclustered,0,9606.ENSP00000377814,HDDC3,protein,Homo sapiens
+MCTP2,,Unclustered,0,9606.ENSP00000350377,MCTP2,protein,Homo sapiens
+ARSG,,Unclustered,0,9606.ENSP00000407193,ARSG,protein,Homo sapiens
+ANTKMT,,Unclustered,0,9606.ENSP00000454380,ANTKMT,protein,Homo sapiens
+CTNS,,Unclustered,0,9606.ENSP00000371294,CTNS,protein,Homo sapiens
+TRIM39,,Unclustered,0,9606.ENSP00000365844,TRIM39,protein,Homo sapiens
+TMEM121B,,Unclustered,0,9606.ENSP00000329318,TMEM121B,protein,Homo sapiens
+SCRN1,,Unclustered,0,9606.ENSP00000388942,SCRN1,protein,Homo sapiens
+MMP11,,Unclustered,0,9606.ENSP00000215743,MMP11,protein,Homo sapiens
+DUS2,,Unclustered,0,9606.ENSP00000455229,DUS2,protein,Homo sapiens
+GSDME,,Unclustered,0,9606.ENSP00000339587,GSDME,protein,Homo sapiens
+DYRK1B,,Unclustered,0,9606.ENSP00000469863,DYRK1B,protein,Homo sapiens
+PNPLA2,,Unclustered,0,9606.ENSP00000337701,PNPLA2,protein,Homo sapiens
+CHI3L1,,Unclustered,0,9606.ENSP00000255409,CHI3L1,protein,Homo sapiens
+CTSZ,,Unclustered,0,9606.ENSP00000217131,CTSZ,protein,Homo sapiens
+TM2D1,,Unclustered,0,9606.ENSP00000475700,TM2D1,protein,Homo sapiens
+GPALPP1,,Unclustered,0,9606.ENSP00000368447,GPALPP1,protein,Homo sapiens
+ECHDC1,,Unclustered,0,9606.ENSP00000436585,ECHDC1,protein,Homo sapiens
+SETD6,,Unclustered,0,9606.ENSP00000219315,SETD6,protein,Homo sapiens
+URGCP,,Unclustered,0,9606.ENSP00000396918,URGCP,protein,Homo sapiens
+ANKRD13C,,Unclustered,0,9606.ENSP00000359982,ANKRD13C,protein,Homo sapiens
+RIT1,,Unclustered,0,9606.ENSP00000357305,RIT1,protein,Homo sapiens
+CLK1,,Unclustered,0,9606.ENSP00000394734,CLK1,protein,Homo sapiens
+GBP1,,Unclustered,0,9606.ENSP00000359504,GBP1,protein,Homo sapiens
+SMIM30,,Unclustered,0,9606.ENSP00000490095,SMIM30,protein,Homo sapiens
+ZNF585A,,Unclustered,0,9606.ENSP00000292841,ZNF585A,protein,Homo sapiens
+RNF19A,,Unclustered,0,9606.ENSP00000428968,RNF19A,protein,Homo sapiens
+GRWD1,,Unclustered,0,9606.ENSP00000253237,GRWD1,protein,Homo sapiens
+PHYH,,Unclustered,0,9606.ENSP00000263038,PHYH,protein,Homo sapiens
+STK11IP,,Unclustered,0,9606.ENSP00000389383,STK11IP,protein,Homo sapiens
+LMAN2L,,Unclustered,0,9606.ENSP00000366280,LMAN2L,protein,Homo sapiens
+CCL4L2,,Unclustered,0,9606.ENSP00000483330,CCL4L2,protein,Homo sapiens
+RAVER1,,Unclustered,0,9606.ENSP00000482486,RAVER1,protein,Homo sapiens
+TSNAX,,Unclustered,0,9606.ENSP00000355599,TSNAX,protein,Homo sapiens
+SLC5A6,,Unclustered,0,9606.ENSP00000310208,SLC5A6,protein,Homo sapiens
+ACADS,,Unclustered,0,9606.ENSP00000242592,ACADS,protein,Homo sapiens
+FIG4,,Unclustered,0,9606.ENSP00000230124,FIG4,protein,Homo sapiens
+ZBTB24,,Unclustered,0,9606.ENSP00000230122,ZBTB24,protein,Homo sapiens
+ZC3H7B,,Unclustered,0,9606.ENSP00000345793,MIR7-1,protein,Homo sapiens
+MYOM1,,Unclustered,0,9606.ENSP00000348821,MYOM1,protein,Homo sapiens
+PNKP,,Unclustered,0,9606.ENSP00000323511,PNKP,protein,Homo sapiens
+TANGO2,,Unclustered,0,9606.ENSP00000403645,TANGO2,protein,Homo sapiens
+ST8SIA4,,Unclustered,0,9606.ENSP00000231461,ST8SIA4,protein,Homo sapiens
+PPFIBP2,,Unclustered,0,9606.ENSP00000299492,PPFIBP2,protein,Homo sapiens
+PHTF1,,Unclustered,0,9606.ENSP00000358617,PHTF1,protein,Homo sapiens
+CISD3,,Unclustered,0,9606.ENSP00000483781,CISD3,protein,Homo sapiens
+HDC,,Unclustered,0,9606.ENSP00000267845,HDC,protein,Homo sapiens
+SNX8,,Unclustered,0,9606.ENSP00000222990,SNX8,protein,Homo sapiens
+ANKRD22,,Unclustered,0,9606.ENSP00000360998,ANKRD22,protein,Homo sapiens
+APIP,,Unclustered,0,9606.ENSP00000379133,APIP,protein,Homo sapiens
+ZNF706,,Unclustered,0,9606.ENSP00000430823,ZNF706,protein,Homo sapiens
+MARCHF6,,Unclustered,0,9606.ENSP00000274140,MARCHF6,protein,Homo sapiens
+MANBAL,,Unclustered,0,9606.ENSP00000362707,MANBAL,protein,Homo sapiens
+UBOX5,,Unclustered,0,9606.ENSP00000217173,UBOX5,protein,Homo sapiens
+ANGEL1,,Unclustered,0,9606.ENSP00000251089,ANGEL1,protein,Homo sapiens
+ZNF32,,Unclustered,0,9606.ENSP00000379143,ZNF32,protein,Homo sapiens
+ALDH3A2,,Unclustered,0,9606.ENSP00000345774,ALDH3A2,protein,Homo sapiens
+MRFAP1L1,,Unclustered,0,9606.ENSP00000318154,MRFAP1L1,protein,Homo sapiens
+SLC35A4,,Unclustered,0,9606.ENSP00000424566,SLC35A4,protein,Homo sapiens
+KRCC1,,Unclustered,0,9606.ENSP00000340083,KRCC1,protein,Homo sapiens
+CCDC71,,Unclustered,0,9606.ENSP00000319006,CCDC71,protein,Homo sapiens
+ZMYND19,,Unclustered,0,9606.ENSP00000298585,ZMYND19,protein,Homo sapiens
+GPR162,,Unclustered,0,9606.ENSP00000311528,GPR162,protein,Homo sapiens
+ZNF490,,Unclustered,0,9606.ENSP00000311521,ZNF490,protein,Homo sapiens
+VPS13C,,Unclustered,0,9606.ENSP00000493560,VPS13C,protein,Homo sapiens
+ENO2,,Unclustered,0,9606.ENSP00000437402,ENO2,protein,Homo sapiens
+NSMF,,Unclustered,0,9606.ENSP00000360530,NSMF,protein,Homo sapiens
+ZBTB45,,Unclustered,0,9606.ENSP00000346603,ZBTB45,protein,Homo sapiens
+C11orf80,,Unclustered,0,9606.ENSP00000354227,TOP6BL,protein,Homo sapiens
+NEK8,,Unclustered,0,9606.ENSP00000268766,NEK8,protein,Homo sapiens
+DBR1,,Unclustered,0,9606.ENSP00000260803,DBR1,protein,Homo sapiens
+MPC1,,Unclustered,0,9606.ENSP00000354223,MPC1,protein,Homo sapiens
+FOLR3,,Unclustered,0,9606.ENSP00000481114,FOLR3,protein,Homo sapiens
+ARL5A,,Unclustered,0,9606.ENSP00000295087,ARL5A,protein,Homo sapiens
+MOCS2,,Unclustered,0,9606.ENSP00000380157,MOCS2,protein,Homo sapiens
+DUS3L,,Unclustered,0,9606.ENSP00000311977,DUS3L,protein,Homo sapiens
+P2RY14,,Unclustered,0,9606.ENSP00000308361,P2RY14,protein,Homo sapiens
+NDRG2,,Unclustered,0,9606.ENSP00000451712,NDRG2,protein,Homo sapiens
+PPP4R3A,,Unclustered,0,9606.ENSP00000450864,PPP4R3A,protein,Homo sapiens
+NLRC3,,Unclustered,0,9606.ENSP00000352039,NLRC3,protein,Homo sapiens
+PLGRKT,,Unclustered,0,9606.ENSP00000223864,PLGRKT,protein,Homo sapiens
+CASD1,,Unclustered,0,9606.ENSP00000297273,CASD1,protein,Homo sapiens
+BZW1,,Unclustered,0,9606.ENSP00000394316,BZW1,protein,Homo sapiens
+IQCB1,,Unclustered,0,9606.ENSP00000311505,IQCB1,protein,Homo sapiens
+LRCH4,,Unclustered,0,9606.ENSP00000309689,LRCH4,protein,Homo sapiens
+ARHGAP45,,Unclustered,0,9606.ENSP00000439601,ARHGAP45,protein,Homo sapiens
+NDST2,,Unclustered,0,9606.ENSP00000310657,NDST2,protein,Homo sapiens
+KLF11,,Unclustered,0,9606.ENSP00000307023,KLF11,protein,Homo sapiens
+CRISP2,,Unclustered,0,9606.ENSP00000484609,CRISP2,protein,Homo sapiens
+ZNF260,,Unclustered,0,9606.ENSP00000429803,ZNF260,protein,Homo sapiens
+NAT9,,Unclustered,0,9606.ENSP00000462835,NAT9,protein,Homo sapiens
+LRMDA,,Unclustered,0,9606.ENSP00000480240,LRMDA,protein,Homo sapiens
+FBXO48,,Unclustered,0,9606.ENSP00000367193,FBXO48,protein,Homo sapiens
+CNPPD1,,Unclustered,0,9606.ENSP00000386277,CNPPD1,protein,Homo sapiens
+TMF1,,Unclustered,0,9606.ENSP00000494067,TMF1,protein,Homo sapiens
+ALAD,,Unclustered,0,9606.ENSP00000386284,ALAD,protein,Homo sapiens
+C16orf87,,Unclustered,0,9606.ENSP00000285697,C16orf87,protein,Homo sapiens
+ZNF211,,Unclustered,0,9606.ENSP00000299871,ZNF211,protein,Homo sapiens
+C9orf85,,Unclustered,0,9606.ENSP00000334289,C9orf85,protein,Homo sapiens
+SLC6A16,,Unclustered,0,9606.ENSP00000338627,SLC6A16,protein,Homo sapiens
+GPR89B,,Unclustered,0,9606.ENSP00000358233,GPR89B,protein,Homo sapiens
+MFSD12,,Unclustered,0,9606.ENSP00000347583,MFSD12,protein,Homo sapiens
+NUDCD2,,Unclustered,0,9606.ENSP00000304854,NUDCD2,protein,Homo sapiens
+DXO,,Unclustered,0,9606.ENSP00000364498,DXO,protein,Homo sapiens
+PPTC7,,Unclustered,0,9606.ENSP00000346255,PPTC7,protein,Homo sapiens
+GPBAR1,,Unclustered,0,9606.ENSP00000430886,GPBAR1,protein,Homo sapiens
+METTL6,,Unclustered,0,9606.ENSP00000407613,METTL6,protein,Homo sapiens
+ASB3,,Unclustered,0,9606.ENSP00000499751,ASB3,protein,Homo sapiens
+DUS1L,,Unclustered,0,9606.ENSP00000303515,DUS1L,protein,Homo sapiens
+GTPBP2,,Unclustered,0,9606.ENSP00000303997,GTPBP2,protein,Homo sapiens
+SLC33A1,,Unclustered,0,9606.ENSP00000496241,SLC33A1,protein,Homo sapiens
+SLC35C1,,Unclustered,0,9606.ENSP00000313318,SLC35C1,protein,Homo sapiens
+HFE,,Unclustered,0,9606.ENSP00000417404,HLA-H,protein,Homo sapiens
+HPRT1,,Unclustered,0,9606.ENSP00000298556,HPRT1,protein,Homo sapiens
+KIAA1211L,,Unclustered,0,9606.ENSP00000380996,CRACDL,protein,Homo sapiens
+SUMF2,,Unclustered,0,9606.ENSP00000498402,SUMF2,protein,Homo sapiens
+VNN2,,Unclustered,0,9606.ENSP00000322276,VNN2,protein,Homo sapiens
+ST13,,Unclustered,0,9606.ENSP00000216218,ST13,protein,Homo sapiens
+COMMD9,,Unclustered,0,9606.ENSP00000263401,COMMD9,protein,Homo sapiens
+TAP2,,Unclustered,0,9606.ENSP00000364032,TAP2,protein,Homo sapiens
+PLXNA3,,Unclustered,0,9606.ENSP00000358696,PLXNA3,protein,Homo sapiens
+PDZD4,,Unclustered,0,9606.ENSP00000377355,PDZD4,protein,Homo sapiens
+ZNF875,,Unclustered,0,9606.ENSP00000315505,ZNF875,protein,Homo sapiens
+ASMTL,,Unclustered,0,9606.ENSP00000370718,ASMTL,protein,Homo sapiens
+SAMSN1,,Unclustered,0,9606.ENSP00000285670,SAMSN1,protein,Homo sapiens
+RXYLT1,,Unclustered,0,9606.ENSP00000261234,RXYLT1,protein,Homo sapiens
+KCNH8,,Unclustered,0,9606.ENSP00000328813,KCNH8,protein,Homo sapiens
+MGAT1,,Unclustered,0,9606.ENSP00000332073,MGAT1,protein,Homo sapiens
+ERLIN2,,Unclustered,0,9606.ENSP00000428112,ERLIN2,protein,Homo sapiens
+DUSP8,,Unclustered,0,9606.ENSP00000380530,DUSP8,protein,Homo sapiens
+SLC39A4,,Unclustered,0,9606.ENSP00000301305,SLC39A4,protein,Homo sapiens
+SNX20,,Unclustered,0,9606.ENSP00000332062,SNX20,protein,Homo sapiens
+PLBD2,,Unclustered,0,9606.ENSP00000280800,PLBD2,protein,Homo sapiens
+CEPT1,,Unclustered,0,9606.ENSP00000441980,CEPT1,protein,Homo sapiens
+CR1,,Unclustered,0,9606.ENSP00000356016,CR1,protein,Homo sapiens
+CLK2,,Unclustered,0,9606.ENSP00000357345,CLK2,protein,Homo sapiens
+P2RY10,,Unclustered,0,9606.ENSP00000171757,P2RY10,protein,Homo sapiens
+VEGFB,,Unclustered,0,9606.ENSP00000311127,VEGFB,protein,Homo sapiens
+CAPS,,Unclustered,0,9606.ENSP00000498855,CAPS,protein,Homo sapiens
+DFFA,,Unclustered,0,9606.ENSP00000366237,DFFA,protein,Homo sapiens
+PMM1,,Unclustered,0,9606.ENSP00000216259,PMM1,protein,Homo sapiens
+FAM153B,,Unclustered,0,9606.ENSP00000427684,FAM153B,protein,Homo sapiens
+WDR1,,Unclustered,0,9606.ENSP00000427687,WDR1,protein,Homo sapiens
+ANKRD40,,Unclustered,0,9606.ENSP00000285243,ANKRD40,protein,Homo sapiens
+ABHD17B,,Unclustered,0,9606.ENSP00000366240,ABHD17B,protein,Homo sapiens
+MCIDAS,,Unclustered,0,9606.ENSP00000426359,MCIDAS,protein,Homo sapiens
+FBXO3,,Unclustered,0,9606.ENSP00000265651,FBXO3,protein,Homo sapiens
+SGSH,,Unclustered,0,9606.ENSP00000314606,SGSH,protein,Homo sapiens
+TSPAN4,,Unclustered,0,9606.ENSP00000380553,TSPAN4,protein,Homo sapiens
+PRDX3,,Unclustered,0,9606.ENSP00000298510,PRDX3,protein,Homo sapiens
+KIFC2,,Unclustered,0,9606.ENSP00000301332,KIFC2,protein,Homo sapiens
+CERK,,Unclustered,0,9606.ENSP00000216264,CERK,protein,Homo sapiens
+ABTB1,,Unclustered,0,9606.ENSP00000232744,ABTB1,protein,Homo sapiens
+ZNF692,,Unclustered,0,9606.ENSP00000391200,ZNF692,protein,Homo sapiens
+ZNF280D,,Unclustered,0,9606.ENSP00000267807,ZNF280D,protein,Homo sapiens
+ABCC3,,Unclustered,0,9606.ENSP00000285238,ABCC3,protein,Homo sapiens
+RAET1E,,Unclustered,0,9606.ENSP00000349709,RAET1E,protein,Homo sapiens
+ADTRP,,Unclustered,0,9606.ENSP00000229583,ADTRP,protein,Homo sapiens
+IDI1,,Unclustered,0,9606.ENSP00000370748,IDI1,protein,Homo sapiens
+TMEM175,,Unclustered,0,9606.ENSP00000264771,TMEM175,protein,Homo sapiens
+CYB561D2,,Unclustered,0,9606.ENSP00000391209,CYB561D2,protein,Homo sapiens
+ENKD1,,Unclustered,0,9606.ENSP00000243878,ENKD1,protein,Homo sapiens
+YY1AP1,,Unclustered,0,9606.ENSP00000357323,YY1AP1,protein,Homo sapiens
+RNF26,,Unclustered,0,9606.ENSP00000312439,RNF26,protein,Homo sapiens
+ZFAND2A,,Unclustered,0,9606.ENSP00000314619,ZFAND2A,protein,Homo sapiens
+SELENON,,Unclustered,0,9606.ENSP00000355141,SELENON,protein,Homo sapiens
+ARFGAP1,,Unclustered,0,9606.ENSP00000314615,ARFGAP1,protein,Homo sapiens
+TPD52L2,,Unclustered,0,9606.ENSP00000217121,TPD52L2,protein,Homo sapiens
+SMAP2,,Unclustered,0,9606.ENSP00000361803,SMAP2,protein,Homo sapiens
+NME3,,Unclustered,0,9606.ENSP00000219302,NME3,protein,Homo sapiens
+PTGES2,,Unclustered,0,9606.ENSP00000345341,PTGES2,protein,Homo sapiens
+ZNF672,,Unclustered,0,9606.ENSP00000421915,ZNF672,protein,Homo sapiens
+CDIPT,,Unclustered,0,9606.ENSP00000219789,CDIPT,protein,Homo sapiens
+MARCHF1,,Unclustered,0,9606.ENSP00000427223,MARCHF1,protein,Homo sapiens
+TPRG1L,,Unclustered,0,9606.ENSP00000367595,TPRG1L,protein,Homo sapiens
+WNK3,,Unclustered,0,9606.ENSP00000346667,WNK3,protein,Homo sapiens
+SERF2,,Unclustered,0,9606.ENSP00000387187,SERF2,protein,Homo sapiens
+DECR1,,Unclustered,0,9606.ENSP00000220764,DECR1,protein,Homo sapiens
+SMUG1,,Unclustered,0,9606.ENSP00000424191,SMUG1,protein,Homo sapiens
+RDH11,,Unclustered,0,9606.ENSP00000370750,RDH11,protein,Homo sapiens

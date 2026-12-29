@@ -1,0 +1,51 @@
+"HGNC_Symbol","Kmeans_Cluster","Neighbor_Cluster","Silhouette_Width","Hclust_Cluster","GENENAME","MCODE_Cluster","Node_Status","MCODE_Score","Cluster_Size"
+"BUD31",1,6,0.8387,5,"BUD31 spliceosome associated protein","Cluster 3","Clustered",11,13
+"CDC40",1,6,0.8387,5,"cell division cycle 40","Cluster 3","Clustered",11,13
+"CDC5L",1,6,0.8387,5,"cell division cycle 5 like","Cluster 3","Clustered",11,13
+"DHX8",1,6,0.8387,5,"DEAH-box helicase 8","Cluster 3","Clustered",11,13
+"MAGOH",1,6,0.8387,5,"mago homolog, exon junction complex subunit","Cluster 3","Clustered",11,13
+"SDE2",1,6,0.8387,5,"spliceosome associated SDE2","Cluster 3","Clustered",11,13
+"SNRNP200",1,6,0.8387,5,"small nuclear ribonucleoprotein U5 subunit 200","Cluster 3","Clustered",11,13
+"SNRPA1",1,6,0.8387,5,"small nuclear ribonucleoprotein polypeptide A'","Cluster 3","Clustered",11,13
+"SNRPB",1,6,0.8387,5,"small nuclear ribonucleoprotein polypeptides B and B1","Cluster 3","Clustered",11,13
+"SRRM2",1,6,0.8387,5,"serine/arginine repetitive matrix 2","Cluster 3","Clustered",11,13
+"SYF2",1,6,0.8387,5,"SYF2 pre-mRNA splicing factor","Cluster 3","Clustered",11,13
+"ISY1",1,6,0.16,5,"ISY1 spliceosome associated protein","Cluster 3","Clustered",10,13
+"RPL10",2,6,0.9344,1,"ribosomal protein L10","Cluster 1","Clustered",15.49473684,22
+"RPL10A",2,6,0.9344,1,"ribosomal protein L10a","Cluster 1","Clustered",15.49473684,22
+"RPL27",2,6,0.9344,1,"ribosomal protein L27","Cluster 1","Clustered",15.49473684,22
+"RPL34",2,6,0.9344,1,"ribosomal protein L34","Cluster 1","Clustered",15.49473684,22
+"RPL4",2,6,0.9344,1,"ribosomal protein L4","Cluster 1","Clustered",15.49473684,22
+"RPL6",2,6,0.9344,1,"ribosomal protein L6","Cluster 1","Clustered",15.49473684,22
+"RPL8",2,6,0.9344,1,"ribosomal protein L8","Cluster 1","Clustered",15.49473684,22
+"RPS16",2,6,0.9344,1,"ribosomal protein S16","Cluster 1","Clustered",15.49473684,22
+"RPS20",2,6,0.9344,1,"ribosomal protein S20","Cluster 1","Clustered",15.49473684,22
+"RPS24",2,6,0.9344,1,"ribosomal protein S24","Cluster 1","Clustered",15.49473684,22
+"RPS28",2,6,0.9344,1,"ribosomal protein S28","Cluster 1","Clustered",15.49473684,22
+"RPS4X",2,6,0.9344,1,"ribosomal protein S4 X-linked","Cluster 1","Clustered",15.49473684,22
+"RPS6",2,6,0.9344,1,"ribosomal protein S6","Cluster 1","Clustered",15.49473684,22
+"RPS7",2,6,0.9344,1,"ribosomal protein S7","Cluster 1","Clustered",15.49473684,22
+"RPSA",2,6,0.9344,1,"ribosomal protein SA","Cluster 1","Clustered",15.49473684,22
+"RPL10L",2,6,0.8307,1,"ribosomal protein L10 like","Cluster 1","Clustered",15.71929825,22
+"SERBP1",2,6,0.7352,1,"SERPINE1 mRNA binding protein 1","Cluster 1","Clustered",15.89542484,22
+"EEF1A1",2,6,0.6722,1,"eukaryotic translation elongation factor 1 alpha 1","Cluster 1","Clustered",16,22
+"ETF1",2,6,0.6722,1,"eukaryotic translation termination factor 1","Cluster 1","Clustered",16,22
+"PELO",3,2,1,3,"pelota mRNA surveillance and ribosome rescue factor","Cluster 1","Clustered",14,22
+"SRP54",3,2,1,3,"signal recognition particle 54","Cluster 1","Clustered",14,22
+"MED27",4,6,0.342,2,"mediator complex subunit 27","Cluster 2","Seed",13,14
+"CRNKL1",4,1,0.1392,2,"crooked neck pre-mRNA splicing factor 1","Cluster 3","Seed",11,13
+"EIF5A",4,2,-0.0114,2,"eukaryotic translation initiation factor 5A","Cluster 1","Seed",16,22
+"AATF",5,1,0,6,"apoptosis antagonizing transcription factor","Cluster 17","Seed",10,5
+"GTF2A2",6,1,1,4,"general transcription factor IIA subunit 2","Cluster 2","Clustered",13,14
+"GTF2F1",6,1,1,4,"general transcription factor IIF subunit 1","Cluster 2","Clustered",13,14
+"GTF2H1",6,1,1,4,"general transcription factor IIH subunit 1","Cluster 2","Clustered",13,14
+"H4C3",6,1,1,4,"H4 clustered histone 3","Cluster 2","Clustered",13,14
+"MED14",6,1,1,4,"mediator complex subunit 14","Cluster 2","Clustered",13,14
+"MED25",6,1,1,4,"mediator complex subunit 25","Cluster 2","Clustered",13,14
+"MED28",6,1,1,4,"mediator complex subunit 28","Cluster 2","Clustered",13,14
+"POLR2A",6,1,1,4,"RNA polymerase II subunit A","Cluster 2","Clustered",13,14
+"POLR2E",6,1,1,4,"RNA polymerase II, I and III subunit E","Cluster 2","Clustered",13,14
+"TAF1",6,1,1,4,"TATA-box binding protein associated factor 1","Cluster 2","Clustered",13,14
+"TAF10",6,1,1,4,"TATA-box binding protein associated factor 10","Cluster 2","Clustered",13,14
+"TAF3",6,1,1,4,"TATA-box binding protein associated factor 3","Cluster 2","Clustered",13,14
+"TAF4",6,1,1,4,"TATA-box binding protein associated factor 4","Cluster 2","Clustered",13,14

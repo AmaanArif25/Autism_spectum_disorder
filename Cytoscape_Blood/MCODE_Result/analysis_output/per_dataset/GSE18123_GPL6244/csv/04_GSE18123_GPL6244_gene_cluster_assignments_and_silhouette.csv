@@ -1,0 +1,61 @@
+"HGNC_Symbol","Kmeans_Cluster","Neighbor_Cluster","Silhouette_Width","Hclust_Cluster","GENENAME","MCODE_Cluster","Node_Status","MCODE_Score","Cluster_Size"
+"CCNH",1,6,0.6477,2,"cyclin H","Cluster 3","Clustered",40,41
+"CDK7",1,6,0.6477,2,"cyclin dependent kinase 7","Cluster 3","Clustered",40,41
+"ERCC2",1,6,0.6477,2,"ERCC excision repair 2, TFIIH core complex helicase subunit","Cluster 3","Clustered",40,41
+"GTF2B",1,6,0.6477,2,"general transcription factor IIB","Cluster 3","Clustered",40,41
+"BMS1",1,6,0.6256,2,"BMS1 ribosome biogenesis factor","Cluster 5","Clustered",42,30
+"DCAF13",1,6,0.6256,2,"DDB1 and CUL4 associated factor 13","Cluster 5","Clustered",42,30
+"DNTTIP2",1,6,0.6256,2,"deoxynucleotidyltransferase terminal interacting protein 2","Cluster 5","Clustered",42,30
+"EMG1",1,6,0.6256,2,"EMG1 N1-specific pseudouridine methyltransferase","Cluster 5","Clustered",42,30
+"CHCHD1",1,6,0.5023,2,"coiled-coil-helix-coiled-coil-helix domain containing 1","Cluster 2","Clustered",44,47
+"DAP3",1,6,0.5023,2,"death associated protein 3","Cluster 2","Clustered",44,47
+"GADD45GIP1",1,6,0.5023,2,"GADD45G interacting protein 1","Cluster 2","Clustered",44,47
+"GFM1",1,6,0.5023,2,"G elongation factor mitochondrial 1","Cluster 2","Clustered",44,47
+"TAF4",1,6,0.3102,1,"TATA-box binding protein associated factor 4","Cluster 3","Seed",40,41
+"SNU13",1,2,0.2583,1,"small nuclear ribonucleoprotein 13","Cluster 5","Seed",42,30
+"MRPS10",1,6,0.1843,1,"mitochondrial ribosomal protein S10","Cluster 2","Seed",44,47
+"TNFAIP1",2,4,0.5948,3,"TNF alpha induced protein 1","Cluster 8","Seed",16,17
+"AAAS",2,4,0.578,3,"aladin WD repeat nucleoporin","Cluster 9","Seed",14,16
+"NDUFS2",2,4,0.5614,3,"NADH:ubiquinone oxidoreductase core subunit S2","Cluster 7","Seed",17,18
+"ATP6V1D",2,4,0.4836,3,"ATPase H+ transporting V1 subunit D","Cluster 10","Seed",11,23
+"UCHL5",2,4,0.4438,3,"ubiquitin C-terminal hydrolase L5","Cluster 6","Seed",24,27
+"AP4S1",2,4,0.4029,3,"adaptor related protein complex 4 subunit sigma 1","Cluster 12","Seed",11,12
+"EIF4G1",2,4,0.3266,3,"eukaryotic translation initiation factor 4 gamma 1","Cluster 11","Seed",33,12
+"LSM4",3,1,0.7941,5,"LSM4 homolog, U6 small nuclear RNA and mRNA degradation associated","Cluster 4","Clustered",25,78
+"LSM8",3,1,0.7941,5,"LSM8 homolog, U6 small nuclear RNA associated","Cluster 4","Clustered",25,78
+"MAGOHB",3,1,0.7941,5,"mago homolog B, exon junction complex subunit","Cluster 4","Clustered",25,78
+"PRPF3",3,1,0.7941,5,"pre-mRNA processing factor 3","Cluster 4","Clustered",25,78
+"IK",3,2,0.2601,5,"IK cytokine","Cluster 4","Seed",25,78
+"AHCTF1",4,2,0.8,6,"AT-hook containing transcription factor 1","Cluster 9","Clustered",14,16
+"NDC1",4,2,0.8,6,"NDC1 transmembrane nucleoporin","Cluster 9","Clustered",14,16
+"NUP107",4,2,0.8,6,"nucleoporin 107","Cluster 9","Clustered",14,16
+"NUP133",4,2,0.8,6,"nucleoporin 133","Cluster 9","Clustered",14,16
+"CUL3",4,2,0.775,6,"cullin 3","Cluster 8","Clustered",16,17
+"ENC1",4,2,0.775,6,"ectodermal-neural cortex 1","Cluster 8","Clustered",16,17
+"GAN",4,2,0.775,6,"gigaxonin","Cluster 8","Clustered",16,17
+"KBTBD6",4,2,0.775,6,"kelch repeat and BTB domain containing 6","Cluster 8","Clustered",16,17
+"ATP6AP1",4,2,0.7466,6,"ATPase H+ transporting accessory protein 1","Cluster 10","Clustered",11,23
+"ATP6AP2",4,2,0.7466,6,"ATPase H+ transporting accessory protein 2","Cluster 10","Clustered",11,23
+"ATP6V0C",4,2,0.7466,6,"ATPase H+ transporting V0 subunit c","Cluster 10","Clustered",11,23
+"ATP6V0D1",4,2,0.7466,6,"ATPase H+ transporting V0 subunit d1","Cluster 10","Clustered",11,23
+"COX5B",4,2,0.7107,6,"cytochrome c oxidase subunit 5B","Cluster 7","Clustered",17,18
+"COX7C",4,2,0.7107,6,"cytochrome c oxidase subunit 7C","Cluster 7","Clustered",17,18
+"NDUFA1",4,2,0.7107,6,"NADH:ubiquinone oxidoreductase subunit A1","Cluster 7","Clustered",17,18
+"NDUFA11",4,2,0.7107,6,"NADH:ubiquinone oxidoreductase subunit A11","Cluster 7","Clustered",17,18
+"AFTPH",4,2,0.6663,6,"aftiphilin","Cluster 12","Clustered",11,12
+"AP1S1",4,2,0.6663,6,"adaptor related protein complex 1 subunit sigma 1","Cluster 12","Clustered",11,12
+"AP1S2",4,2,0.6663,6,"adaptor related protein complex 1 subunit sigma 2","Cluster 12","Clustered",11,12
+"AP2A1",4,2,0.6663,6,"adaptor related protein complex 2 subunit alpha 1","Cluster 12","Clustered",11,12
+"ADRM1",5,4,0.6367,4,"ADRM1 26S proteasome ubiquitin receptor","Cluster 6","Clustered",23.92615385,27
+"PSMA3",5,4,0.6367,4,"proteasome 20S subunit alpha 3","Cluster 6","Clustered",23.92615385,27
+"PSMA4",5,4,0.6367,4,"proteasome 20S subunit alpha 4","Cluster 6","Clustered",23.92615385,27
+"PSMA5",5,4,0.6367,4,"proteasome 20S subunit alpha 5","Cluster 6","Clustered",23.92615385,27
+"EIF1AX",5,4,0.537,4,"eukaryotic translation initiation factor 1A X-linked","Cluster 11","Clustered",32.94453782,12
+"EIF2S1",5,4,0.537,4,"eukaryotic translation initiation factor 2 subunit alpha","Cluster 11","Clustered",32.94453782,12
+"EIF2S2",5,4,0.537,4,"eukaryotic translation initiation factor 2 subunit beta","Cluster 11","Clustered",32.94453782,12
+"EIF2S3",5,4,0.537,4,"eukaryotic translation initiation factor 2 subunit gamma","Cluster 11","Clustered",32.94453782,12
+"RPL10",6,1,0.7635,2,"ribosomal protein L10","Cluster 1","Clustered",57,71
+"RPL11",6,1,0.7635,2,"ribosomal protein L11","Cluster 1","Clustered",57,71
+"RPL12",6,1,0.7635,2,"ribosomal protein L12","Cluster 1","Clustered",57,71
+"RPL13",6,1,0.7635,2,"ribosomal protein L13","Cluster 1","Clustered",57,71
+"FAU",6,1,0.2385,1,"FAU ubiquitin like and ribosomal protein S30 fusion","Cluster 1","Seed",57,71
